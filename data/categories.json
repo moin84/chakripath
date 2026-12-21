@@ -2,18 +2,27 @@
   {
     "id": "assistant-programmer",
     "name": "সহকারী প্রোগ্রামার",
-    "exam": "BPSC নন-ক্যাডার · ৯ম গ্রেড",
+    "exam": "বিপিএসসি, বিভিন্ন দপ্তর ও সমন্বিত ব্যাংকের নিয়োগ",
+    "sector": "govt",
+    "studyPlan": [
+      "প্রথমে সিলেবাস পাতায় নিজের নিয়োগকারী ও সাল মিলিয়ে দেখুন। বিপিএসসির বাছাই, সমন্বিত ব্যাংকের লিখিত এবং দপ্তরের ব্যবহারিক পরীক্ষার জন্য আলাদা সময় রাখুন।",
+      "আগের একটি প্রশ্নপত্র দেখে দুর্বল বিষয় চিহ্নিত করুন। বিপিএসসির জন্য বাংলা, ইংরেজি ও সাধারণ জ্ঞানের পাশাপাশি প্রোগ্রামিং, ডেটাবেজ, নেটওয়ার্ক ও অপারেটিং সিস্টেম পড়ুন।",
+      "লিখিত ও ব্যবহারিকে ছোট প্রোগ্রাম চালিয়ে আউটপুট মিলিয়ে নিন। ডেটাবেজে কয়েকটি নমুনা সারি বানিয়ে নিজের SQL চালান।",
+      "বিষয়ভিত্তিক প্র্যাকটিস শেষে বিপিএসসি ধাঁচের মক দিন। ভুলের কারণ লিখে সেই বিষয় পরের দিন আবার চেষ্টা করুন।"
+    ],
     "bank": "../assistant-programmer/Question Bank.md",
     "bankSnapshot": "assistant-programmer-imported.json",
     "questionFile": "assistant-programmer.txt",
-    "reviewed": "2026-12-21",
+    "reviewed": "2026-12-22",
     "patternLabel": "BPSC নন-ক্যাডার",
     "patternSource": "https://bpsc.gov.bd/pages/static-pages/691997b9933eb65569dde757",
     "writtenPattern": "লিখিত · ২০০ নম্বর · ৪ ঘণ্টা",
     "mock": {
-      "minutes": 60,
+      "label": "বিপিএসসি সমন্বিত বাছাইয়ের অনুপাতে সংক্ষিপ্ত মক",
+      "questionFile": "assistant-programmer-mock.txt",
+      "minutes": 12,
       "penalty": 0.5,
-      "distribution": {"bangla": 20, "english": 20, "gk": 20, "technical": 40}
+      "distribution": {"bangla": 4, "english": 4, "gk": 4, "technical": 8}
     },
     "groups": [
       {"id":"bangla","name":"বাংলা","symbol":"অ","color":"green","description":"ব্যাকরণ, সাহিত্য ও লিখিত অনুশীলন"},
@@ -146,23 +155,25 @@
   {
     "id": "bank-ad-general",
     "name": "বাংলাদেশ ব্যাংক · সহকারী পরিচালক (সাধারণ)",
-    "exam": "নিজস্ব নিয়োগ · Job ID 302 (২০২৬)",
+    "exam": "বাংলাদেশ ব্যাংকের নিজস্ব নিয়োগ · Job ID 302 (২০২৬)",
+    "sector": "govt",
+    "studyPlan": [
+      "নম্বর বণ্টন দেখে বিষয় ধরে সময় ভাগ করুন। শুরুতে একটি বিগত প্রশ্নপত্র সময় ধরে সমাধান করে কোথায় বেশি সময় লাগছে লিখুন।",
+      "প্রতিদিন শতকরা, সুদ ও অনুপাতের পাশাপাশি শর্তভিত্তিক যুক্তি অনুশীলন করুন। ব্যাংকিংয়ের জন্য বাংলাদেশ ব্যাংক থেকে মুদ্রানীতি এবং লেনদেন নিষ্পত্তির ধারণা পড়ুন।",
+      "লিখিতের জন্য সপ্তাহে অন্তত একবার সাম্প্রতিক বিষয়ে বাংলা ও ইংরেজিতে লিখুন এবং একটি বাংলা অনুচ্ছেদ ইংরেজিতে অনুবাদ করুন।",
+      "মক শেষে ভুল উত্তরের ব্যাখ্যা পড়ুন। হিসাবের ভুল, নিয়মের ভুল ও সময়ের অভাব আলাদা করে লিখলে কোনটি আবার পড়তে হবে বোঝা যায়।"
+    ],
     "questionFile": "bank-ad-general.txt",
     "reviewed": "2026-12-22",
     "patternLabel": "বাংলাদেশ ব্যাংক · সিলেবাস বিজ্ঞপ্তি",
     "patternSource": "https://erecruitment.bb.org.bd/career/20260504_bb_38.pdf",
     "writtenPattern": "লিখিত · ২০০ নম্বর · ২ ঘণ্টা",
     "mock": {
-      "minutes": 60,
+      "label": "Job ID 302-এর প্রিলিমিনারির অনুপাতে সংক্ষিপ্ত মক",
+      "questionFile": "bank-ad-general-mock.txt",
+      "minutes": 12,
       "penalty": 0.25,
-      "distribution": {
-        "bangla": 20,
-        "english": 20,
-        "math": 20,
-        "banking": 10,
-        "reasoning": 20,
-        "ict": 10
-      }
+      "distribution": {"bangla": 4, "english": 4, "math": 4, "banking": 2, "reasoning": 4, "ict": 2}
     },
     "groups": [
       {

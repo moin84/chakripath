@@ -8,17 +8,23 @@ const search = document.querySelector('#search');
 const searchInput = document.querySelector('#search-input');
 const numberFormat = new Intl.NumberFormat('bn-BD', { maximumFractionDigits: 2 });
 const storageKey = 'chakripath.progress.v1';
+const jobTypes = [
+  ['govt', 'সরকারি চাকরি', 'shield', 'সরকারি নিয়োগের পদ ধরে প্রস্তুতি নিন।'],
+  ['private', 'বেসরকারি চাকরি', 'work', 'এই বিভাগে পদের প্রস্তুতি যোগ হলে এখানে দেখা যাবে।'],
+];
 const navigation = [
-  ['home', 'home', 'প্রস্তুতির হোম'],
-  ['study', 'book', 'পড়ার গাইড'],
-  ['exams', 'exam', 'পরীক্ষার কাঠামো'],
-  ['practice', 'target', 'MCQ অনুশীলন'],
-  ['written', 'pen', 'লিখিত অনুশীলন'],
-  ['mock', 'clock', 'মডেল টেস্ট'],
+  ['home', 'home', 'পদের প্রস্তুতি'],
+  ['exams', 'exam', 'সিলেবাস'],
+  ['papers', 'archive', 'বিগত প্রশ্ন'],
+  ['practice', 'target', 'প্র্যাকটিস'],
+  ['mock', 'clock', 'মক টেস্ট'],
+  ['study', 'book', 'রেফারেন্স ও পড়ার পরিকল্পনা'],
   ['progress', 'chart', 'আমার অগ্রগতি'],
 ];
 const icons = {
   exam: '<path d="M7 3h7l4 4v14H6V3zM13 3v5h5M9 12h6m-6 4h6"></path>',
+  archive: '<path d="M4 4h16v4H4zM6 8v12h12V8m-8 4h4"/>',
+  work: '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V4h8v3M3 12h18m-11 0v3h4v-3"/>',
   book: '<path d="M12 7v14M3 4h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3z"/>',
   home: '<path d="m3 10 9-7 9 7v10H3zM9 20v-6h6v6"/>',
   target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
@@ -75,8 +81,8 @@ function h(value) {
   })[character]);
 }
 
-function url(view, filter = '', id = category.id) {
-  return '#' + [id, view, filter].filter(Boolean).map(encodeURIComponent).join('/');
+function url(view, filter = '', id = category?.id) {
+  return '#' + [id, view === 'catalog' ? '' : view, filter].filter(Boolean).map(encodeURIComponent).join('/');
 }
 
 function parseRoute() {
@@ -87,9 +93,14 @@ function parseRoute() {
     fields = [];
   }
   const [id, view, filter = ''] = fields;
-  const active = categories.find(item => item.id === id) || categories[0];
-  const valid = [...navigation.map(item => item[0]), 'search'].includes(view);
-  return { category: active, view: valid ? view : 'home', filter };
+  const active = categories.find(item => item.id === id);
+  if (active) {
+    const valid = [...navigation.map(item => item[0]), 'written', 'search'].includes(view);
+    return { category: active, sector: active.sector, view: valid ? view : 'home', filter };
+  }
+  if (id === 'search') return { view: 'search', filter: view || '' };
+  const sector = jobTypes.find(([key]) => key === id)?.[0];
+  return { view: 'catalog', sector, filter: '' };
 }
 
 function button(label, href, style = 'subtle', symbol = '') {
@@ -104,16 +115,12 @@ function bn(value) {
   return numberFormat.format(value);
 }
 
-function countLabel(count, word) {
-  return `${bn(count)}${word === 'MCQ' ? 'টি MCQ' : `টি ${word}`}`;
-}
-
 function groupOf(question) {
   return topics.get(question.topic).group;
 }
 
 function filtered(type, filter = '') {
-  return category.questions.filter(question => question.type === type && (
+  return category.questions.filter(question => !question.mockOnly && question.type === type && (
     !filter || filter === question.topic || filter === groupOf(question) ||
     (filter === 'wrong' && record.attempts[question.id] === false) ||
     filter === question.id
@@ -126,121 +133,117 @@ function pageTitle(title, description) {
 
 function draw() {
   const route = parseRoute();
-  if (!current || current.view !== route.view || current.filter !== route.filter || category.id !== route.category.id) {
+  if (current?.view !== route.view || current?.filter !== route.filter || category !== route.category) {
     practice = { index: 0, picked: null, checked: false, ids: [] };
     writtenPage = 0;
     showMockReview = false;
   }
   current = route;
   category = route.category;
-  topics = new Map(category.topics.map(topic => [topic.id, topic]));
-  record = state[category.id] ||= { attempts: {}, drafts: {}, mock: null, lastResult: null };
-  if (record.mock && !record.mock.result && record.mock.deadline <= Date.now()) {
-    finishMock(false);
-  }
+  topics = new Map((category?.topics || []).map(topic => [topic.id, topic]));
+  record = category ? state[category.id] ||= { attempts: {}, drafts: {}, mock: null, lastResult: null } : null;
+  if (record?.mock && !record.mock.result && record.mock.deadline <= Date.now()) finishMock(false);
 
-  document.title = `${navigation.find(item => item[0] === route.view)?.[2] || 'খোঁজ'} · চাকরিপাঠ`;
-  document.querySelector('#brand').href = url('home');
+  const sector = jobTypes.find(([id]) => id === route.sector);
+  const activeView = route.view === 'written' ? 'practice' : route.view;
+  const viewLabel = navigation.find(([view]) => view === activeView)?.[2];
+  document.title = [route.view === 'search' ? 'খোঁজ' : viewLabel, category?.name || sector?.[1], 'চাকরিপাঠ'].filter(Boolean).join(' · ');
+  document.querySelector('#brand').href = '#';
   document.querySelector('#brand-icon').innerHTML = icon('book');
   document.querySelector('#search-icon').innerHTML = icon('search');
-  document.querySelector('#breadcrumb').innerHTML =
-    `<a href="${url('home')}">চাকরিপাঠ</a>${icon('chevron')}<span>${h(route.view === 'exams' ? 'পরীক্ষার কাঠামো' : category.name)}</span>`;
-  nav.innerHTML = navigation.map(([view, symbol, label]) =>
-    `<a class="nav-link" href="${url(view)}"${view === route.view ? ' aria-current="page"' : ''}>${icon(symbol)}${label}</a>`
-  ).join('');
-  document.querySelector('#sidebar-footer').innerHTML = `<span>পরীক্ষার সরকারি তথ্য</span><br>${external(category.patternLabel || 'পরীক্ষার সরকারি নথি', category.patternSource)}`;
-  document.querySelector('#page-footer').innerHTML = `তথ্য পর্যালোচনা ${h(category.reviewed)} · ${storageOk ? 'অগ্রগতি এই ব্রাউজারে সংরক্ষিত হয়।' : 'ব্রাউজার সংরক্ষণের অনুমতি দিলে পরেরবারও অগ্রগতি দেখা যাবে।'}`;
+  document.querySelector('#breadcrumb').innerHTML = `<a href="#">চাকরিপাঠ</a>` + (sector ?
+    `${icon('chevron')}${category ? `<a href="#${sector[0]}">${sector[1]}</a>${icon('chevron')}<span>${h(category.name)}</span>` : `<span>${sector[1]}</span>`}` : '');
+  const typeLinks = jobTypes.map(([id, label, symbol]) =>
+    `<a class="nav-link" href="#${id}"${!category && route.sector === id ? ' aria-current="page"' : ''}>${icon(symbol)}${label}</a>`).join('');
+  const roleLinks = category ? navigation.map(([view, symbol, label]) =>
+    `<a class="nav-link" href="${url(view)}"${view === activeView ? ' aria-current="page"' : ''}>${icon(symbol)}${label}</a>`).join('') : '';
+  nav.innerHTML = typeLinks + roleLinks;
+  document.querySelector('#sidebar-footer').innerHTML = category ?
+    external(category.patternLabel || 'পরীক্ষার সরকারি নথি', category.patternSource) : '';
+  const storageNote = storageOk ? 'অগ্রগতি এই ব্রাউজারে সংরক্ষিত হয়।' : 'ব্রাউজারে অগ্রগতি সংরক্ষণ করা যাচ্ছে না।';
+  document.querySelector('#page-footer').textContent = category ? `তথ্য পর্যালোচনা ${category.reviewed} · ${storageNote}` : '';
   searchInput.value = route.view === 'search' ? route.filter : '';
   renderMain();
 }
 
 function renderMain() {
   const views = {
-    home: homePage, study: studyPage, exams: examsPage, practice: practicePage,
-    written: writtenPageContent, mock: mockPage, progress: progressPage, search: searchPage,
+    catalog: catalogPage, home: homePage, study: studyPage, exams: examsPage, papers: papersPage,
+    practice: practicePage, written: writtenPageContent, mock: mockPage, progress: progressPage, search: searchPage,
   };
   main.innerHTML = views[current.view]();
   updateTimer();
 }
 
-function homePage() {
-  const subjectCards = category.groups.map(group => {
-    const mcq = filtered('mcq', group.id).length;
-    const written = filtered('written', group.id).length;
-    return `<a class="group-card" href="${url('study', group.id)}">
-      <div class="group-top"><span class="tile-icon ${h(group.color)}">${icons[group.symbol] ? icon(group.symbol) : h(group.symbol)}</span><span class="arrow">${icon('arrow')}</span></div>
-      <h3>${h(group.name)}</h3><p>${h(group.description)}</p>
-      <div class="group-foot">${countLabel(mcq, 'MCQ')} · ${countLabel(written, 'লিখিত')}</div>
-    </a>`;
-  }).join('');
-  const categoryCards = categories.map(item => {
-    const mcq = item.questions.filter(question => question.type === 'mcq').length;
-    return `<a class="category-card ${item.id === category.id ? 'active' : ''}" href="${url('study', '', item.id)}">
-      <div class="category-info"><span class="tile-icon green">${icon('code')}</span><div><h3>${h(item.name)}</h3><p>${h(item.exam)}</p></div></div>
-      <div class="category-stats"><span>${countLabel(mcq, 'MCQ')}</span><span>${countLabel(item.questions.length - mcq, 'লিখিত')}</span>${icon('arrow')}</div>
-    </a>`;
-  }).join('');
-  const done = Object.keys(record.attempts).filter(id => category.questions.some(question => question.id === id)).length;
-  const count = filtered('mcq').length;
-  const technicalTopics = category.topics.filter(topic => topic.group === 'technical');
-  const testTopics = (technicalTopics.length ? technicalTopics : category.topics).slice(0, 3);
-
-  return `<section class="hero">
+function catalogPage() {
+  const selected = jobTypes.find(([id]) => id === current.sector);
+  if (!selected) return `<section class="hero">
     <div class="hero-content">
-      <span class="eyebrow">${icon('shield')}${h(category.exam)}</span>
-      <h1>সরকারি চাকরির<br><span>প্রস্তুতি শুরু করুন</span></h1>
-      <p>${h(category.name)} পরীক্ষার জন্য বিষয়ভিত্তিক পাঠ পড়ুন, প্রশ্ন অনুশীলন করুন, সময় ধরে মডেল টেস্ট দিন।</p>
-      <div class="actions">${button('পড়া শুরু করুন', url('study'), 'primary', 'arrow')}${button('MCQ অনুশীলন', url('practice'), 'subtle', 'play')}</div>
+      <h1>চাকরির <span>প্রস্তুতি</span></h1>
+      <p>পদ বেছে সিলেবাস দেখুন, বিগত প্রশ্ন পড়ুন আর সময় ধরে মক টেস্ট দিন।</p>
     </div>
   </section>
-  <section><header class="section-head"><h2>চাকরির ক্যাটাগরি</h2>${button('পরীক্ষার কাঠামো', url('exams'), 'subtle', 'exam')}</header><div class="category-grid">${categoryCards}</div></section>
-  <section>
-    <header class="section-head"><div><h2>বিষয় ধরে পড়ুন</h2><p>প্রতিটি বিষয়ে কী পড়বেন, শেখার উৎস ও অনুশীলন।</p></div>${button('সব পাঠ', url('study'), 'subtle', 'arrow')}</header>
-    <div class="group-grid">${subjectCards}</div>
-  </section>
-  <section class="home-lower">
-    <div class="panel"><h2>${technicalTopics.length ? 'টেকনিক্যাল প্রস্তুতি' : 'পড়ার শুরু'}</h2><div class="quick-links">${testTopics.map(topic => `<a href="${url('study', topic.id)}">${icon('book')} ${h(topic.title)} <span class="arrow">${icon('chevron')}</span></a>`).join('')}</div></div>
-    <div class="panel"><h2>আমার অগ্রগতি</h2><p class="muted">${bn(done)} / ${bn(count)} MCQ চেষ্টা করেছেন</p>
-      ${progressTrack(done, count)}${button('অগ্রগতি দেখুন', url('progress'), 'subtle', 'chart')}
-    </div>
-  </section>`;
+  <section class="category-grid" aria-label="চাকরির ধরন">${jobTypes.map(([id, label, symbol, description]) => `
+    <a class="category-card" href="#${id}">
+      <div class="category-info"><span class="tile-icon green">${icon(symbol)}</span><div><h2>${label}</h2><p>${description}</p></div></div>
+      <span class="arrow">${icon('arrow')}</span>
+    </a>`).join('')}</section>`;
+  const [id, label, symbol] = selected;
+  const roles = categories.filter(item => item.sector === id);
+  return pageTitle(label, roles.length ? 'যে পদের জন্য প্রস্তুতি নিতে চান, সেটি বেছে নিন।' : 'এখনও কোনো পদের প্রস্তুতি যোগ হয়নি।') +
+    (roles.length ? `<div class="category-grid">${roles.map(item => `<a class="category-card" href="${url('home', '', item.id)}">
+      <div class="category-info"><span class="tile-icon green">${icon(symbol)}</span><div><h2>${h(item.name)}</h2><p>${h(item.exam)}</p></div></div>
+      <span class="arrow">${icon('arrow')}</span>
+    </a>`).join('')}</div>` : '');
+}
+
+function guidesFor(id) {
+  return examGuides.filter(exam => (exam.role || exam.practiceCategory) === id);
+}
+
+function homePage() {
+  const descriptions = {
+    exams: 'নিয়োগভেদে পরীক্ষার ধাপ, বিষয়, সময় ও নম্বর দেখুন।',
+    papers: 'সাল ও নিয়োগ ধরে প্রকাশিত প্রশ্নপত্র দেখুন।',
+    practice: 'ব্যাখ্যাসহ MCQ এবং উত্তর-সংকেতসহ লিখিত প্রশ্ন।',
+    mock: `আলাদা প্রশ্নে ${bn(category.mock.minutes)} মিনিটের পরীক্ষা ও ফলাফল।`,
+    study: 'বিষয়ভিত্তিক পাঠ, নির্ভরযোগ্য উৎস ও পড়ার ধাপ।',
+  };
+  return pageTitle(category.name, category.exam) +
+    `<div class="exam-grid">${navigation.filter(([view]) => descriptions[view]).map(([view, symbol, label]) => `
+      <a class="panel exam-card" href="${url(view)}">
+        <span class="tile-icon green">${icon(symbol)}</span>
+        <h2>${label}</h2><p class="muted">${descriptions[view]}</p>
+        <span class="arrow">${icon('arrow')}</span>
+      </a>`).join('')}</div>`;
 }
 
 function examsPage() {
-  const groups = [
-    ['', 'সব পরীক্ষা'],
-    ['bb', 'বাংলাদেশ ব্যাংক'],
-    ['combined', 'সমন্বিত ব্যাংক'],
-    ['govt', 'সরকারি নিয়োগ'],
-  ];
-  const selected = examGuides.find(exam => exam.id === current.filter);
-  if (selected) return examDetail(selected);
-
-  const group = groups.some(([id]) => id === current.filter) ? current.filter : '';
-  const shown = examGuides.filter(exam => !group || exam.group === group);
-  return pageTitle('পরীক্ষার কাঠামো', 'নিয়োগকারী সংস্থা ও পদ ধরে পরীক্ষার ধাপ, প্রশ্নের ধরন এবং প্রস্তুতি দেখুন।') +
-    `<nav class="tab-list" aria-label="নিয়োগকারী সংস্থা">${groups.map(([id, label]) =>
-      `<a class="tab" href="${url('exams', id)}"${id === group ? ' aria-current="page"' : ''}>${h(label)}</a>`
-    ).join('')}</nav>
-    <div class="exam-grid">${shown.map(exam => `<a class="panel exam-card" href="${url('exams', exam.id)}">
+  const guides = guidesFor(category.id);
+  const selected = guides.find(exam => exam.id === current.filter);
+  if (selected || guides.length === 1) return examDetail(selected || guides[0]);
+  return pageTitle('সিলেবাস', `${category.name} · নিয়োগকারী সংস্থা ও পরীক্ষার সাল মিলিয়ে কাঠামো বেছে নিন।`) +
+    `<div class="exam-grid">${guides.map(exam => `<a class="panel exam-card" href="${url('exams', exam.id)}">
       <span class="eyebrow">${h(exam.authority)}</span>
       <h2>${h(exam.title)}</h2>
       <p class="muted">${h(exam.scope)}</p>
-      <span class="exam-card-link">কাঠামো ও প্রস্তুতি দেখুন ${icon('arrow')}</span>
-    </a>`).join('')}</div>
-    <section class="panel"><h2>নিজের পরীক্ষার কেন্দ্র কীভাবে মিলাবেন</h2>
-      <ol class="read-list">
-        <li>নিয়োগ বিজ্ঞপ্তির পদ ও Job ID বা বিজ্ঞপ্তি নম্বর মিলিয়ে পরীক্ষার নোটিশ খুঁজুন।</li>
-        <li>প্রবেশপত্র ও আসনবিন্যাসে নিজের রোল, কেন্দ্রের ঠিকানা ও রিপোর্টিং সময় মিলিয়ে নিন। সংশোধিত নোটিশ থাকলে সেটি দেখুন।</li>
-        <li>অনুমোদিত কাগজপত্র ও উপকরণের তালিকা দেখুন। পরের ধাপে আগের প্রবেশপত্র চলবে কি না, সেটিও নোটিশে মিলিয়ে নিন।</li>
-      </ol>
-    </section>`;
+      <span class="exam-card-link">সিলেবাস ও পরীক্ষার ধাপ ${icon('arrow')}</span>
+    </a>`).join('')}</div>`;
+}
+
+function papersPage() {
+  const guides = guidesFor(category.id).filter(exam => exam.pastPapers?.length);
+  const selected = guides.find(exam => exam.id === current.filter);
+  return pageTitle('বিগত বছরের প্রশ্ন', category.name) +
+    (selected ? `<div class="actions exam-back">${button('সব নিয়োগের প্রশ্ন', url('papers'), 'subtle', 'back')}</div>` : '') +
+    `<div class="content-stack">${(selected ? [selected] : guides).map(exam => pastPapersSection(exam)).join('')}</div>`;
 }
 
 function examDetail(exam) {
   const [exampleType, prompt, answer] = exam.example;
-  return `<div class="actions exam-back">${button('সব পরীক্ষার কাঠামো', url('exams', exam.group), 'subtle', 'back')}</div>` +
+  return (guidesFor(category.id).length > 1 ? `<div class="actions exam-back">${button('সব নিয়োগের সিলেবাস', url('exams'), 'subtle', 'back')}</div>` : '') +
     pageTitle(exam.title, `${exam.authority} · ${exam.scope}`) +
+    (exam.pastPapers?.length ? `<div class="actions exam-back">${button('এই নিয়োগের বিগত প্রশ্ন', url('papers', exam.id), 'subtle', 'archive')}</div>` : '') +
     `<section class="panel exam-overview">
       <div><h2>পরীক্ষা কীভাবে হয়</h2><p>${h(exam.procedure)}</p></div>
       <div><h2>কেন্দ্র ও আসনবিন্যাস</h2><p>${h(exam.center)}</p></div>
@@ -262,7 +265,6 @@ function examDetail(exam) {
       ${exam.options ? `<ol class="read-list" type="a">${exam.options.map(option => `<li>${h(option)}</li>`).join('')}</ol>` : ''}
       <details><summary>উত্তর-সংকেত দেখুন</summary><div class="example answer-text">${h(answer)}</div></details>
     </section>
-    ${exam.pastPapers ? pastPapersSection(exam.pastPapers) : ''}
     <section class="panel">
       <h2>বিজ্ঞপ্তি ও প্রশ্নের উৎস</h2>
       <ul class="resource-list exam-resources">${exam.sources.map(([title, href]) =>
@@ -270,13 +272,12 @@ function examDetail(exam) {
     </section>`;
 }
 
-function pastPapersSection(papers) {
+function pastPapersSection(exam) {
   return `<section class="panel">
-    <h2>বিগত পরীক্ষার প্রশ্ন</h2>
-    <p class="muted">বাছাই করা প্রশ্ন নিজের ভাষায় দেওয়া হয়েছে। প্রকাশিত প্রশ্নপত্র সংশ্লিষ্ট লিংকে দেখুন।</p>
-    <ul class="resource-list exam-resources">${papers.map(({ date, type, url, sample }) => `
+    <h2>${h(exam.authority)}</h2>
+    <ul class="resource-list exam-resources">${exam.pastPapers.map(({ date, type, url, sample }) => `
       <li>
-        ${external(`${date} · ${type} প্রশ্নপত্র`, url)}
+        ${url ? external(`${date} · ${type} প্রশ্নপত্র`, url) : `<strong>${h(date)} · ${h(type)}</strong>`}
         ${sample ? `<details><summary>বাছাই করা প্রশ্ন ও সমাধান</summary><p>${h(sample[0])}</p><div class="example answer-text">${h(sample[1])}</div></details>` : ''}
       </li>`).join('')}
     </ul>
@@ -314,9 +315,10 @@ function tabs(view, extras = []) {
 
 function studyPage() {
   const shown = category.topics.filter(topic => !current.filter || [topic.id, topic.group].includes(current.filter));
-  const exam = examGuides.find(guide => guide.practiceCategory === category.id && guide.pastPapers);
-  return pageTitle('পড়ার গাইড', `${category.name} · বিষয় ধরে পাঠ, উদাহরণ ও পড়ার উৎস`) +
-    (exam ? `<div class="actions exam-back">${button('সিলেবাস ও বিগত প্রশ্ন', url('exams', exam.id), 'subtle', 'exam')}</div>` : '') +
+  return pageTitle('রেফারেন্স ও পড়ার পরিকল্পনা', category.name) +
+    (!current.filter ? `<section class="panel"><h2>কীভাবে পড়বেন</h2>
+      <ol class="read-list">${category.studyPlan.map(step => `<li>${h(step)}</li>`).join('')}</ol>
+    </section>` : '') +
     tabs('study') + `<div class="content-stack">${shown.map((topic, index) => `
       <details class="panel"${index === 0 ? ' open' : ''}>
         <summary>${h(topic.title)} ${icon('chevron')}</summary>
@@ -328,11 +330,7 @@ function studyPage() {
           ).join('')}</ul>
           <div class="actions">${filtered('mcq', topic.id).length ? button('সম্পর্কিত MCQ', url('practice', topic.id), 'primary', 'target') : ''}${filtered('written', topic.id).length ? button('লিখিত প্রশ্ন', url('written', topic.id), 'subtle', 'pen') : ''}</div>
         </div>
-      </details>`).join('') || empty('এই বিষয়ের পাঠ পাওয়া যায়নি।', 'study')}</div>
-    <section class="panel"><h2>পরীক্ষার ধরন</h2>
-      <p class="muted">${bn(mockSize())} MCQ · ${bn(category.mock.minutes)} মিনিট · প্রতি ভুলে ${bn(category.mock.penalty)} নম্বর কাটা হয়<br>${h(category.writtenPattern)}</p>
-      <div class="source-links">${external('সরকারি নীতিমালা', category.patternSource)}</div>
-    </section>`;
+      </details>`).join('') || empty('এই বিষয়ের পাঠ পাওয়া যায়নি।', 'study')}</div>`;
 }
 
 function richText(text) {
@@ -365,12 +363,19 @@ function empty(message, view) {
   return `<div class="panel"><p>${h(message)}</p>${button('সব দেখুন', url(view))}</div>`;
 }
 
+function practiceMode() {
+  return `<nav class="tab-list" aria-label="অনুশীলনের ধরন">
+    <a class="tab" href="${url('practice')}"${current.view === 'practice' ? ' aria-current="page"' : ''}>বহুনির্বাচনী (MCQ)</a>
+    <a class="tab" href="${url('written')}"${current.view === 'written' ? ' aria-current="page"' : ''}>লিখিত</a>
+  </nav>`;
+}
+
 function practicePage() {
   const matches = filtered('mcq', current.filter);
   if (!practice.ids.length) practice.ids = matches.map(question => question.id);
   const list = practice.ids.map(id => category.questions.find(question => question.id === id));
   const title = pageTitle('MCQ অনুশীলন', 'উত্তর বেছে যাচাই করুন। ভুল প্রশ্ন পরে আবার অনুশীলন করতে পারবেন।');
-  const filters = tabs('practice', [['wrong', 'ভুল প্রশ্ন']]);
+  const filters = practiceMode() + tabs('practice', [['wrong', 'ভুল প্রশ্ন']]);
   if (!list.length) return title + filters + empty('এই তালিকায় এখন কোনো প্রশ্ন নেই।', 'practice');
   const question = list[practice.index];
   const feedback = practice.checked ? `<p id="answer-feedback" tabindex="-1" role="status" class="feedback${practice.picked === question.answer ? '' : ' incorrect'}">
@@ -397,7 +402,7 @@ function writtenPageContent() {
   const list = filtered('written', current.filter);
   const pageSize = 6;
   const pages = Math.ceil(list.length / pageSize);
-  return pageTitle('লিখিত অনুশীলন', 'আগে নিজের উত্তর লিখুন, তারপর উত্তর-সংকেতের সঙ্গে মিলিয়ে দেখুন।') + tabs('written') +
+  return pageTitle('লিখিত অনুশীলন', 'আগে নিজের উত্তর লিখুন, তারপর উত্তর-সংকেতের সঙ্গে মিলিয়ে দেখুন।') + practiceMode() + tabs('written') +
     (list.length ? `<div class="content-stack">${list.slice(writtenPage * pageSize, (writtenPage + 1) * pageSize).map((question, index) =>
       `<details class="panel"${index === 0 ? ' open' : ''}>
         <summary><span><span class="eyebrow">${question.id} · ${h(topics.get(question.topic).title)}</span><br>${h(question.prompt.split('\n')[0].slice(0, 115))}${question.prompt.length > 115 ? '…' : ''}</span>${icon('chevron')}</summary>
@@ -433,10 +438,12 @@ function shuffle(list) {
 }
 
 function startMock() {
-  const ids = Object.entries(category.mock.distribution).flatMap(([group, count]) =>
-    shuffle(filtered('mcq', group)).slice(0, count).map(question => question.id)
+  const { distribution, minutes, penalty } = category.mock;
+  const pool = category.questions.filter(question => question.mockOnly);
+  const ids = Object.entries(distribution).flatMap(([group, count]) =>
+    shuffle(pool.filter(question => groupOf(question) === group)).slice(0, count).map(question => question.id)
   );
-  record.mock = { ids, answers: {}, index: 0, deadline: Date.now() + category.mock.minutes * 60000, result: null };
+  record.mock = { ids, answers: {}, index: 0, deadline: Date.now() + minutes * 60000, penalty, result: null };
   showMockReview = false;
   saveState();
   renderMain();
@@ -460,14 +467,14 @@ function finishMock(render = true) {
     } else if (answer === question.answer) {
       correct += 1;
       summary.correct += 1;
-      record.attempts[id] = true;
+      if (!question.mockOnly) record.attempts[id] = true;
     } else {
       incorrect += 1;
       summary.incorrect += 1;
-      record.attempts[id] = false;
+      if (!question.mockOnly) record.attempts[id] = false;
     }
   }
-  test.result = { correct, incorrect, blank: test.ids.length - correct - incorrect, score: correct - category.mock.penalty * incorrect, breakdown, date: new Date().toISOString() };
+  test.result = { correct, incorrect, blank: test.ids.length - correct - incorrect, score: correct - (test.penalty ?? category.mock.penalty) * incorrect, breakdown, date: new Date().toISOString() };
   record.lastResult = test.result;
   saveState();
   if (render && current.view === 'mock') {
@@ -477,13 +484,14 @@ function finishMock(render = true) {
 }
 
 function mockPage() {
-  const title = pageTitle('মডেল টেস্ট', 'বাছাই পরীক্ষার মানবণ্টন ও সময় ধরে পূর্ণ অনুশীলন।');
+  const title = pageTitle('মক টেস্ট', category.mock.label);
   const test = record.mock;
-  if (!test) return title + `<section class="panel quiz"><h2>পূর্ণাঙ্গ MCQ পরীক্ষা</h2>
-    <p class="muted">${bn(mockSize())} প্রশ্ন · ${bn(category.mock.minutes)} মিনিট · প্রতি ভুলে ${bn(category.mock.penalty)} নম্বর কাটা হবে।</p>
+  if (!test) return title + `<section class="panel quiz"><h2>সময় ধরে বহুনির্বাচনী পরীক্ষা</h2>
+    <p class="muted">${bn(mockSize())} প্রশ্ন · ${bn(category.mock.minutes)} মিনিট · সঠিক উত্তরে ১ নম্বর · প্রতি ভুলে ${bn(category.mock.penalty)} নম্বর কাটা হবে।</p>
+    <p class="muted">সময় শেষ হলে পরীক্ষা জমা হবে। তারপর স্কোর ও উত্তর দেখা যাবে।</p>
     <ul class="read-list">${category.groups.filter(group => category.mock.distribution[group.id]).map(group => `<li>${h(group.name)} · ${bn(category.mock.distribution[group.id])} প্রশ্ন</li>`).join('')}</ul>
     <div class="actions"><button class="btn primary" data-action="mock-start">${icon('play')} পরীক্ষা শুরু করুন</button></div>
-    <div class="source-links">${external('সরকারি পরীক্ষার কাঠামো', category.patternSource)}</div></section>`;
+    <div class="source-links">${button('পূর্ণ পরীক্ষার সিলেবাস', url('exams'), 'subtle', 'exam')}</div></section>`;
   if (test.result) return title + mockResults(test);
   const questions = test.ids.map(id => category.questions.find(question => question.id === id));
   const question = questions[test.index];
@@ -549,25 +557,27 @@ function progressPage() {
 
 function searchPage() {
   const query = current.filter.trim().toLocaleLowerCase('bn');
-  const examHits = query ? examGuides.filter(exam =>
-    [exam.title, exam.authority, exam.scope].join(' ').toLocaleLowerCase('bn').includes(query)
-  ) : [];
-  const lessonHits = query ? category.topics.filter(topic =>
-    [topic.title, ...topic.read, topic.lesson].join(' ').toLocaleLowerCase('bn').includes(query)
-  ) : [];
-  const hits = query ? category.questions.filter(question =>
-    `${question.id} ${question.prompt}`.toLocaleLowerCase('bn').includes(query)
-  ) : [];
-  return pageTitle('খোঁজের ফল', `“${current.filter}” · ${bn(examHits.length)} পরীক্ষা, ${bn(lessonHits.length)} পাঠ ও ${bn(hits.length)} প্রশ্ন`) +
-    `<div class="content-stack">${examHits.map(exam =>
-      `<a class="panel row" href="${url('exams', exam.id)}"><strong>${h(exam.title)} · ${h(exam.authority)}</strong>${icon('arrow')}</a>`
+  const matches = value => query && value.toLocaleLowerCase('bn').includes(query);
+  const roles = category ? [category] : categories;
+  const roleHits = category ? [] : roles.filter(item => matches(`${item.name} ${item.exam}`));
+  const examHits = roles.flatMap(item => guidesFor(item.id)
+    .filter(exam => matches(`${exam.title} ${exam.authority} ${exam.scope}`))
+    .map(exam => [item.id, exam]));
+  const lessonHits = (category?.topics || []).filter(topic => matches([topic.title, ...topic.read, topic.lesson].join(' ')));
+  const hits = (category?.questions || []).filter(question => !question.mockOnly && matches(`${question.id} ${question.prompt}`));
+  const count = roleHits.length + examHits.length + lessonHits.length + hits.length;
+  return pageTitle('খোঁজের ফল', `“${current.filter}” · ${bn(count)}টি ফল`) +
+    `<div class="content-stack">${roleHits.map(item =>
+      `<a class="panel row" href="${url('home', '', item.id)}"><strong>${h(item.name)}</strong>${icon('arrow')}</a>`
+    ).join('')}${examHits.map(([id, exam]) =>
+      `<a class="panel row" href="${url('exams', exam.id, id)}"><strong>${h(exam.title)} · ${h(exam.authority)}</strong>${icon('arrow')}</a>`
     ).join('')}${lessonHits.map(topic =>
       `<a class="panel row" href="${url('study', topic.id)}"><strong>${h(topic.title)}</strong>${icon('arrow')}</a>`
     ).join('')}${hits.map(question =>
       `<a class="panel row" href="${url(question.type === 'mcq' ? 'practice' : 'written', question.id)}">
         <strong>${question.id} · ${questionLabel[question.type]} · ${h(question.prompt.split('\n')[0].slice(0, 155))}</strong>${icon('arrow')}
       </a>`
-    ).join('')}${!hits.length && !lessonHits.length && !examHits.length ? empty('অন্য শব্দ বা প্রশ্নের আইডি দিয়ে খুঁজে দেখুন।', 'study') : ''}</div>`;
+    ).join('')}${!count ? `<div class="panel"><p>অন্য শব্দ বা প্রশ্নের আইডি দিয়ে খুঁজে দেখুন।</p></div>` : ''}</div>`;
 }
 
 function updateTimer() {

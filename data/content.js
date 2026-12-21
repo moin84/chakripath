@@ -2,22 +2,31 @@ window.GOVT_PREP_DATA = [
   {
     "id": "assistant-programmer",
     "name": "সহকারী প্রোগ্রামার",
-    "exam": "BPSC নন-ক্যাডার · ৯ম গ্রেড",
+    "exam": "বিপিএসসি, বিভিন্ন দপ্তর ও সমন্বিত ব্যাংকের নিয়োগ",
+    "sector": "govt",
+    "studyPlan": [
+      "প্রথমে সিলেবাস পাতায় নিজের নিয়োগকারী ও সাল মিলিয়ে দেখুন। বিপিএসসির বাছাই, সমন্বিত ব্যাংকের লিখিত এবং দপ্তরের ব্যবহারিক পরীক্ষার জন্য আলাদা সময় রাখুন।",
+      "আগের একটি প্রশ্নপত্র দেখে দুর্বল বিষয় চিহ্নিত করুন। বিপিএসসির জন্য বাংলা, ইংরেজি ও সাধারণ জ্ঞানের পাশাপাশি প্রোগ্রামিং, ডেটাবেজ, নেটওয়ার্ক ও অপারেটিং সিস্টেম পড়ুন।",
+      "লিখিত ও ব্যবহারিকে ছোট প্রোগ্রাম চালিয়ে আউটপুট মিলিয়ে নিন। ডেটাবেজে কয়েকটি নমুনা সারি বানিয়ে নিজের SQL চালান।",
+      "বিষয়ভিত্তিক প্র্যাকটিস শেষে বিপিএসসি ধাঁচের মক দিন। ভুলের কারণ লিখে সেই বিষয় পরের দিন আবার চেষ্টা করুন।"
+    ],
     "bank": "../assistant-programmer/Question Bank.md",
     "bankSnapshot": "assistant-programmer-imported.json",
     "questionFile": "assistant-programmer.txt",
-    "reviewed": "2026-12-21",
+    "reviewed": "2026-12-22",
     "patternLabel": "BPSC নন-ক্যাডার",
     "patternSource": "https://bpsc.gov.bd/pages/static-pages/691997b9933eb65569dde757",
     "writtenPattern": "লিখিত · ২০০ নম্বর · ৪ ঘণ্টা",
     "mock": {
-      "minutes": 60,
+      "label": "বিপিএসসি সমন্বিত বাছাইয়ের অনুপাতে সংক্ষিপ্ত মক",
+      "questionFile": "assistant-programmer-mock.txt",
+      "minutes": 12,
       "penalty": 0.5,
       "distribution": {
-        "bangla": 20,
-        "english": 20,
-        "gk": 20,
-        "technical": 40
+        "bangla": 4,
+        "english": 4,
+        "gk": 4,
+        "technical": 8
       }
     },
     "groups": [
@@ -4367,28 +4376,357 @@ window.GOVT_PREP_DATA = [
         "sources": [],
         "explanation": "ডেটা সংগ্রহ, প্রিপ্রসেসিং, মডেল সিলেকশন, ট্রেইনিং, ইভ্যালুয়েশন, ডিপ্লয়মেন্ট।",
         "type": "written"
+      },
+      {
+        "id": "APM-001",
+        "topic": "bangla",
+        "prompt": "‘যিনি আগে জন্মেছেন’ এক কথায় কী?",
+        "sources": [],
+        "explanation": "অগ্রজ শব্দে অগ্র মানে আগে এবং জ বোঝায় জন্মেছেন।",
+        "type": "mcq",
+        "options": [
+          "অগ্রজ",
+          "অনুজ",
+          "সহজাত",
+          "সহোদর"
+        ],
+        "answer": 0,
+        "mockOnly": true
+      },
+      {
+        "id": "APM-002",
+        "topic": "bangla",
+        "prompt": "‘দিনরাত’ কোন সমাস?",
+        "sources": [],
+        "explanation": "দিন ও রাত দুই পদই সমানভাবে প্রধান।",
+        "type": "mcq",
+        "options": [
+          "কর্মধারয়",
+          "বহুব্রীহি",
+          "দ্বিগু",
+          "দ্বন্দ্ব"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "APM-003",
+        "topic": "bangla",
+        "prompt": "‘উত্থান’ শব্দের বিপরীতার্থক শব্দ কোনটি?",
+        "sources": [],
+        "explanation": "উত্থান মানে ওপরে ওঠা বা উন্নতি, পতন মানে নিচে পড়ে যাওয়া বা অবনতি।",
+        "type": "mcq",
+        "options": [
+          "পতন",
+          "উন্নতি",
+          "প্রত্যাবর্তন",
+          "উদ্ভব"
+        ],
+        "answer": 0,
+        "mockOnly": true
+      },
+      {
+        "id": "APM-004",
+        "topic": "bangla",
+        "prompt": "শুদ্ধ বানান বেছে নিন।",
+        "sources": [],
+        "explanation": "সংশ্লিষ্ট বা সহযোগী অর্থে প্রমিত বানান আনুষঙ্গিক।",
+        "type": "mcq",
+        "options": [
+          "আনুশঙ্গিক",
+          "আনুষঙ্গিক",
+          "অনুষঙ্গিক",
+          "আনুসঙ্গিক"
+        ],
+        "answer": 1,
+        "mockOnly": true
+      },
+      {
+        "id": "APM-005",
+        "topic": "english",
+        "prompt": "Complete the sentence. The results depend ___ the quality of the input.",
+        "sources": [],
+        "explanation": "কোনো কিছুর ওপর নির্ভরতা বোঝাতে depend on বসে।",
+        "type": "mcq",
+        "options": [
+          "on",
+          "to",
+          "at",
+          "for"
+        ],
+        "answer": 0,
+        "mockOnly": true
+      },
+      {
+        "id": "APM-006",
+        "topic": "english",
+        "prompt": "Choose the correct form. Had the train left earlier, we ___ it.",
+        "sources": [],
+        "explanation": "অতীতের কাল্পনিক শর্তে ফল বোঝাতে would have + past participle বসে।",
+        "type": "mcq",
+        "options": [
+          "will miss",
+          "had missed",
+          "will have missed",
+          "would have missed"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "APM-007",
+        "topic": "english",
+        "prompt": "Which word is the opposite of ‘transparent’ when describing a material?",
+        "sources": [],
+        "explanation": "Opaque বস্তুর ভেতর দিয়ে দেখা যায় না।",
+        "type": "mcq",
+        "options": [
+          "flexible",
+          "smooth",
+          "fragile",
+          "opaque"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "APM-008",
+        "topic": "english",
+        "prompt": "Choose the correct expression. The consultant gave us ___.",
+        "sources": [],
+        "explanation": "Advice গণনা করা যায় না। আলাদা পরামর্শ গুনতে pieces of advice বলা হয়।",
+        "type": "mcq",
+        "options": [
+          "two piece of advices",
+          "two pieces of advice",
+          "two advices",
+          "an advice and advice"
+        ],
+        "answer": 1,
+        "mockOnly": true
+      },
+      {
+        "id": "APM-009",
+        "topic": "gk",
+        "prompt": "বাংলাদেশের সংবিধান কার্যকর হয় কবে?",
+        "sources": [],
+        "explanation": "সংবিধান ৪ নভেম্বর গৃহীত হয় এবং ১৬ ডিসেম্বর ১৯৭২ কার্যকর হয়।",
+        "type": "mcq",
+        "options": [
+          "১০ এপ্রিল ১৯৭১",
+          "২৬ মার্চ ১৯৭১",
+          "১৬ ডিসেম্বর ১৯৭২",
+          "৪ নভেম্বর ১৯৭২"
+        ],
+        "answer": 2,
+        "mockOnly": true
+      },
+      {
+        "id": "APM-010",
+        "topic": "gk",
+        "prompt": "ভূমিকম্পের তরঙ্গ রেকর্ড করে কোন যন্ত্র?",
+        "sources": [],
+        "explanation": "সিসমোগ্রাফ ভূমির কম্পন রেকর্ড করে।",
+        "type": "mcq",
+        "options": [
+          "সিসমোগ্রাফ",
+          "অ্যানিমোমিটার",
+          "ব্যারোমিটার",
+          "হাইগ্রোমিটার"
+        ],
+        "answer": 0,
+        "mockOnly": true
+      },
+      {
+        "id": "APM-011",
+        "topic": "gk",
+        "prompt": "আন্তর্জাতিক বিচার আদালতের সদর দপ্তর কোন শহরে?",
+        "sources": [],
+        "explanation": "আন্তর্জাতিক বিচার আদালত নেদারল্যান্ডসের দ্য হেগে অবস্থিত।",
+        "type": "mcq",
+        "options": [
+          "রোম",
+          "প্যারিস",
+          "দ্য হেগ",
+          "ভিয়েনা"
+        ],
+        "answer": 2,
+        "mockOnly": true
+      },
+      {
+        "id": "APM-012",
+        "topic": "gk",
+        "prompt": "বায়ুমণ্ডলে ওজোন স্তরের অধিকাংশ কোন স্তরে?",
+        "sources": [],
+        "explanation": "ওজোন স্তরের অধিকাংশ স্ট্র্যাটোস্ফিয়ারে থাকে।",
+        "type": "mcq",
+        "options": [
+          "ট্রপোস্ফিয়ার",
+          "মেসোস্ফিয়ার",
+          "স্ট্র্যাটোস্ফিয়ার",
+          "থার্মোস্ফিয়ার"
+        ],
+        "answer": 2,
+        "mockOnly": true
+      },
+      {
+        "id": "APM-013",
+        "topic": "programming",
+        "prompt": "C-তে int x = 7; লিখে x % 3 হিসাব করলে ফল কী?",
+        "sources": [],
+        "explanation": "৭-কে ৩ দিয়ে ভাগ করলে ভাগশেষ ১। % ভাগশেষ দেয়।",
+        "type": "mcq",
+        "options": [
+          "7",
+          "2",
+          "3",
+          "1"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "APM-014",
+        "topic": "programming",
+        "prompt": "C-তে for (int i = 1; i <= 5; i += 2) লুপের দেহ কয়বার চলবে?",
+        "sources": [],
+        "explanation": "i-এর মান ১, ৩ ও ৫ হলে দেহ চলে। ৭ হলে শর্ত মেলে না।",
+        "type": "mcq",
+        "options": [
+          "৪",
+          "৫",
+          "৩",
+          "২"
+        ],
+        "answer": 2,
+        "mockOnly": true
+      },
+      {
+        "id": "APM-015",
+        "topic": "algorithms",
+        "prompt": "৩, ৭, ১১, ১৮, ২৪-এর সাজানো তালিকায় বাইনারি সার্চে প্রথমে ১১ দেখা হলো। ১৮ খুঁজতে কোন অংশে যাবেন?",
+        "sources": [],
+        "explanation": "১৮ মাঝের মান ১১ থেকে বড়, তাই ডান অংশে খুঁজতে হবে।",
+        "type": "mcq",
+        "options": [
+          "৩ ও ৭",
+          "শুধু ১১",
+          "শুধু ২৪",
+          "১৮ ও ২৪"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "APM-016",
+        "topic": "algorithms",
+        "prompt": "খালি স্ট্যাকে ৪, তারপর ৯, তারপর ২ ঢোকানো হলো। পরপর দুইবার pop করলে কী বের হবে?",
+        "sources": [],
+        "explanation": "স্ট্যাক থেকে সর্বশেষ ঢোকানো মান আগে বের হয়।",
+        "type": "mcq",
+        "options": [
+          "২, তারপর ৪",
+          "৪, তারপর ৯",
+          "৯, তারপর ২",
+          "২, তারপর ৯"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "APM-017",
+        "topic": "database",
+        "prompt": "orders টেবিলে পাঁচটি সারি আছে, যার একটি amount হলো NULL। COUNT(amount) কত দেবে?",
+        "sources": [],
+        "explanation": "COUNT(column) শুধু NULL নয় এমন মান গোনে।",
+        "type": "mcq",
+        "options": [
+          "০",
+          "৫",
+          "৪",
+          "১"
+        ],
+        "answer": 2,
+        "mockOnly": true
+      },
+      {
+        "id": "APM-018",
+        "topic": "database",
+        "prompt": "একই বিভাগের কর্মীদের গড় বেতন এক সারিতে বের করতে কোন SQL clause ব্যবহার করবেন?",
+        "sources": [],
+        "explanation": "GROUP BY বিভাগের সারিগুলোকে দলে রাখে। প্রতি দলে AVG দিয়ে গড় করা যায়।",
+        "type": "mcq",
+        "options": [
+          "ORDER BY",
+          "GROUP BY",
+          "LIMIT",
+          "DISTINCT"
+        ],
+        "answer": 1,
+        "mockOnly": true
+      },
+      {
+        "id": "APM-019",
+        "topic": "networking",
+        "prompt": "সাধারণ লোকাল নেটওয়ার্কে একটি সুইচ শেখা MAC ঠিকানা ব্যবহার করে কী করে?",
+        "sources": [],
+        "explanation": "সুইচের টেবিল কোন MAC ঠিকানা কোন পোর্টে পৌঁছায় তা মনে রাখে।",
+        "type": "mcq",
+        "options": [
+          "প্রসেসরের কাজ ভাগ করে",
+          "ওয়েবপেজের লেখা সাজায়",
+          "ডোমেইনের আইপি ঠিকানা খুঁজে দেয়",
+          "নির্দিষ্ট পোর্টে ইথারনেট ফ্রেম পাঠায়"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "APM-020",
+        "topic": "systems",
+        "prompt": "দশমিক ১৩-এর বাইনারি রূপ কোনটি?",
+        "sources": [],
+        "explanation": "১৩ = ৮ + ৪ + ১। চার স্থানে বিট যথাক্রমে ১, ১, ০ ও ১।",
+        "type": "mcq",
+        "options": [
+          "1110",
+          "1011",
+          "1100",
+          "1101"
+        ],
+        "answer": 3,
+        "mockOnly": true
       }
     ]
   },
   {
     "id": "bank-ad-general",
     "name": "বাংলাদেশ ব্যাংক · সহকারী পরিচালক (সাধারণ)",
-    "exam": "নিজস্ব নিয়োগ · Job ID 302 (২০২৬)",
+    "exam": "বাংলাদেশ ব্যাংকের নিজস্ব নিয়োগ · Job ID 302 (২০২৬)",
+    "sector": "govt",
+    "studyPlan": [
+      "নম্বর বণ্টন দেখে বিষয় ধরে সময় ভাগ করুন। শুরুতে একটি বিগত প্রশ্নপত্র সময় ধরে সমাধান করে কোথায় বেশি সময় লাগছে লিখুন।",
+      "প্রতিদিন শতকরা, সুদ ও অনুপাতের পাশাপাশি শর্তভিত্তিক যুক্তি অনুশীলন করুন। ব্যাংকিংয়ের জন্য বাংলাদেশ ব্যাংক থেকে মুদ্রানীতি এবং লেনদেন নিষ্পত্তির ধারণা পড়ুন।",
+      "লিখিতের জন্য সপ্তাহে অন্তত একবার সাম্প্রতিক বিষয়ে বাংলা ও ইংরেজিতে লিখুন এবং একটি বাংলা অনুচ্ছেদ ইংরেজিতে অনুবাদ করুন।",
+      "মক শেষে ভুল উত্তরের ব্যাখ্যা পড়ুন। হিসাবের ভুল, নিয়মের ভুল ও সময়ের অভাব আলাদা করে লিখলে কোনটি আবার পড়তে হবে বোঝা যায়।"
+    ],
     "questionFile": "bank-ad-general.txt",
     "reviewed": "2026-12-22",
     "patternLabel": "বাংলাদেশ ব্যাংক · সিলেবাস বিজ্ঞপ্তি",
     "patternSource": "https://erecruitment.bb.org.bd/career/20260504_bb_38.pdf",
     "writtenPattern": "লিখিত · ২০০ নম্বর · ২ ঘণ্টা",
     "mock": {
-      "minutes": 60,
+      "label": "Job ID 302-এর প্রিলিমিনারির অনুপাতে সংক্ষিপ্ত মক",
+      "questionFile": "bank-ad-general-mock.txt",
+      "minutes": 12,
       "penalty": 0.25,
       "distribution": {
-        "bangla": 20,
-        "english": 20,
-        "math": 20,
-        "banking": 10,
-        "reasoning": 20,
-        "ict": 10
+        "bangla": 4,
+        "english": 4,
+        "math": 4,
+        "banking": 2,
+        "reasoning": 4,
+        "ict": 2
       }
     },
     "groups": [
@@ -6272,6 +6610,326 @@ window.GOVT_PREP_DATA = [
         "sources": [],
         "explanation": "জাতীয়তাবাদ, সমাজতন্ত্র, গণতন্ত্র ও ধর্মনিরপেক্ষতা। জাতিসংঘ প্রতিষ্ঠিত হয় ১৯৪৫ সালে। আন্তর্জাতিক শান্তি ও নিরাপত্তা রক্ষা এর একটি প্রধান উদ্দেশ্য।",
         "type": "written"
+      },
+      {
+        "id": "ADM-001",
+        "topic": "bangla",
+        "prompt": "‘অল্পে সন্তুষ্ট’ অর্থে কোন শব্দটি ঠিক?",
+        "sources": [],
+        "explanation": "অল্পতুষ্ট ব্যক্তি সামান্যতেই সন্তুষ্ট থাকেন।",
+        "type": "mcq",
+        "options": [
+          "অল্পতুষ্ট",
+          "অমিতব্যয়ী",
+          "মিতভাষী",
+          "অকুতোভয়"
+        ],
+        "answer": 0,
+        "mockOnly": true
+      },
+      {
+        "id": "ADM-002",
+        "topic": "bangla",
+        "prompt": "‘পথিক’ শব্দে মূল শব্দ কোনটি?",
+        "sources": [],
+        "explanation": "পথ-এর সঙ্গে প্রত্যয় যোগ হয়ে পথিক হয়েছে, অর্থ পথ দিয়ে যিনি চলেন।",
+        "type": "mcq",
+        "options": [
+          "পথ",
+          "পতিক",
+          "পথে",
+          "পাথ"
+        ],
+        "answer": 0,
+        "mockOnly": true
+      },
+      {
+        "id": "ADM-003",
+        "topic": "bangla",
+        "prompt": "‘সে বইটি ডেস্কে রাখল’ বাক্যে ‘বইটি’ কোন কারক?",
+        "sources": [],
+        "explanation": "কী রাখল প্রশ্নের উত্তর ‘বইটি’। কাজটি সরাসরি এই বস্তুর ওপর হয়েছে।",
+        "type": "mcq",
+        "options": [
+          "অপাদান",
+          "অধিকরণ",
+          "করণ",
+          "কর্ম"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "ADM-004",
+        "topic": "bangla",
+        "prompt": "‘আদেশটি একজন ___ কর্মকর্তা দিয়েছেন।’ শূন্যস্থানে কোন প্রমিত বানানটি বসবে?",
+        "sources": [],
+        "explanation": "ওপরের পদে আছেন এমন ব্যক্তিকে বোঝাতে প্রমিত বানান ঊর্ধ্বতন।",
+        "type": "mcq",
+        "options": [
+          "ঊর্ধতন",
+          "উর্ধ্বতন",
+          "ঊর্ধ্বতন",
+          "ঊর্ধ্বত্বন"
+        ],
+        "answer": 2,
+        "mockOnly": true
+      },
+      {
+        "id": "ADM-005",
+        "topic": "english",
+        "prompt": "Complete the sentence. The number of complaints ___ fallen this month.",
+        "sources": [],
+        "explanation": "মূল কর্তা the number একবচন, তাই has fallen হয়।",
+        "type": "mcq",
+        "options": [
+          "are",
+          "have",
+          "were",
+          "has"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "ADM-006",
+        "topic": "english",
+        "prompt": "Which word is closest to ‘verify’?",
+        "sources": [],
+        "explanation": "Verify মানে পরীক্ষা করে সত্যতা নিশ্চিত করা।",
+        "type": "mcq",
+        "options": [
+          "confirm",
+          "overlook",
+          "postpone",
+          "speculate"
+        ],
+        "answer": 0,
+        "mockOnly": true
+      },
+      {
+        "id": "ADM-007",
+        "topic": "english",
+        "prompt": "Choose the correct phrase. We look forward to ___ your feedback.",
+        "sources": [],
+        "explanation": "Look forward to-তে to preposition। এর পরে ক্রিয়ার -ing রূপ বসে।",
+        "type": "mcq",
+        "options": [
+          "received",
+          "receiving",
+          "have received",
+          "receive"
+        ],
+        "answer": 1,
+        "mockOnly": true
+      },
+      {
+        "id": "ADM-008",
+        "topic": "english",
+        "prompt": "Complete the sentence. The meeting was put ___ until next Monday.",
+        "sources": [],
+        "explanation": "Put off মানে পিছিয়ে দেওয়া বা স্থগিত করা।",
+        "type": "mcq",
+        "options": [
+          "out",
+          "off",
+          "up",
+          "in"
+        ],
+        "answer": 1,
+        "mockOnly": true
+      },
+      {
+        "id": "ADM-009",
+        "topic": "math",
+        "prompt": "১২,০০০ টাকায় বার্ষিক ৬% সরল সুদে ৯ মাসে কত সুদ হবে?",
+        "sources": [],
+        "explanation": "১২,০০০ × ০.০৬ × ৯/১২ = ৫৪০।",
+        "type": "mcq",
+        "options": [
+          "৫৪০ টাকা",
+          "৭২০ টাকা",
+          "৬৪৮ টাকা",
+          "৪৫০ টাকা"
+        ],
+        "answer": 0,
+        "mockOnly": true
+      },
+      {
+        "id": "ADM-010",
+        "topic": "math",
+        "prompt": "২,৫০০ টাকার পণ্যে দুটি ছাড় পরপর ১০% ও ২০% হলে শেষ দাম কত?",
+        "sources": [],
+        "explanation": "দুই ছাড়ের গুণক ০.৯০ ও ০.৮০। মূল্য ২,৫০০ × ০.৯০ × ০.৮০।",
+        "type": "mcq",
+        "options": [
+          "১,৭৫০ টাকা",
+          "২,০০০ টাকা",
+          "১,৯০০ টাকা",
+          "১,৮০০ টাকা"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "ADM-011",
+        "topic": "math",
+        "prompt": "তিন দিনের বিক্রির অনুপাত ২:৩:৫ এবং মোট বিক্রি ৮০ হাজার টাকা। দ্বিতীয় দিনের বিক্রি কত?",
+        "sources": [],
+        "explanation": "মোট ১০ ভাগের ৩ ভাগ। ৮০ ÷ ১০ × ৩ = ২৪ হাজার।",
+        "type": "mcq",
+        "options": [
+          "৩০ হাজার টাকা",
+          "৪০ হাজার টাকা",
+          "২৪ হাজার টাকা",
+          "১৬ হাজার টাকা"
+        ],
+        "answer": 2,
+        "mockOnly": true
+      },
+      {
+        "id": "ADM-012",
+        "topic": "math",
+        "prompt": "একটি বাক্সের দৈর্ঘ্য ৮, প্রস্থ ৫ ও উচ্চতা ৩ সেমি। এর আয়তন কত?",
+        "sources": [],
+        "explanation": "আয়তন = ৮ × ৫ × ৩।",
+        "type": "mcq",
+        "options": [
+          "৪০ ঘনসেমি",
+          "৭৯ ঘনসেমি",
+          "১২০ ঘনসেমি",
+          "১৬ ঘনসেমি"
+        ],
+        "answer": 2,
+        "mockOnly": true
+      },
+      {
+        "id": "ADM-013",
+        "topic": "banking",
+        "prompt": "৫% মূল্যস্ফীতির সময়ে আমানতে বছরে নামমাত্র ৫% সুদ পাওয়া গেলে, কর ও ফি বাদে ক্রয়ক্ষমতা কী হয়?",
+        "sources": [],
+        "explanation": "টাকা ও মূল্যস্তর একই হারে বাড়লে একই পণ্যসামগ্রীর হিসাবে ক্রয়ক্ষমতা থাকে সমান।",
+        "type": "mcq",
+        "options": [
+          "৫% কমে",
+          "৫% বাড়ে",
+          "প্রায় একই থাকে",
+          "১০% বাড়ে"
+        ],
+        "answer": 2,
+        "mockOnly": true
+      },
+      {
+        "id": "ADM-014",
+        "topic": "banking",
+        "prompt": "ঋণের নির্ধারিত কিস্তি থেকে আসল অংশ পরিশোধ করলে সাধারণত কী ঘটে?",
+        "sources": [],
+        "explanation": "আসল পরিশোধ করলে যে মূল টাকা বাকি ছিল তা কমে।",
+        "type": "mcq",
+        "options": [
+          "ঋণের বকেয়া আসল কমে",
+          "আমানতের মেয়াদ বাড়ে",
+          "ঋণের নির্ধারিত সুদহার দ্বিগুণ হয়",
+          "ঋণসীমা স্বয়ংক্রিয়ভাবে দ্বিগুণ হয়"
+        ],
+        "answer": 0,
+        "mockOnly": true
+      },
+      {
+        "id": "ADM-015",
+        "topic": "reasoning",
+        "prompt": "ধারায় পরের পদ কোনটি? ৪, ৭, ১৩, ২২, ৩৪, …",
+        "sources": [],
+        "explanation": "পদগুলোর ব্যবধান ৩, ৬, ৯, ১২। পরের ব্যবধান ১৫।",
+        "type": "mcq",
+        "options": [
+          "৪৭",
+          "৪৯",
+          "৪৬",
+          "৫২"
+        ],
+        "answer": 1,
+        "mockOnly": true
+      },
+      {
+        "id": "ADM-016",
+        "topic": "reasoning",
+        "prompt": "সব নতুন হিসাব যাচাই করা হয়েছে। হিসাব ক নতুন। কোনটি নিশ্চিত?",
+        "sources": [],
+        "explanation": "নতুন হিসাবের সবার জন্য দেওয়া শর্তটি ক-এর ওপরও খাটে।",
+        "type": "mcq",
+        "options": [
+          "হিসাব ক যাচাই করা হয়েছে।",
+          "হিসাব ক-ই একমাত্র নতুন হিসাব।",
+          "কোনো পুরোনো হিসাব যাচাই হয়নি।",
+          "শুধু নতুন হিসাবই যাচাই করা হয়েছে।"
+        ],
+        "answer": 0,
+        "mockOnly": true
+      },
+      {
+        "id": "ADM-017",
+        "topic": "reasoning",
+        "prompt": "৩০টি আবেদনের মধ্যে ১৮টি অনলাইন। অনলাইনগুলোর ১২টি আজ এসেছে। আজ আসা অনলাইন আবেদন মোট আবেদনের কত শতাংশ?",
+        "sources": [],
+        "explanation": "প্রশ্ন মোট আবেদনের অনুপাত চেয়েছে। ১২ ÷ ৩০ = ০.৪০।",
+        "type": "mcq",
+        "options": [
+          "৪০%",
+          "প্রায় ৬৭%",
+          "৩৩%",
+          "৬০%"
+        ],
+        "answer": 0,
+        "mockOnly": true
+      },
+      {
+        "id": "ADM-018",
+        "topic": "reasoning",
+        "prompt": "চার দিনের কাজ ক, খ, গ, ঘ। গ-এর আগে ক, ক-এর আগে খ, আর ঘ সবার শেষে। প্রথম দিন কোন কাজটি?",
+        "sources": [],
+        "explanation": "শর্ত মেনে ক্রম দাঁড়ায় খ, ক, গ, ঘ।",
+        "type": "mcq",
+        "options": [
+          "গ",
+          "ক",
+          "ঘ",
+          "খ"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "ADM-019",
+        "topic": "ict",
+        "prompt": "A1, A2 ও A3 সেলে যথাক্রমে ৮, ১২ ও ১৬ বসানো আছে। =AVERAGE(A1:A3) ফল কত?",
+        "sources": [],
+        "explanation": "AVERAGE যোগফল ৩৬-কে সেলের সংখ্যা ৩ দিয়ে ভাগ করে।",
+        "type": "mcq",
+        "options": [
+          "১৬",
+          "১২",
+          "৩৬",
+          "৮"
+        ],
+        "answer": 1,
+        "mockOnly": true
+      },
+      {
+        "id": "ADM-020",
+        "topic": "ict",
+        "prompt": "অনেকগুলো রেকর্ডে তারিখ পুরোনো থেকে নতুন ক্রমে বসাতে স্প্রেডশিটে কী ব্যবহার করবেন?",
+        "sources": [],
+        "explanation": "Sort বেছে নেওয়া কলাম ধরে সারিগুলোর ক্রম সাজায়।",
+        "type": "mcq",
+        "options": [
+          "Find",
+          "Filter",
+          "Sort",
+          "Wrap Text"
+        ],
+        "answer": 2,
+        "mockOnly": true
       }
     ]
   }
@@ -6280,11 +6938,11 @@ window.GOVT_EXAM_GUIDES = [
   {
     "id": "assistant-programmer",
     "group": "govt",
-    "title": "সহকারী প্রোগ্রামার",
+    "title": "সমন্বিত বাছাই · সাধারণ পুল",
     "authority": "BPSC · নন-ক্যাডার, ৯ম গ্রেড",
     "scope": "২৯ অক্টোবর ২০২৬-এর সমন্বিত বাছাই এবং প্রযোজ্য নন-ক্যাডার নীতিমালা",
     "center": "সমন্বিত বাছাইয়ের সহকারী প্রোগ্রামার প্রার্থীদের কেন্দ্র ছিল ঢাকায়। অফিসিয়াল আসনবিন্যাসে নিজের রোল নম্বর মিলিয়ে কেন্দ্র ও রিপোর্টিং সময় দেখুন।",
-    "procedure": "নিয়োগে বাছাই প্রযোজ্য হলে MCQ দিয়ে শুরু। বাছাইয়ে উত্তীর্ণরা লিখিত পরীক্ষায় যায়। লিখিতে উত্তীর্ণ হওয়ার পর মৌখিক পরীক্ষা।",
+    "procedure": "২৯ অক্টোবর ২০২৬-এ সাধারণ পুলের সমন্বিত MCQ অনুষ্ঠিত হয়েছে। প্রকাশিত ফলাফলে উত্তীর্ণরা লিখিতের জন্য নির্বাচিত। লিখিত ও মৌখিকের মানবণ্টন নিচে বিপিএসসির নন-ক্যাডার নীতিমালা অনুযায়ী দেখানো হয়েছে।",
     "stages": [
       {
         "name": "বাছাই · MCQ",
@@ -6308,7 +6966,8 @@ window.GOVT_EXAM_GUIDES = [
             "টেকনিক্যাল",
             40
           ]
-        ]
+        ],
+        "date": "২৯ অক্টোবর ২০২৬"
       },
       {
         "name": "লিখিত",
@@ -6367,9 +7026,280 @@ window.GOVT_EXAM_GUIDES = [
       [
         "২০১৯-এর লিখিত পরীক্ষার BPSC বিজ্ঞপ্তি",
         "https://bpsc.portal.gov.bd/sites/default/files/files/bpsc.portal.gov.bd/psc_exam/03860d54_663e_4026_9ca4_b0bd1e9254e3/scan0041.pdf#page=2"
+      ],
+      [
+        "বিপিএসসি · ২৯ অক্টোবরের বাছাই পরীক্ষার ফল",
+        "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/10/5269d040-5a02-4169-9e7d-e1b17313ba5d.pdf#page=1"
       ]
     ],
-    "practiceCategory": "assistant-programmer"
+    "practiceCategory": "assistant-programmer",
+    "pastPapers": [
+      {
+        "date": "২৯ অক্টোবর ২০২৬",
+        "type": "সমন্বিত বাছাই",
+        "url": "https://youracademy.com.bd/preli-question-bank/f6257fe6-a5df-4f61-a2dc-a8ae524577c5"
+      },
+      {
+        "date": "২১ সেপ্টেম্বর ২০২২",
+        "type": "বিভিন্ন মন্ত্রণালয়ের MCQ",
+        "url": "https://www.slideshare.net/slideshow/assistant-programmerdifferent-ministryquestion-solution-pdf/253126379"
+      },
+      {
+        "date": "২০১৬",
+        "type": "বিভিন্ন মন্ত্রণালয়ের লিখিত",
+        "url": "https://bdquestionbank.com/assistant-programmer-requirement-written-exam-for-various-ministry-under-bpsc-2016/"
+      }
+    ]
+  },
+  {
+    "id": "ap-passport",
+    "role": "assistant-programmer",
+    "group": "govt",
+    "title": "ইমিগ্রেশন ও পাসপোর্ট অধিদপ্তর",
+    "authority": "ইমিগ্রেশন ও পাসপোর্ট অধিদপ্তর · বিপিএসসি",
+    "scope": "১৯ জুলাই ২০২৬-এর লিখিত পরীক্ষা",
+    "center": "সংশ্লিষ্ট নিয়োগের লিখিত নোটিশ ও প্রবেশপত্রে নিজের কেন্দ্র দেখুন।",
+    "procedure": "এই গাইডে ১৯ জুলাইয়ের প্রকাশিত লিখিত প্রশ্নপত্রের কাঠামো দেওয়া হয়েছে। বাংলা ও ইংরেজিতে রচনা ও অনুবাদ এবং বিষয়ভিত্তিক লিখিত প্রশ্ন ছিল।",
+    "stages": [
+      {
+        "name": "লিখিত",
+        "date": "১৯ জুলাই ২০২৬",
+        "marks": 200,
+        "subjects": [
+          [
+            "বাংলা",
+            40
+          ],
+          [
+            "ইংরেজি",
+            40
+          ],
+          [
+            "সাধারণ জ্ঞান",
+            40
+          ],
+          [
+            "টেকনিক্যাল",
+            80
+          ]
+        ]
+      }
+    ],
+    "study": [
+      [
+        "ভাষা ও বিষয়ভিত্তিক লেখা",
+        "রচনা, পত্র ও অনুবাদের পাশাপাশি প্রোগ্রামিং, ডেটাবেজ ও নেটওয়ার্কের সংক্ষিপ্ত উত্তর লিখুন।",
+        "https://cs50.harvard.edu/x/"
+      ]
+    ],
+    "example": [
+      "লিখিত",
+      "ডিজিটাল নাগরিকত্ব নিয়ে ইংরেজিতে একটি ছোট অনুচ্ছেদ লিখুন। একটি দায়িত্ব ও একটি বাস্তব উদাহরণ দিন।",
+      "ডিজিটাল নাগরিকত্ব বলতে অনলাইনে দায়িত্বশীল আচরণ বোঝান। কোনো তথ্য শেয়ার করার আগে নির্ভরযোগ্য উৎসে যাচাইয়ের উদাহরণ দিতে পারেন।"
+    ],
+    "sources": [
+      [
+        "BPSC নন-ক্যাডার নীতিমালা",
+        "https://bpsc.gov.bd/pages/static-pages/691997b9933eb65569dde757"
+      ],
+      [
+        "প্রকাশিত লিখিত প্রশ্ন ও সমাধান",
+        "https://it.jobqns.com/ministry-of-home-affairs-assistant-programmer-2026/"
+      ]
+    ],
+    "pastPapers": [
+      {
+        "date": "১৯ জুলাই ২০২৬",
+        "type": "লিখিত",
+        "url": "https://it.jobqns.com/ministry-of-home-affairs-assistant-programmer-2026/"
+      }
+    ]
+  },
+  {
+    "id": "ap-combined-bank",
+    "role": "assistant-programmer",
+    "group": "combined",
+    "title": "সমন্বিত ব্যাংক ও আর্থিক প্রতিষ্ঠান",
+    "authority": "ব্যাংকার্স সিলেকশন কমিটি সচিবালয়",
+    "scope": "Job ID 25106 · ৩১ অক্টোবর ২০২৬",
+    "center": "ওই চক্রের কেন্দ্র ছিল তেজগাঁও সরকারি উচ্চ বিদ্যালয়। নিজের পরীক্ষার কেন্দ্র ও প্রবেশের সময় প্রবেশপত্রে মিলিয়ে নিন।",
+    "procedure": "একই বসায় ১ ঘণ্টার MCQ এবং তার পরে ২ ঘণ্টার লিখিত পরীক্ষা। বিষয়ভিত্তিক অংশে বরাদ্দ বেশি।",
+    "stages": [
+      {
+        "name": "MCQ",
+        "date": "৩১ অক্টোবর ২০২৬",
+        "marks": 100,
+        "minutes": 60,
+        "penalty": 0.25,
+        "subjects": [
+          [
+            "বিষয়ভিত্তিক",
+            75
+          ],
+          [
+            "গণিত",
+            15
+          ],
+          [
+            "সাধারণ জ্ঞান",
+            10
+          ]
+        ]
+      },
+      {
+        "name": "লিখিত",
+        "date": "৩১ অক্টোবর ২০২৬",
+        "marks": 200,
+        "minutes": 120,
+        "subjects": [
+          [
+            "বিষয়ভিত্তিক",
+            150
+          ],
+          [
+            "গণিত",
+            20
+          ],
+          [
+            "ইংরেজি ভাষার দক্ষতা",
+            30
+          ]
+        ]
+      }
+    ],
+    "study": [
+      [
+        "কম্পিউটার বিজ্ঞান ও গণিত",
+        "প্রোগ্রামিং, ডেটাবেজ, অপারেটিং সিস্টেম ও নেটওয়ার্কে ধারণা এবং ছোট উদাহরণ লিখুন। গণিতে শতকরা, অনুপাত ও সমীকরণ আলাদা করে করুন।",
+        "https://cs50.harvard.edu/x/"
+      ]
+    ],
+    "example": [
+      "লিখিত",
+      "২,৪০০ থেকে ২,৭৬০ হলে শতকরা বৃদ্ধি কত? হিসাবের ভিত্তি উল্লেখ করুন।",
+      "পুরোনো মান ২,৪০০। বৃদ্ধি ৩৬০। তাই (৩৬০ ÷ ২,৪০০) × ১০০ = ১৫%।"
+    ],
+    "sources": [
+      [
+        "বাংলাদেশ ব্যাংকের নিয়োগ পোর্টাল",
+        "https://erecruitment.bb.org.bd/"
+      ],
+      [
+        "বিজ্ঞপ্তি ৩৪০/২০২৬-এর প্রকাশিত বিবরণ",
+        "https://itjobs.arbsacademy.com/exam-guides/bank-it/bsc-ap-2026"
+      ]
+    ],
+    "pastPapers": [
+      {
+        "date": "৩১ অক্টোবর ২০২৬",
+        "type": "লিখিত",
+        "url": "https://openpathsala.app/question-bank/combined-bank-assistant-programmer-31-10-2026"
+      }
+    ]
+  },
+  {
+    "id": "ap-bcc",
+    "role": "assistant-programmer",
+    "group": "govt",
+    "title": "বাংলাদেশ কম্পিউটার কাউন্সিল",
+    "authority": "বাংলাদেশ কম্পিউটার কাউন্সিল (বিসিসি)",
+    "scope": "২০২৩ সালের প্রকাশিত লিখিত প্রশ্নপত্র",
+    "center": "কেন্দ্র ও সময়ের জন্য বিসিসির নোটিশ এবং প্রবেশপত্র দেখুন।",
+    "procedure": "২০২৩ সালের প্রকাশিত সেটে লিখিত প্রশ্ন ছিল। প্রশ্নে প্রোগ্রামিং, নেটওয়ার্ক ও ডেটাবেজ বেশি এসেছে। এটি আগের প্রশ্ন থেকে পাওয়া বিষয়তালিকা।",
+    "stages": [
+      {
+        "name": "লিখিত",
+        "date": "১১ নভেম্বর ২০২৩",
+        "note": "প্রকাশিত সংগ্রহে ৭১টি প্রশ্ন রয়েছে। পরীক্ষার সময় ও পূর্ণমান সংশ্লিষ্ট বিজ্ঞপ্তিতে মিলিয়ে নিন।"
+      }
+    ],
+    "study": [
+      [
+        "প্রোগ্রামিং ও ডেটাবেজ",
+        "ছোট কোডের আউটপুট বের করুন। SELECT, WHERE ও GROUP BY দিয়ে নমুনা টেবিলের হিসাব করুন।",
+        "https://cs50.harvard.edu/sql/notes/0/"
+      ]
+    ],
+    "example": [
+      "লিখিত",
+      "বিভাগভেদে শিক্ষার্থীর সংখ্যা বের করতে students টেবিলের department কলাম ধরে একটি SQL লিখুন।",
+      "SELECT department, COUNT(*) FROM students GROUP BY department; এখানে GROUP BY একই বিভাগের সারি এক দলে রাখে।"
+    ],
+    "sources": [
+      [
+        "বিসিসির নোটিশ",
+        "https://bcc.gov.bd/site/view/notices"
+      ],
+      [
+        "প্রকাশিত প্রশ্নপত্র",
+        "https://itjobs.arbsacademy.com/papers/bcc-assistant-programmer-exam-11-11-2023"
+      ]
+    ],
+    "pastPapers": [
+      {
+        "date": "১১ নভেম্বর ২০২৩",
+        "type": "লিখিত",
+        "url": "https://itjobs.arbsacademy.com/papers/bcc-assistant-programmer-exam-11-11-2023"
+      },
+      {
+        "date": "২০২১",
+        "type": "MCQ ও লিখিত",
+        "url": "https://openpathsala.app/question-bank/bangladesh-computer-council-assistant-programmer-2021"
+      }
+    ]
+  },
+  {
+    "id": "ap-food",
+    "role": "assistant-programmer",
+    "group": "govt",
+    "title": "খাদ্য অধিদপ্তর",
+    "authority": "খাদ্য অধিদপ্তর · ব্যবহারিক নিয়েছিল বিসিসি",
+    "scope": "২০২২-এর ব্যবহারিক ও মৌখিকের প্রকাশিত অভিজ্ঞতা",
+    "center": "নিজের ব্যবহারিক ও মৌখিক পরীক্ষার পৃথক নোটিশ এবং প্রবেশপত্র দেখুন।",
+    "procedure": "Duranta-তে সংকলিত ব্যবহারিকে C প্রোগ্রাম ও SQL ছিল। মৌখিকের অভিজ্ঞতায় ডেটাবেজ ও অধিদপ্তরের কাজের প্রশ্ন রয়েছে। আগের ধাপ, সময় ও মানবণ্টনের জন্য সংশ্লিষ্ট সরকারি নোটিশ দেখুন।",
+    "stages": [
+      {
+        "name": "ব্যবহারিক",
+        "date": "১৭ জানুয়ারি ২০২২",
+        "note": "ইনপুটের অক্ষর থেকে হিসাব করা এবং শর্ত দিয়ে ডেটাবেজের সারি বাছাই।"
+      },
+      {
+        "name": "মৌখিক",
+        "note": "প্রকাশিত অভিজ্ঞতায় অধিদপ্তরের কাজ, ডেটাবেজ ও তথ্য সুরক্ষা।"
+      }
+    ],
+    "study": [
+      [
+        "কম্পিউটারে অনুশীলন",
+        "অক্ষরের একটি ইনপুট নিয়ে C-তে মোট স্কোর হিসাব করুন। SQL-এ পদ ও বিভাগ ধরে তালিকা বানানোর অভ্যাস করুন।",
+        "https://cs50.harvard.edu/sql/notes/0/"
+      ]
+    ],
+    "example": [
+      "ব্যবহারিক",
+      "এক সারি ইনপুটে কতটি ইংরেজি বড় হাতের অক্ষর আছে, C-তে কীভাবে বের করবেন?",
+      "fgets দিয়ে সারি পড়ুন। প্রতিটি অক্ষর নিয়ে ‘A’ থেকে ‘Z’-এর মধ্যে কি না দেখুন। শর্ত মিললে কাউন্টার এক বাড়ান।"
+    ],
+    "sources": [
+      [
+        "খাদ্য অধিদপ্তরের নোটিশ",
+        "https://dgfood.gov.bd/site/view/notices"
+      ],
+      [
+        "Duranta · পরীক্ষার্থীদের অভিজ্ঞতার সংকলক",
+        "https://duranta.app/"
+      ]
+    ],
+    "pastPapers": [
+      {
+        "date": "১৭ জানুয়ারি ২০২২",
+        "type": "ব্যবহারিক · Duranta-তে প্রকাশিত প্রশ্ন থেকে",
+        "sample": [
+          "আবেদনকারীর নাম, পদ ও বিভাগ আছে। SQL দিয়ে ঢাকা বিভাগের সহকারী প্রোগ্রামার পদের আবেদনকারীদের নাম কীভাবে বের করবেন?",
+          "SELECT name FROM applicants WHERE division = 'Dhaka' AND position = 'Assistant Programmer'; দুটি শর্তই মেলার জন্য AND বসবে।"
+        ]
+      }
+    ]
   },
   {
     "id": "bb-ad-general",

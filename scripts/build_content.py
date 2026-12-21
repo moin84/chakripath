@@ -95,6 +95,8 @@ def read_original(path):
 
 
 def load_category(category):
+    require(category.get("sector") in {"govt", "private"} and category.get("studyPlan"),
+            f"{category['id']}: job type and study plan required")
     groups = {group["id"] for group in category["groups"]}
     topics = {topic["id"]: topic["group"] for topic in category["topics"]}
     require(unique_ids(category["topics"]), f"{category['id']}: duplicate topic")
@@ -111,6 +113,10 @@ def load_category(category):
         else:
             questions = json.loads((SITE / "data" / category["bankSnapshot"]).read_text())
     questions.extend(read_original(SITE / "data" / category["questionFile"]))
+    mock = category["mock"]
+    for question in read_original(SITE / "data" / mock["questionFile"]):
+        require(question["type"] == "mcq", f"{question['id']}: mock questions must be MCQ")
+        questions.append(dict(question, mockOnly=True))
     require(unique_ids(questions), f"{category['id']}: duplicate question ID")
     counts = dict.fromkeys(groups, 0)
     for question in questions:
@@ -119,11 +125,12 @@ def load_category(category):
         if question["type"] == "mcq":
             choices = question["options"]
             require(len(set(choices)) == 4 and all(choices), f"{identifier}: invalid choices")
-            counts[topics[question["topic"]]] += 1
+            if question.get("mockOnly"):
+                counts[topics[question["topic"]]] += 1
         else:
             require(question["explanation"], f"{identifier}: missing answer")
     require(all(group in counts and count > 0 and counts[group] >= count
-                for group, count in category["mock"]["distribution"].items()),
+                for group, count in mock["distribution"].items()),
             f"{category['id']}: insufficient questions for mock")
     return dict(category, questions=questions)
 
@@ -141,17 +148,19 @@ def load_exams(categories):
         require(exam["group"] in {"bb", "combined", "govt"}, f"{identifier}: unknown exam group")
         require(all(exam[key] for key in ("title", "authority", "scope", "center", "procedure",
                                          "stages", "study", "example", "sources")), identifier)
-        if "practiceCategory" in exam:
-            require(exam["practiceCategory"] in category_ids, f"{identifier}: unknown practice category")
+        for key in ("role", "practiceCategory"):
+            if key in exam:
+                require(exam[key] in category_ids, f"{identifier}: unknown role")
         links = [url for _, url in exam["sources"]]
         links.extend(url for _, _, url in exam["study"])
         for paper in exam.get("pastPapers", []):
-            require(all(paper.get(key) for key in ("date", "type", "url")),
+            require(paper.get("date") and paper.get("type") and (paper.get("url") or paper.get("sample")),
                     f"{identifier}: incomplete past paper")
             if "sample" in paper:
                 require(len(paper["sample"]) == 2 and all(paper["sample"]),
                         f"{identifier}: past-paper sample needs a question and answer")
-            links.append(paper["url"])
+            if paper.get("url"):
+                links.append(paper["url"])
         require(all(urlsplit(url).scheme == "https" and urlsplit(url).hostname for url in links),
                 f"{identifier}: source must have an HTTPS URL")
         for stage in exam["stages"]:
@@ -178,8 +187,10 @@ def main():
     else:
         destination.write_text(bundle)
     for category in data:
-        mcq_count = sum(question["type"] == "mcq" for question in category["questions"])
-        print(f"{category['id']}: {mcq_count} MCQ, {len(category['questions']) - mcq_count} written")
+        mock_count = sum(bool(question.get("mockOnly")) for question in category["questions"])
+        written_count = sum(question["type"] == "written" for question in category["questions"])
+        mcq_count = len(category["questions"]) - mock_count - written_count
+        print(f"{category['id']}: {mcq_count} practice MCQ, {written_count} written, {mock_count} mock MCQ")
     print(f"{len(exams)} exam guides")
 
 

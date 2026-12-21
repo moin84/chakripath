@@ -1,17 +1,369 @@
 [
   {
-    "id":"assistant-programmer", "group":"govt", "title":"সহকারী প্রোগ্রামার", "authority":"BPSC · নন-ক্যাডার, ৯ম গ্রেড", "scope":"২৯ অক্টোবর ২০২৬-এর সমন্বিত বাছাই এবং প্রযোজ্য নন-ক্যাডার নীতিমালা",
-    "center":"সমন্বিত বাছাইয়ের সহকারী প্রোগ্রামার প্রার্থীদের কেন্দ্র ছিল ঢাকায়। অফিসিয়াল আসনবিন্যাসে নিজের রোল নম্বর মিলিয়ে কেন্দ্র ও রিপোর্টিং সময় দেখুন।",
-    "procedure":"নিয়োগে বাছাই প্রযোজ্য হলে MCQ দিয়ে শুরু। বাছাইয়ে উত্তীর্ণরা লিখিত পরীক্ষায় যায়। লিখিতে উত্তীর্ণ হওয়ার পর মৌখিক পরীক্ষা।",
-    "stages":[
-      {"name":"বাছাই · MCQ","marks":100,"minutes":60,"penalty":0.5,"subjects":[["বাংলা",20],["ইংরেজি",20],["সাধারণ জ্ঞান",20],["টেকনিক্যাল",40]]},
-      {"name":"লিখিত","marks":200,"minutes":240,"subjects":[["বাংলা",40],["ইংরেজি",40],["সাধারণ জ্ঞান",40],["টেকনিক্যাল",80]]},
-      {"name":"মৌখিক","marks":100}
+    "id": "assistant-programmer",
+    "group": "govt",
+    "title": "সমন্বিত বাছাই · সাধারণ পুল",
+    "authority": "BPSC · নন-ক্যাডার, ৯ম গ্রেড",
+    "scope": "২৯ অক্টোবর ২০২৬-এর সমন্বিত বাছাই এবং প্রযোজ্য নন-ক্যাডার নীতিমালা",
+    "center": "সমন্বিত বাছাইয়ের সহকারী প্রোগ্রামার প্রার্থীদের কেন্দ্র ছিল ঢাকায়। অফিসিয়াল আসনবিন্যাসে নিজের রোল নম্বর মিলিয়ে কেন্দ্র ও রিপোর্টিং সময় দেখুন।",
+    "procedure": "২৯ অক্টোবর ২০২৬-এ সাধারণ পুলের সমন্বিত MCQ অনুষ্ঠিত হয়েছে। প্রকাশিত ফলাফলে উত্তীর্ণরা লিখিতের জন্য নির্বাচিত। লিখিত ও মৌখিকের মানবণ্টন নিচে বিপিএসসির নন-ক্যাডার নীতিমালা অনুযায়ী দেখানো হয়েছে।",
+    "stages": [
+      {
+        "name": "বাছাই · MCQ",
+        "marks": 100,
+        "minutes": 60,
+        "penalty": 0.5,
+        "subjects": [
+          [
+            "বাংলা",
+            20
+          ],
+          [
+            "ইংরেজি",
+            20
+          ],
+          [
+            "সাধারণ জ্ঞান",
+            20
+          ],
+          [
+            "টেকনিক্যাল",
+            40
+          ]
+        ],
+        "date": "২৯ অক্টোবর ২০২৬"
+      },
+      {
+        "name": "লিখিত",
+        "marks": 200,
+        "minutes": 240,
+        "subjects": [
+          [
+            "বাংলা",
+            40
+          ],
+          [
+            "ইংরেজি",
+            40
+          ],
+          [
+            "সাধারণ জ্ঞান",
+            40
+          ],
+          [
+            "টেকনিক্যাল",
+            80
+          ]
+        ]
+      },
+      {
+        "name": "মৌখিক",
+        "marks": 100
+      }
     ],
-    "study":[["C, অ্যালগরিদম, SQL ও নেটওয়ার্ক","C-তে লুপ ও পয়েন্টার, সর্টিংয়ের ধাপ, SQL JOIN এবং subnetting। লিখিতে কোড বা হিসাবের ধাপ দেখান।","https://cs50.harvard.edu/x/"],["বাংলা ও ইংরেজি","বাংলায় শব্দগঠন ও পত্র, ইংরেজিতে বাক্য পরিবর্তন ও প্রতিবেদন। সাধারণ জ্ঞানে বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি পড়ুন।","https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2"]],
-    "example":["লিখিত","192.168.10.0/24-কে চারটি সমান subnet-এ ভাগ করে দ্বিতীয় subnet-এর network, host range ও broadcast লিখুন।","দ্বিতীয় subnet 192.168.10.64/26। ব্যবহারযোগ্য .65–.126 এবং broadcast .127।"],
-    "sources":[["BPSC নন-ক্যাডার নীতিমালা","https://bpsc.gov.bd/pages/static-pages/691997b9933eb65569dde757"],["২০২৬-এর সমন্বিত বাছাই ও কেন্দ্রের বিজ্ঞপ্তি","https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/9/658cab57-47c1-45bd-8be5-92a2a9751050.pdf"],["২০১৯-এর লিখিত পরীক্ষার BPSC বিজ্ঞপ্তি","https://bpsc.portal.gov.bd/sites/default/files/files/bpsc.portal.gov.bd/psc_exam/03860d54_663e_4026_9ca4_b0bd1e9254e3/scan0041.pdf#page=2"]],
-    "practiceCategory":"assistant-programmer"
+    "study": [
+      [
+        "C, অ্যালগরিদম, SQL ও নেটওয়ার্ক",
+        "C-তে লুপ ও পয়েন্টার, সর্টিংয়ের ধাপ, SQL JOIN এবং subnetting। লিখিতে কোড বা হিসাবের ধাপ দেখান।",
+        "https://cs50.harvard.edu/x/"
+      ],
+      [
+        "বাংলা ও ইংরেজি",
+        "বাংলায় শব্দগঠন ও পত্র, ইংরেজিতে বাক্য পরিবর্তন ও প্রতিবেদন। সাধারণ জ্ঞানে বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি পড়ুন।",
+        "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2"
+      ]
+    ],
+    "example": [
+      "লিখিত",
+      "192.168.10.0/24-কে চারটি সমান subnet-এ ভাগ করে দ্বিতীয় subnet-এর network, host range ও broadcast লিখুন।",
+      "দ্বিতীয় subnet 192.168.10.64/26। ব্যবহারযোগ্য .65–.126 এবং broadcast .127।"
+    ],
+    "sources": [
+      [
+        "BPSC নন-ক্যাডার নীতিমালা",
+        "https://bpsc.gov.bd/pages/static-pages/691997b9933eb65569dde757"
+      ],
+      [
+        "২০২৬-এর সমন্বিত বাছাই ও কেন্দ্রের বিজ্ঞপ্তি",
+        "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/9/658cab57-47c1-45bd-8be5-92a2a9751050.pdf"
+      ],
+      [
+        "২০১৯-এর লিখিত পরীক্ষার BPSC বিজ্ঞপ্তি",
+        "https://bpsc.portal.gov.bd/sites/default/files/files/bpsc.portal.gov.bd/psc_exam/03860d54_663e_4026_9ca4_b0bd1e9254e3/scan0041.pdf#page=2"
+      ],
+      [
+        "বিপিএসসি · ২৯ অক্টোবরের বাছাই পরীক্ষার ফল",
+        "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/10/5269d040-5a02-4169-9e7d-e1b17313ba5d.pdf#page=1"
+      ]
+    ],
+    "practiceCategory": "assistant-programmer",
+    "pastPapers": [
+      {
+        "date": "২৯ অক্টোবর ২০২৬",
+        "type": "সমন্বিত বাছাই",
+        "url": "https://youracademy.com.bd/preli-question-bank/f6257fe6-a5df-4f61-a2dc-a8ae524577c5"
+      },
+      {
+        "date": "২১ সেপ্টেম্বর ২০২২",
+        "type": "বিভিন্ন মন্ত্রণালয়ের MCQ",
+        "url": "https://www.slideshare.net/slideshow/assistant-programmerdifferent-ministryquestion-solution-pdf/253126379"
+      },
+      {
+        "date": "২০১৬",
+        "type": "বিভিন্ন মন্ত্রণালয়ের লিখিত",
+        "url": "https://bdquestionbank.com/assistant-programmer-requirement-written-exam-for-various-ministry-under-bpsc-2016/"
+      }
+    ]
+  },
+  {
+    "id": "ap-passport",
+    "role": "assistant-programmer",
+    "group": "govt",
+    "title": "ইমিগ্রেশন ও পাসপোর্ট অধিদপ্তর",
+    "authority": "ইমিগ্রেশন ও পাসপোর্ট অধিদপ্তর · বিপিএসসি",
+    "scope": "১৯ জুলাই ২০২৬-এর লিখিত পরীক্ষা",
+    "center": "সংশ্লিষ্ট নিয়োগের লিখিত নোটিশ ও প্রবেশপত্রে নিজের কেন্দ্র দেখুন।",
+    "procedure": "এই গাইডে ১৯ জুলাইয়ের প্রকাশিত লিখিত প্রশ্নপত্রের কাঠামো দেওয়া হয়েছে। বাংলা ও ইংরেজিতে রচনা ও অনুবাদ এবং বিষয়ভিত্তিক লিখিত প্রশ্ন ছিল।",
+    "stages": [
+      {
+        "name": "লিখিত",
+        "date": "১৯ জুলাই ২০২৬",
+        "marks": 200,
+        "subjects": [
+          [
+            "বাংলা",
+            40
+          ],
+          [
+            "ইংরেজি",
+            40
+          ],
+          [
+            "সাধারণ জ্ঞান",
+            40
+          ],
+          [
+            "টেকনিক্যাল",
+            80
+          ]
+        ]
+      }
+    ],
+    "study": [
+      [
+        "ভাষা ও বিষয়ভিত্তিক লেখা",
+        "রচনা, পত্র ও অনুবাদের পাশাপাশি প্রোগ্রামিং, ডেটাবেজ ও নেটওয়ার্কের সংক্ষিপ্ত উত্তর লিখুন।",
+        "https://cs50.harvard.edu/x/"
+      ]
+    ],
+    "example": [
+      "লিখিত",
+      "ডিজিটাল নাগরিকত্ব নিয়ে ইংরেজিতে একটি ছোট অনুচ্ছেদ লিখুন। একটি দায়িত্ব ও একটি বাস্তব উদাহরণ দিন।",
+      "ডিজিটাল নাগরিকত্ব বলতে অনলাইনে দায়িত্বশীল আচরণ বোঝান। কোনো তথ্য শেয়ার করার আগে নির্ভরযোগ্য উৎসে যাচাইয়ের উদাহরণ দিতে পারেন।"
+    ],
+    "sources": [
+      [
+        "BPSC নন-ক্যাডার নীতিমালা",
+        "https://bpsc.gov.bd/pages/static-pages/691997b9933eb65569dde757"
+      ],
+      [
+        "প্রকাশিত লিখিত প্রশ্ন ও সমাধান",
+        "https://it.jobqns.com/ministry-of-home-affairs-assistant-programmer-2026/"
+      ]
+    ],
+    "pastPapers": [
+      {
+        "date": "১৯ জুলাই ২০২৬",
+        "type": "লিখিত",
+        "url": "https://it.jobqns.com/ministry-of-home-affairs-assistant-programmer-2026/"
+      }
+    ]
+  },
+  {
+    "id": "ap-combined-bank",
+    "role": "assistant-programmer",
+    "group": "combined",
+    "title": "সমন্বিত ব্যাংক ও আর্থিক প্রতিষ্ঠান",
+    "authority": "ব্যাংকার্স সিলেকশন কমিটি সচিবালয়",
+    "scope": "Job ID 25106 · ৩১ অক্টোবর ২০২৬",
+    "center": "ওই চক্রের কেন্দ্র ছিল তেজগাঁও সরকারি উচ্চ বিদ্যালয়। নিজের পরীক্ষার কেন্দ্র ও প্রবেশের সময় প্রবেশপত্রে মিলিয়ে নিন।",
+    "procedure": "একই বসায় ১ ঘণ্টার MCQ এবং তার পরে ২ ঘণ্টার লিখিত পরীক্ষা। বিষয়ভিত্তিক অংশে বরাদ্দ বেশি।",
+    "stages": [
+      {
+        "name": "MCQ",
+        "date": "৩১ অক্টোবর ২০২৬",
+        "marks": 100,
+        "minutes": 60,
+        "penalty": 0.25,
+        "subjects": [
+          [
+            "বিষয়ভিত্তিক",
+            75
+          ],
+          [
+            "গণিত",
+            15
+          ],
+          [
+            "সাধারণ জ্ঞান",
+            10
+          ]
+        ]
+      },
+      {
+        "name": "লিখিত",
+        "date": "৩১ অক্টোবর ২০২৬",
+        "marks": 200,
+        "minutes": 120,
+        "subjects": [
+          [
+            "বিষয়ভিত্তিক",
+            150
+          ],
+          [
+            "গণিত",
+            20
+          ],
+          [
+            "ইংরেজি ভাষার দক্ষতা",
+            30
+          ]
+        ]
+      }
+    ],
+    "study": [
+      [
+        "কম্পিউটার বিজ্ঞান ও গণিত",
+        "প্রোগ্রামিং, ডেটাবেজ, অপারেটিং সিস্টেম ও নেটওয়ার্কে ধারণা এবং ছোট উদাহরণ লিখুন। গণিতে শতকরা, অনুপাত ও সমীকরণ আলাদা করে করুন।",
+        "https://cs50.harvard.edu/x/"
+      ]
+    ],
+    "example": [
+      "লিখিত",
+      "২,৪০০ থেকে ২,৭৬০ হলে শতকরা বৃদ্ধি কত? হিসাবের ভিত্তি উল্লেখ করুন।",
+      "পুরোনো মান ২,৪০০। বৃদ্ধি ৩৬০। তাই (৩৬০ ÷ ২,৪০০) × ১০০ = ১৫%।"
+    ],
+    "sources": [
+      [
+        "বাংলাদেশ ব্যাংকের নিয়োগ পোর্টাল",
+        "https://erecruitment.bb.org.bd/"
+      ],
+      [
+        "বিজ্ঞপ্তি ৩৪০/২০২৬-এর প্রকাশিত বিবরণ",
+        "https://itjobs.arbsacademy.com/exam-guides/bank-it/bsc-ap-2026"
+      ]
+    ],
+    "pastPapers": [
+      {
+        "date": "৩১ অক্টোবর ২০২৬",
+        "type": "লিখিত",
+        "url": "https://openpathsala.app/question-bank/combined-bank-assistant-programmer-31-10-2026"
+      }
+    ]
+  },
+  {
+    "id": "ap-bcc",
+    "role": "assistant-programmer",
+    "group": "govt",
+    "title": "বাংলাদেশ কম্পিউটার কাউন্সিল",
+    "authority": "বাংলাদেশ কম্পিউটার কাউন্সিল (বিসিসি)",
+    "scope": "২০২৩ সালের প্রকাশিত লিখিত প্রশ্নপত্র",
+    "center": "কেন্দ্র ও সময়ের জন্য বিসিসির নোটিশ এবং প্রবেশপত্র দেখুন।",
+    "procedure": "২০২৩ সালের প্রকাশিত সেটে লিখিত প্রশ্ন ছিল। প্রশ্নে প্রোগ্রামিং, নেটওয়ার্ক ও ডেটাবেজ বেশি এসেছে। এটি আগের প্রশ্ন থেকে পাওয়া বিষয়তালিকা।",
+    "stages": [
+      {
+        "name": "লিখিত",
+        "date": "১১ নভেম্বর ২০২৩",
+        "note": "প্রকাশিত সংগ্রহে ৭১টি প্রশ্ন রয়েছে। পরীক্ষার সময় ও পূর্ণমান সংশ্লিষ্ট বিজ্ঞপ্তিতে মিলিয়ে নিন।"
+      }
+    ],
+    "study": [
+      [
+        "প্রোগ্রামিং ও ডেটাবেজ",
+        "ছোট কোডের আউটপুট বের করুন। SELECT, WHERE ও GROUP BY দিয়ে নমুনা টেবিলের হিসাব করুন।",
+        "https://cs50.harvard.edu/sql/notes/0/"
+      ]
+    ],
+    "example": [
+      "লিখিত",
+      "বিভাগভেদে শিক্ষার্থীর সংখ্যা বের করতে students টেবিলের department কলাম ধরে একটি SQL লিখুন।",
+      "SELECT department, COUNT(*) FROM students GROUP BY department; এখানে GROUP BY একই বিভাগের সারি এক দলে রাখে।"
+    ],
+    "sources": [
+      [
+        "বিসিসির নোটিশ",
+        "https://bcc.gov.bd/site/view/notices"
+      ],
+      [
+        "প্রকাশিত প্রশ্নপত্র",
+        "https://itjobs.arbsacademy.com/papers/bcc-assistant-programmer-exam-11-11-2023"
+      ]
+    ],
+    "pastPapers": [
+      {
+        "date": "১১ নভেম্বর ২০২৩",
+        "type": "লিখিত",
+        "url": "https://itjobs.arbsacademy.com/papers/bcc-assistant-programmer-exam-11-11-2023"
+      },
+      {
+        "date": "২০২১",
+        "type": "MCQ ও লিখিত",
+        "url": "https://openpathsala.app/question-bank/bangladesh-computer-council-assistant-programmer-2021"
+      }
+    ]
+  },
+  {
+    "id": "ap-food",
+    "role": "assistant-programmer",
+    "group": "govt",
+    "title": "খাদ্য অধিদপ্তর",
+    "authority": "খাদ্য অধিদপ্তর · ব্যবহারিক নিয়েছিল বিসিসি",
+    "scope": "২০২২-এর ব্যবহারিক ও মৌখিকের প্রকাশিত অভিজ্ঞতা",
+    "center": "নিজের ব্যবহারিক ও মৌখিক পরীক্ষার পৃথক নোটিশ এবং প্রবেশপত্র দেখুন।",
+    "procedure": "Duranta-তে সংকলিত ব্যবহারিকে C প্রোগ্রাম ও SQL ছিল। মৌখিকের অভিজ্ঞতায় ডেটাবেজ ও অধিদপ্তরের কাজের প্রশ্ন রয়েছে। আগের ধাপ, সময় ও মানবণ্টনের জন্য সংশ্লিষ্ট সরকারি নোটিশ দেখুন।",
+    "stages": [
+      {
+        "name": "ব্যবহারিক",
+        "date": "১৭ জানুয়ারি ২০২২",
+        "note": "ইনপুটের অক্ষর থেকে হিসাব করা এবং শর্ত দিয়ে ডেটাবেজের সারি বাছাই।"
+      },
+      {
+        "name": "মৌখিক",
+        "note": "প্রকাশিত অভিজ্ঞতায় অধিদপ্তরের কাজ, ডেটাবেজ ও তথ্য সুরক্ষা।"
+      }
+    ],
+    "study": [
+      [
+        "কম্পিউটারে অনুশীলন",
+        "অক্ষরের একটি ইনপুট নিয়ে C-তে মোট স্কোর হিসাব করুন। SQL-এ পদ ও বিভাগ ধরে তালিকা বানানোর অভ্যাস করুন।",
+        "https://cs50.harvard.edu/sql/notes/0/"
+      ]
+    ],
+    "example": [
+      "ব্যবহারিক",
+      "এক সারি ইনপুটে কতটি ইংরেজি বড় হাতের অক্ষর আছে, C-তে কীভাবে বের করবেন?",
+      "fgets দিয়ে সারি পড়ুন। প্রতিটি অক্ষর নিয়ে ‘A’ থেকে ‘Z’-এর মধ্যে কি না দেখুন। শর্ত মিললে কাউন্টার এক বাড়ান।"
+    ],
+    "sources": [
+      [
+        "খাদ্য অধিদপ্তরের নোটিশ",
+        "https://dgfood.gov.bd/site/view/notices"
+      ],
+      [
+        "Duranta · পরীক্ষার্থীদের অভিজ্ঞতার সংকলক",
+        "https://duranta.app/"
+      ]
+    ],
+    "pastPapers": [
+      {
+        "date": "১৭ জানুয়ারি ২০২২",
+        "type": "ব্যবহারিক · Duranta-তে প্রকাশিত প্রশ্ন থেকে",
+        "sample": [
+          "আবেদনকারীর নাম, পদ ও বিভাগ আছে। SQL দিয়ে ঢাকা বিভাগের সহকারী প্রোগ্রামার পদের আবেদনকারীদের নাম কীভাবে বের করবেন?",
+          "SELECT name FROM applicants WHERE division = 'Dhaka' AND position = 'Assistant Programmer'; দুটি শর্তই মেলার জন্য AND বসবে।"
+        ]
+      }
+    ]
   },
   {
     "id": "bb-ad-general",
