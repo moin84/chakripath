@@ -75,6 +75,30 @@ window.GOVT_PREP_DATA = [
         ]
       },
       {
+        "id": "bangla-sahityo",
+        "group": "bangla",
+        "title": "বাংলা সাহিত্য ও লেখক",
+        "read": [
+          "আধুনিক কবিতা, উপন্যাস ও ছোটগল্পের പ്രധാന লেখক",
+          "কাব্য নাটক, রবীন্দ্রসাহিত্য ও নজরুলসাহিত্য",
+          "সাহিত্য PURস্কার ও ভাষা আন্দোলন"
+        ],
+        "lesson": "প্র considerato লেখকের জন্মমৃত্যু বর্ষ, গুরুত্বপূর্ণ রচনাসমূহ ও সাহিত্য পুরস্কারের নাম মনে রাখা জরুরি। ভাষা আন্দোলনের ঘটনাক্রম ও শহীদদের নাম বাজে রাখুন।",
+        "example": "কাজী নজরুল ইসলামের ‘বিদ্রোহী’ কবিতা ‘অগ্নিবীণা’ কাব্যসংগ্রহে রয়েছে। বেগম রোকেয়া ‘সুলতানার স্বপ্ন’ রচনা করেন।",
+        "sources": [
+          [
+            "বাংলা সাহিত্য · বাংলাপিডিয়া",
+            "https://bn.banglapedia.org/index.php?title=বাংলা_সাহিত্য",
+            "বাংলা সাহিত্যের ইতিহাস ও লেখক"
+          ],
+          [
+            "ভাষা আন্দোলন · বাংলাপিডিয়া",
+            "https://bn.banglapedia.org/index.php?title=ভাষা_আন্দোলন",
+            "১৯৫২ সালের ভাষা আন্দোলন ও শহীদ দিবস"
+          ]
+        ]
+      },
+      {
         "id": "english",
         "group": "english",
         "title": "English grammar and writing",
@@ -95,6 +119,30 @@ window.GOVT_PREP_DATA = [
             "British Council · B2 Writing",
             "https://learnenglish.britishcouncil.org/free-resources/writing/b2",
             "Letter of complaint, essay ও report"
+          ]
+        ]
+      },
+      {
+        "id": "english-writing",
+        "group": "english",
+        "title": "English writing and comprehension",
+        "read": [
+          "Essay, letter, report ও application লেখন strategy",
+          "Passage পড়ে সরल ও যৌক্তিক উত্তর দেওয়া",
+          "বাক্য সংশোধন, শব্দার্থ ও idiom"
+        ],
+        "lesson": "Lिखিত পরীক্ষায় ব্যাকরণের ভুল কম থাকলে নম্বর বেশি পাওয়া যায়। Thema-based Essay লিখার সময় ভূমিকা, মূল অংশ ও উপসংহারেন ভাগ করুন। Passage comprehension-এ répondu দেওয়ার আগে পাঠটি দুবার পড়ুন।",
+        "example": "Letter of complaint-এ prাপক, বিষয়, সমস্যা ও প্রত্যাশিত সমাধান সংক্ষিপ্তে লিখুন। Essay-এ ভূমিকার পর principais দ tidal পয়েন্ট দিন।",
+        "sources": [
+          [
+            "British Council · B2 Writing",
+            "https://learnenglish.britishcouncil.org/free-resources/writing/b2",
+            "Letter, essay ও report"
+          ],
+          [
+            "British Council · Reading B1",
+            "https://learnenglish.britishcouncil.org/free-resources/reading/b1-reading",
+            "Passage reading ও comprehension"
           ]
         ]
       },
@@ -128,6 +176,30 @@ window.GOVT_PREP_DATA = [
         ]
       },
       {
+        "id": "gk-science",
+        "group": "gk",
+        "title": "বিজ্ঞান ও প্রযুক্তি সাধারণ জ্ঞান",
+        "read": [
+          "ভৌত বিজ্ঞান, জৈব বিজ্ঞান ও পরিবেশ",
+          "ভূমি, গ্রহ, নক্ষত্র ও মহাকাশ",
+          "বিজ্ঞানী, আবিষ্কার ও নোবেল পুরস্কার"
+        ],
+        "lesson": "বিজ্ঞানী ও তাদের আবিষ্কারের নাম জোড়া করে মনে রাখুন। মৌলিক বিজ্ঞানী— নিউটন, আইনস্টাইন, মারি কিউরি ও তাদের কাজে সংযোগ স্থাপন করুন। মহাকাশ গবেষণার গুরুত্বপূর্ণ মিশন ও তারিখ লিখুন।",
+        "example": "আইনস্টাইনের সাপেক্ষতাবাদ সিদ্ধান্ত, নিউটনের গতির три 법칙, মারি কিউরির radioactivity আবিষ্কার।",
+        "sources": [
+          [
+            "বritannica · Science",
+            "https://www.britannica.com/science",
+            "বিশাল বিষয়বিত্ত সাধারণ বিজ্ঞান"
+          ],
+          [
+            "নোবেল পুরস্কার · ওয়েবসাইট",
+            "https://www.nobelprize.org",
+            "পুরস্কারপ্রাপ্ত বিজ্ঞানী ও আবিষ্কার"
+          ]
+        ]
+      },
+      {
         "id": "programming",
         "group": "technical",
         "title": "C প্রোগ্রামিং ও OOP",
@@ -153,6 +225,30 @@ window.GOVT_PREP_DATA = [
             "ARBS · C Programming Basics",
             "https://itjobs.arbsacademy.com/topics/programming-basics",
             "পরীক্ষাভিত্তিক C উদাহরণ"
+          ]
+        ]
+      },
+      {
+        "id": "python-programming",
+        "group": "technical",
+        "title": "Python প্রোগ্রামিং",
+        "read": [
+          "ভেরিয়েবল, ডেটা টাইপ, অপারেটর ও শর্তালোבוע",
+          "List, tuple, dictionary ও set",
+          "Function, module, file handling ও exception"
+        ],
+        "lesson": "Python-এ indentation কোড ব্লক সংজ্ঞায়িত করে। List মিউটেবল, tuple ইমিউটেবল। Dictionary key-value জোড়া দিয়ে ডেটা সংরক্ষণ করে। File handling-এ with স্টেটমেন্ট ব্যবহার করলে ফাইল স্বয়ংক্রিয় বন্ধ হয়।",
+        "example": "names = [\"Alice\", \"Bob\"]; names.append(\"Charlie\") লিস্টে নতুন নাম যোগ করে। with open(\"file.txt\") as f: প্যাটার্নে ফাইল নিরাপদে খোলা ও বন্ধ হয়।",
+        "sources": [
+          [
+            "Python.org · Tutorial",
+            "https://docs.python.org/3/tutorial/",
+            "বেসিক সিনট্যাক্স ও ডেটা স্ট্রাকচার"
+          ],
+          [
+            "Harvard CS50x · Week 6: Python",
+            "https://cs50.harvard.edu/x/weeks/6/",
+            "Function, module ও exception handling"
           ]
         ]
       },
@@ -190,7 +286,7 @@ window.GOVT_PREP_DATA = [
           "স্বাভাবিক রূপ (normalization), transaction ও ACID"
         ],
         "lesson": "WHERE দল বানানোর আগে row বেছে নেয়। GROUP BY সমজাতীয় row-কে একত্র করে। HAVING দল গঠনের পরে তার ওপর শর্ত দেয়।",
-        "example": "SELECT DeptID, COUNT(*) FROM Employee GROUP BY DeptID HAVING COUNT(*) >= 2; এই কুয়েরিতে কমপক্ষে দুই কর্মী আছে এমন বিভাগ দেখা যাবে।",
+        "example": "SELECT DeptID, COUNT(*) FROM Employee GROUP BY DeptID HAVING COUNT(*) >= 2; এই কুয়েরিতে কমপক্ষে দুই কর্মী আছে এমন বিভাগ देखा যাবে।",
         "sources": [
           [
             "Harvard CS50x · Week 7: SQL",
@@ -213,7 +309,7 @@ window.GOVT_PREP_DATA = [
           "TCP, UDP, HTTP, HTTPS এবং session",
           "Bandwidth, throughput ও দুই ধরনের delay"
         ],
-        "lesson": "IPv4 ঠিকানায় ৩২ বিট। /26 মানে নেটওয়ার্কের জন্য ২৬ বিট, ফলে host-এর জন্য ৬ বিট থাকে। সাধারণ subnet-এ network ও broadcast বাদ দিয়ে ৬২টি host ঠিকানা ব্যবহার করা যায়।",
+        "lesson": "IPv4 ঠিকানায় ৩২ বিট। /26 মানে নেটওয়ার্কের জন্য ২৬ বিট, intestine host-এর জন্য ৬ বিট থাকে। সাধারণ subnet-এ network ও broadcast বাদ দিয়ে ৬২টি host ঠিকানা ব্যবহার করা যায়।",
         "example": "192.168.10.64/26-এর network .64, broadcast .127 এবং ব্যবহারযোগ্য .65 থেকে .126।",
         "sources": [
           [
@@ -225,6 +321,35 @@ window.GOVT_PREP_DATA = [
             "MDN · HTTP overview",
             "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
             "Request, response, state ও cookie"
+          ]
+        ]
+      },
+      {
+        "id": "web-technology",
+        "group": "technical",
+        "title": "ওয়েব প্রযুক্তি (HTML, CSS, JS)",
+        "read": [
+          "HTML ট্যাগ, ফরম ও সেমান্টিক 엘িমেন্ট",
+          "CSS সিলেক্টর, বক্স মডেল ও responsive ডিজাইন",
+          "JavaScript ভেরিয়েবল, ফাংশন, DOM ও event"
+        ],
+        "lesson": "HTML দিয়ে পেজের কাঠামো তৈরি হয়, CSS দিয়ে সাজানো হয় এবং JavaScript দিয়ে ইন্টারঅ্যাক্টিভিটি যোগ হয়। Semantic HTML ট্যাগ (header, section, article) সার্চ ইঞ্জিন ও স্ক্রিন রিডারকে সাহায্য করে।",
+        "example": "<header> ট্যাগ পেজের শিরোনাম ও নেভিগেশন ধারণ করে। CSS-এ `.class` ক্লাস সিলেক্টর এবং `#id` আইডি সিলেক্টর ব্যবহার করা যায়।",
+        "sources": [
+          [
+            "MDN · HTML basics",
+            "https://developer.mozilla.org/en-US/docs/Learn/HTML",
+            "HTML ট্যাগ ও ফরম"
+          ],
+          [
+            "MDN · CSS first steps",
+            "https://developer.mozilla.org/en-US/docs/Learn/CSS_first_steps",
+            "CSS সিলেক্টর ও বক্স মডেল"
+          ],
+          [
+            "MDN · JavaScript basics",
+            "https://developer.mozilla.org/en-US/docs/Learn/JavaScript",
+            "ভেরিয়েবল, ফাংশন ও DOM"
           ]
         ]
       },
@@ -273,6 +398,78 @@ window.GOVT_PREP_DATA = [
             "Google · Machine Learning Crash Course",
             "https://developers.google.com/machine-learning/crash-course",
             "ডেটা, classification ও overfitting"
+          ]
+        ]
+      },
+      {
+        "id": "cloud-basics",
+        "group": "technical",
+        "title": "ক্লাউড কম্পিউটিং মৌলিক",
+        "read": [
+          "IaaS, PaaS ও SaaS 서비스",
+          "পাবলিক, প্রাইভেট ও হাইব্রিড ক্লাউড",
+          "ভিर्चুয়ালাইজেশন, কন্টেইনার ও সার্ভারলেস"
+        ],
+        "lesson": "IaaS হার্ডওয়্যার রিসোর্স দেয়, PaaS অ্যাপ বিল্ড করার প্ল্যাটফর্ম দেয় এবং SaaS পুরো সফটওয়্যার পরিষেবা দেয়। পাবলিক ক্লাউড অনেক ব্যবহারকারী ভাগ করে নেয়, প্রাইভেট ক্লাউড একটি সংস্থার জন্য রぞয়িত থাকে।",
+        "example": "AWS EC2 হলো IaaS, Google App Engine হলো PaaS এবং Gmail হলো SaaS পরিষেবা।",
+        "sources": [
+          [
+            "AWS · What is Cloud Computing",
+            "https://aws.amazon.com/what-is-cloud-computing/",
+            "ক্লাউড পরিষেবা ভিত্তি"
+          ],
+          [
+            "Microsoft Azure · Cloud concepts",
+            "https://learn.microsoft.com/en-us/training/modules/describe-cloud-concepts/",
+            "IaaS, PaaS, SaaS"
+          ]
+        ]
+      },
+      {
+        "id": "git-version-control",
+        "group": "technical",
+        "title": "Git ও সংস্করণ ব্যবস্থাপনা",
+        "read": [
+          "Repository, commit, branch ও merge",
+          " staging area, reset, revert ও rebase",
+          "Remote repository, pull request ও collaboration"
+        ],
+        "lesson": "Git-ХХ‌که دستور lavoro করে। `git add` ফাইল staging area-তে রাখে, `git commit` স্ন্যাপশট তৈরি করে। Branch নতুন ফিচার তৈরি করতে ব্যবহার হয় এবং main-এ merge করার আগে পরীক্ষা করা হয়।",
+        "example": "git init রেপোজিটরি শুরু করে। git branch feature-login নতুন ব্রাঞ্চ তৈরি করে এবং git merge feature-login main-এ যোগ করে।",
+        "sources": [
+          [
+            "Pro Git · Git Basics",
+            "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository",
+            "Stage, commit ও diff"
+          ],
+          [
+            "GitHub · Hello World",
+            "https://docs.github.com/en/get-started/quickstart/hello-world",
+            "Branch, commit ও pull request"
+          ]
+        ]
+      },
+      {
+        "id": "ai-ml-basics",
+        "group": "technical",
+        "title": "কৃত্রিম বুদ্ধিমত্তা ও মেশিন লার্নিং মৌলিক",
+        "read": [
+          "AI, ML ও DL-এর পার্থক্য",
+          "Supervised ও unsupervised learning",
+          "Classification, regression ও clustering"
+        ],
+        "lesson": "AI হলো విస্তৃত বিষয়, ML তার একটি উপসেট এবং DL মেশিন লার্নিংয়ের একটি বিশেষ শাখা। Supervised learning-তে লেবেলড ডেটা ব্যবহার করে মডেল প্রশিক্ষিত করা হয় এবং unsupervised learning-ে লেবেল ছাড়া প্যাটার্ন খোঁজা হয়।",
+        "example": "ইমেইল স্পাম শনাক্তকরণে supervised learning ব্যবহার করা হয়। গ্রাহককে ভাগ করতে clustering পদ্ধতি ব্যবহৃত হয়।",
+        "sources": [
+          [
+            "Google · Machine Learning Crash Course",
+            "https://developers.google.com/machine-learning/crash-course",
+            "ডেটা, classification ও overfitting"
+          ],
+          [
+            "IBM · What is AI",
+            "https://www.ibm.com/topics/artificial-intelligence",
+            "AI, ML ও DL-এর apoderensione"
           ]
         ]
       }
@@ -2252,7 +2449,7 @@ window.GOVT_PREP_DATA = [
       {
         "id": "M102",
         "topic": "bangla",
-        "prompt": "‘অভ্যাগত’ শব্দের কাছাকাছি অর্থ কোনটি?",
+        "prompt": "‘অভ্যাগত’ শব্দের closet অর্থ কোনটি?",
         "sources": [],
         "explanation": "যিনি কোনো স্থানে এসে উপস্থিত হন, তাঁকে অভ্যাগত বলা হয়।",
         "type": "mcq",
@@ -2299,7 +2496,7 @@ window.GOVT_PREP_DATA = [
         "topic": "bangla",
         "prompt": "কোনটি শুদ্ধ বানান?",
         "sources": [],
-        "explanation": "শুদ্ধ রূপ ‘নিরীক্ষণ’। শেষ বর্ণ ণ এবং র-এর পর ঈ-কার।",
+        "explanation": "শুদ্ধ রূপ ‘নিরীক্ষণ’। শেষ वर्ण ণ এবং র-এর পর ঈ-কার।",
         "type": "mcq",
         "options": [
           "নিরিক্ষণ",
@@ -2404,7 +2601,7 @@ window.GOVT_PREP_DATA = [
         "topic": "bangla",
         "prompt": "‘অকূল পাথার’ বাগধারা কোন পরিস্থিতি বোঝাতে ব্যবহৃত হয়?",
         "sources": [],
-        "explanation": "পাথারের কূল পাওয়া কঠিন। প্রচলিত অর্থ গভীর বিপদ।",
+        "explanation": "পাথারের কূল পাওয়া কঠিন। প্রচলিত अर्थ গভীর বিপদ।",
         "type": "mcq",
         "options": [
           "সহজ কাজ",
@@ -3039,7 +3236,7 @@ window.GOVT_PREP_DATA = [
         "options": [
           "সবসময় প্রথম উপাদান",
           "সব উপাদান একসঙ্গে",
-          "সবসময় শেষ উপাদান",
+          "সবसमয় শেষ উপাদান",
           "মাঝের উপাদান"
         ],
         "answer": 3
@@ -3047,7 +3244,7 @@ window.GOVT_PREP_DATA = [
       {
         "id": "M155",
         "topic": "algorithms",
-        "prompt": "ওজনহীন graph-এ BFS সাধারণত কোন ডেটা স্ট্রাকচার ব্যবহার করে?",
+        "prompt": "ওজনহীন graph-এ BFS সাধারণतः কোন ডেটা স্ট্রাকচার ব্যবহার করে?",
         "sources": [],
         "explanation": "খোঁজার পরবর্তী স্তরের নোডগুলো queue-তে যোগ হয়।",
         "type": "mcq",
@@ -3169,7 +3366,7 @@ window.GOVT_PREP_DATA = [
         "topic": "systems",
         "prompt": "সক্রিয় process-এর প্রয়োজনীয় page RAM-এ না থাকলে কী হতে পারে?",
         "sources": [],
-        "explanation": "Page fault সামলাতে OS প্রয়োজনীয় page মেমরিতে আনতে পারে।",
+        "explanation": "Page fault সামলাতে OS প্রয়োজনীয় page মেমরিতে Aanতে পারে।",
         "type": "mcq",
         "options": [
           "Cache hit",
@@ -3182,7 +3379,7 @@ window.GOVT_PREP_DATA = [
       {
         "id": "M164",
         "topic": "software",
-        "prompt": "বাধ্যতামূলক ইনপুট খালি রাখলে ফর্ম error দেখায় কি না যাচাই করা কীসের উদাহরণ?",
+        "prompt": "বাধ্যতামূলক ইনপুট খালি রাখলে ফর্ম error देखाয় কি না যাচাই করা কীসের উদাহরণ?",
         "sources": [],
         "explanation": "Input ও প্রত্যাশিত ফল দিয়ে সিস্টেমের আচরণ যাচাই করা test case-এর কাজ।",
         "type": "mcq",
@@ -3193,6 +3390,726 @@ window.GOVT_PREP_DATA = [
           "সংস্করণ tag"
         ],
         "answer": 1
+      },
+      {
+        "id": "M165",
+        "topic": "bangla-sahityo",
+        "prompt": "‘বিদ্রোহী’ কবিতা কোন কাব্যসংগ্রহে রয়েছে?",
+        "sources": [],
+        "explanation": "কাজী নজরুল ইসলামের ‘বিদ্রোহী’ কবিতা ‘অগ্নিবীণা’ কাব্যসংগ্রহে রয়েছে।",
+        "type": "mcq",
+        "options": [
+          "পুলহিঁ",
+          "সancıabela",
+          "অগ্নিবীণা",
+          "দুপুর অগ্নিশিখা"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M166",
+        "topic": "bangla-sahityo",
+        "prompt": "বেগম রোকেয়া কোন যে সবচেয়ে পরিচিত গ্রন্থ রচনা করেছেন?",
+        "sources": [],
+        "explanation": "বেগম রোকেয়ার ‘সুলতানার স্বপ্ন’ (Sultana’s Dream) সবচেয়ে পরিচিত রচনা।",
+        "type": "mcq",
+        "options": [
+          "অবরোধবাসিনী",
+          "চন্দ্রদ ausgest",
+          "সুলতানার স্বপ্ন",
+          "মাতৃভাষা"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M167",
+        "topic": "bangla-sahityo",
+        "prompt": "‘পদ্মা নদীর মাঝি’ উপন্যাসের রচয়িতার জন্মমৃত্যু বর্ষ কী?",
+        "sources": [],
+        "explanation": "মানিক বন্দ্যোপাধ্যায় ১৯০৮ সালে জন্মগ্রহণ করেন এবং ১৯৫৬ সালে মারা যান।",
+        "type": "mcq",
+        "options": [
+          "১৮৭৬–১৯৩৮",
+          "১৯০৮–১৯৫৬",
+          "১৮৩৮–১৮৯৪",
+          "১৮৯৫–১৯৭১"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M168",
+        "topic": "bangla-sahityo",
+        "prompt": "জসীম উদ্দীনের কোন কাব্যে গ্রামীণ জীবন চিত্রিত হয়েছে?",
+        "sources": [],
+        "explanation": "জসীম উদ্দীনের ‘নকশিকাঁথার মাঠ’ কাব্যে গ্রামীণ জীবনের চিত্র ফুটে ওঠে।",
+        "type": "mcq",
+        "options": [
+          "বিদ্রোহী",
+          "পদ্মা নদীর মাঝি",
+          "শতরঞ্জি",
+          "নকশিকাঁথার মাঠ"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M169",
+        "topic": "bangla-sahityo",
+        "prompt": "কবি রবীন্দ্রনাথ ঠাকুর নোবেল পুরস্কার পান কোন রচনার জন্য?",
+        "sources": [],
+        "explanation": "রবীন্দ্রনাথ ঠাকুর ‘গীতাঞ্জলি’ রচনার জন্য ১৯১৩ সালে নোবেল পুরস্কার পান।",
+        "type": "mcq",
+        "options": [
+          "বাল্মীকি প্রতিভা",
+          "সোনার তরী",
+          "গরگیر কবি",
+          "গীতাঞ্জলি"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M170",
+        "topic": "bangla-sahityo",
+        "prompt": "‘অবরোধবাসিনী’ গ্রಂಥের রচয়িতা কে?",
+        "sources": [],
+        "explanation": "বেগম রোকেয়ার ‘অবরোধবাসিনী’ নারীর মুক্তির দাবি তোলে।",
+        "type": "mcq",
+        "options": [
+          "কামিনী রায়",
+          "স্বর্ণকুমারী দেবী",
+          "বেগম রোকেয়া",
+          "সুফিয়া কামাল"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M171",
+        "topic": "english-writing",
+        "prompt": "Choose the correct sentence.",
+        "sources": [],
+        "explanation": "Subject-verb agreement: singular subject takes past tense verb.",
+        "type": "mcq",
+        "options": [
+          "She submitting the application on time.",
+          "She submitted the application on time yesterday.",
+          "She submit the application on time.",
+          "She submitted the application on time."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M172",
+        "topic": "english-writing",
+        "prompt": "Which phrase is most suitable for a formal email opening?",
+        "sources": [],
+        "explanation": "Formal email uses polite salutation.",
+        "type": "mcq",
+        "options": [
+          "Dear Sir/Madam,",
+          "Yo,",
+          "What’s up,",
+          "Hey there,"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M173",
+        "topic": "english-writing",
+        "prompt": "Choose the correctly punctuated sentence.",
+        "sources": [],
+        "explanation": "A.M. takes periods and lowercase m in formal writing.",
+        "type": "mcq",
+        "options": [
+          "The meeting starts at 9 A.M tomorrow.",
+          "The meeting starts at 9.am tomorrow.",
+          "The meeting starts at 9 a.m. tomorrow.",
+          "The meeting starts at 9 am tomorrow"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M174",
+        "topic": "english-writing",
+        "prompt": "Which word means “to make something shorter without losing meaning”?",
+        "sources": [],
+        "explanation": "Summarize means to state the main points briefly.",
+        "type": "mcq",
+        "options": [
+          "Repeat",
+          "Summarize",
+          "Expand",
+          "Translate"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M175",
+        "topic": "english-writing",
+        "prompt": "Choose the correct indirect speech: He said, “I will come.”",
+        "sources": [],
+        "explanation": "Future will changes to would in indirect speech.",
+        "type": "mcq",
+        "options": [
+          "He said that I will come.",
+          "He said that he comes.",
+          "He said that he came.",
+          "He said that he would come."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M176",
+        "topic": "english-writing",
+        "prompt": "Which is the best subject line for a leave application?",
+        "sources": [],
+        "explanation": "Subject line should state purpose clearly.",
+        "type": "mcq",
+        "options": [
+          "Hello",
+          "Hi there",
+          "Important",
+          "Leave Application – John Doe"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M177",
+        "topic": "gk-science",
+        "prompt": "পৃথিবীর সবচেয়ে কাছে কোন গ্রহ ঘোরে?",
+        "sources": [],
+        "explanation": "শুক্র পৃথিবীর সবচেয়ে কাছের গ্রহ।",
+        "type": "mcq",
+        "options": [
+          "শুক্র",
+          "বৃহস্পতি",
+          "বুধ",
+          "মঙ্গল"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M178",
+        "topic": "gk-science",
+        "prompt": "মানব শরীরে রক্ত পরিশোধন কোন অঙ্গ করে?",
+        "sources": [],
+        "explanation": "কিডনি রক্ত থেকে বর্জ্য দূর করে।",
+        "type": "mcq",
+        "options": [
+          "হৃদয়",
+          "লিভার",
+          "কিডনি",
+          "ফুসফুস"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M179",
+        "topic": "gk-science",
+        "prompt": "সೂರ্য থেকে পৃথিবীতে আলো পৌঁছাতে কত সময় লাগে?",
+        "sources": [],
+        "explanation": "সূর্যালোক পৃথিবীতে পৌঁছাতে প্রায় ৮ মিনিট ২০ সেকেন্ড সময় লাগে।",
+        "type": "mcq",
+        "options": [
+          "১৫ মিনিট",
+          "৮ মিনিট ২০ সেকেন্ড",
+          "৫ মিনিট",
+          "১০ মিনিট"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M180",
+        "topic": "gk-science",
+        "prompt": "পৃথিবীর সবচেয়ে দৃঢ় আকর্ষণ বলের নাম কী?",
+        "sources": [],
+        "explanation": "পৃথিবীতে বস্তু নিচে পড়ার কারণ গুরুত্বাকর্ষণ বল।",
+        "type": "mcq",
+        "options": [
+          "ঘর্ষণ",
+          "গুরুত্বাকর্ষণ",
+          "চুম্বকীয় আকর্ষণ",
+          "বিদ্যুৎচালকতা"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M181",
+        "topic": "gk-science",
+        "prompt": "মানব শরীরের বৃহত্তম অভ্যন্তরীণ অঙ্গ কোনটি?",
+        "sources": [],
+        "explanation": "লিভার শরীরের বৃহত্তম অভ্যন্তরীণ অঙ্গ, যা রক্ত পরিশোধন করে।",
+        "type": "mcq",
+        "options": [
+          "হৃদয়",
+          "ফুসফুস",
+          "লিভার",
+          "মস্তিষ্ক"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M182",
+        "topic": "gk-science",
+        "prompt": "সৌরজগতের বৃহত্তম গ্রহ কোনটি?",
+        "sources": [],
+        "explanation": "বৃহস্পতি সৌরজগতের বৃহত্তম গ্রহ, যা গ্যাস বিশিষ্ট।",
+        "type": "mcq",
+        "options": [
+          "পৃথিবী",
+          "মঙ্গল",
+          "শনি",
+          "বৃহস্পতি"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M183",
+        "topic": "python-programming",
+        "prompt": "Python-এ [1, 2, 3] লিস্টে append(4) করলে কী হবে?",
+        "sources": [],
+        "explanation": "append মেথড লিস্টের শেষে নতুন উপাদান যোগ করে।",
+        "type": "mcq",
+        "options": [
+          "[1, 2, 3]",
+          "[1, 2, 3, 4]",
+          "[4, 1, 2, 3]",
+          "[4]"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M184",
+        "topic": "python-programming",
+        "prompt": "Python-এ dict = {\"a\": 1}-এ dict[\"a\"] কী রিটার্ন করবে?",
+        "sources": [],
+        "explanation": "ডিকশনারিতে key দিয়ে তার value পাওয়া যায়, এখানে \"a\"-এর value হলো 1।",
+        "type": "mcq",
+        "options": [
+          "\"a\"",
+          "Error",
+          "1",
+          "None"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M185",
+        "topic": "python-programming",
+        "prompt": "Python-এ len(\"hello\") কত?",
+        "sources": [],
+        "explanation": "len ফাংশন স্ট্রিংয়ের ক্যারেক্টারের সংখ্যা_return করে, \"hello\"-তে ৫টি ক্যারেক্টэр আছে।",
+        "type": "mcq",
+        "options": [
+          "3",
+          "6",
+          "5",
+          "4"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M186",
+        "topic": "python-programming",
+        "prompt": "Python-এ list(range(3)) কী দেয়?",
+        "sources": [],
+        "explanation": "range(3) শূন্য থেকে শুরু করে ২ পর্যন্ত JamaljanTe numbers দেয়।",
+        "type": "mcq",
+        "options": [
+          "[1, 2, 3]",
+          "[0, 1, 2]",
+          "[0, 1, 2, 3]",
+          "[3]"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M187",
+        "topic": "python-programming",
+        "prompt": "Python-এ if문이 কীভাবে লিখতে হয়?",
+        "sources": [],
+        "explanation": "Python-ে if স্টেটমেন্টে condition এর পর কোলন (:) দিয়ে ব্লক শুরু হয়।",
+        "type": "mcq",
+        "options": [
+          "if condition:",
+          "condition if:",
+          "if (condition){",
+          "if condition then:"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M188",
+        "topic": "python-programming",
+        "prompt": "Python-এ # প্রতিক কী দিয়ে শুরু হয়?",
+        "sources": [],
+        "explanation": "Python-এ কমেন্ট লাইন # ছি শুরু হয়।",
+        "type": "mcq",
+        "options": [
+          "/*",
+          "--",
+          "//",
+          "#"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M189",
+        "topic": "web-technology",
+        "prompt": "HTML-এ bold টেক্সটের জন্য কোন ট্যাগ ব্যবহার হয়?",
+        "sources": [],
+        "explanation": "<b> ট্যাগ টেক্সটকে bold করে।",
+        "type": "mcq",
+        "options": [
+          "<textbold>",
+          "<b>",
+          "<strongtext>",
+          "<bold>"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M190",
+        "topic": "web-technology",
+        "prompt": "CSS-এ background color পরিবর্তনের প্রপার্টি কী?",
+        "sources": [],
+        "explanation": "CSS-এ background-color প্রপার্টি ব্যাকগ্রাউন্ড রং বদলায়।",
+        "type": "mcq",
+        "options": [
+          "bgcolor",
+          "background",
+          "background-color",
+          "color"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M191",
+        "topic": "web-technology",
+        "prompt": "JavaScript-এ variable declare করার কীওয়ার্ড কোনটি?",
+        "sources": [],
+        "explanation": "let, var ও const সবই JavaScript-এ variable declare করতে ব্যবহার করা যায়।",
+        "type": "mcq",
+        "options": [
+          "var",
+          "let",
+          "উপরের সবকটি",
+          "const"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M192",
+        "topic": "web-technology",
+        "prompt": "HTML-এ ফর্ম তৈরি করার ট্যাগ কোনটি?",
+        "sources": [],
+        "explanation": "<form> ট্যাগ ওয়েব ফর্মের কাঠামো তৈরি করে।",
+        "type": "mcq",
+        "options": [
+          "<form>",
+          "<submit>",
+          "<field>",
+          "<input>"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M193",
+        "topic": "web-technology",
+        "prompt": "CSS-এ ক্লাস সিলেক্টর কোন চিহ্ন দিয়ে শুরু হয়?",
+        "sources": [],
+        "explanation": "ক্লাস সিলেক্টর (.className) দিয়ে HTML ক্লাস সিলেক্ট করা হয়।",
+        "type": "mcq",
+        "options": [
+          "*",
+          "#",
+          ",",
+          "."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M194",
+        "topic": "web-technology",
+        "prompt": "JavaScript-এ ফাংশন declare করা হয় কীভাবে?",
+        "sources": [],
+        "explanation": "JavaScript-এ function কিওয়ার্ড ব্যবহার করে ফাংশন ডিক্লেয়ার করা হয়।",
+        "type": "mcq",
+        "options": [
+          "func name() {}",
+          "def name():",
+          "function name() {}",
+          "function name:"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M195",
+        "topic": "cloud-basics",
+        "prompt": "ক্লাউড কম্পিউটিংয়ে IaaS-এর পূর্ণরূপ কী?",
+        "sources": [],
+        "explanation": "IaaS হলো Infrastructure as a Service, যা ভার্চুয়াল হার্ডওয়্যার রিসোর্স প্রদান করে।",
+        "type": "mcq",
+        "options": [
+          "Information as a Service",
+          "Integration as a Service",
+          "Infrastructure as a Service",
+          "Internet as a Service"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M196",
+        "topic": "cloud-basics",
+        "prompt": "ক্লাউড কম্পিউটিংয়ে SaaS-এর উদাহরণ কোনটি?",
+        "sources": [],
+        "explanation": "Gmail হলো Software as a Service (SaaS) পরিষেবা।",
+        "type": "mcq",
+        "options": [
+          "Kubernetes",
+          "Gmail",
+          "EC2",
+          "App Engine"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M197",
+        "topic": "cloud-basics",
+        "prompt": "পাবলিক ক্লাউড কাকে বলে?",
+        "sources": [],
+        "explanation": "পাবলিক ক্লাউড অনেক ব্যবহারকারী ভাগ করে নেয়।",
+        "type": "mcq",
+        "options": [
+          "একটি সংস্থার রぞয়িত ক্লাউড",
+          "ব্যক্তিগত কম্পিউটারের ক্লাউড",
+          "একাধিক ব্যবহারকারী ভাগ করে নেওয়া ক্লাউড",
+          "অফলাইন ক্লাউড"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M198",
+        "topic": "cloud-basics",
+        "prompt": "ক্লাউডে ভিर्चুয়ালাইজেশনের উদ্দেশ্য কী?",
+        "sources": [],
+        "explanation": "ভিर्चুয়ালাইজেশন একই হার্ডওয়্যারে একাধিক ভার্চুয়াল মেশিন চালানোর সুবিধা দেয়।",
+        "type": "mcq",
+        "options": [
+          "ইন্টারনেট গতি বাড়ানো",
+          "হার্ডওয়্যার রিসোর্স ভাগ করা",
+          "খরচ कम ही",
+          "সিকিউরিটি বাড়ানো"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M199",
+        "topic": "cloud-basics",
+        "prompt": "কন্টেইনার কী?",
+        "sources": [],
+        "explanation": "কন্টেইনারে অ্যাপ্লিকেশন ও তার সকল ডিপেন্ডেন্সি একসাথে প্যাকেজ করা থাকে।",
+        "type": "mcq",
+        "options": [
+          "শুধু ডাটাবেজ",
+          "শুধু সার্ভার",
+          "শুধু ফ্রন্টএন্ড",
+          "অ্যাপ ও তার ডিপেন্ডেন্সি প্যাকেজ করা কোড"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M200",
+        "topic": "cloud-basics",
+        "prompt": "সার্ভারলেস কম্পিউটিং বলতে কী বোঝায়?",
+        "sources": [],
+        "explanation": "সার্ভারলেসে সার্ভার ম্যানেজমেন্ট ক্লাউড প্রোভাইডার করে।",
+        "type": "mcq",
+        "options": [
+          "সার্ভার ম্যানেজ না করে কোড চালানো",
+          "সার্ভার ছাড়া কোড চালানো",
+          "সার্ভার ডাউন থাকা",
+          "শুধু ক্লায়েন্ট সাইডে কোড"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M201",
+        "topic": "git-version-control",
+        "prompt": "Git-এ নতুন রেপোজিটরি শুরু করার কমান্ড কোনটি?",
+        "sources": [],
+        "explanation": "git init নতুন Git রেপোজিটরি initialize করে।",
+        "type": "mcq",
+        "options": [
+          "git new",
+          "git start",
+          "git init",
+          "git create"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M202",
+        "topic": "git-version-control",
+        "prompt": "Git-এ পরিবর্তন staging area-তে রাখার কমান্ড কোনটি?",
+        "sources": [],
+        "explanation": "git add ফাইল staging area-তে রাখে।",
+        "type": "mcq",
+        "options": [
+          "git push",
+          "git pull",
+          "git commit",
+          "git add"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M203",
+        "topic": "git-version-control",
+        "prompt": "Git-এ স্ন্যাপশট তৈরি করার কমান্ড কোনটি?",
+        "sources": [],
+        "explanation": "git commit staging-এ থাকা পরিবর্তনকে স্ন্যাপশট হিসেবে সংরক্ষণ করে।",
+        "type": "mcq",
+        "options": [
+          "git commit",
+          "git pull",
+          "git add",
+          "git push"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M204",
+        "topic": "git-version-control",
+        "prompt": "Git-এ নতুন ব্রাঞ্চ তৈরি করার কমান্ড কোনটি?",
+        "sources": [],
+        "explanation": "git branch নতুন ব্রাঞ্চ তৈরি করে।",
+        "type": "mcq",
+        "options": [
+          "git merge",
+          "git branch",
+          "git pull",
+          "git push"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M205",
+        "topic": "git-version-control",
+        "prompt": "Git-এ রিমোট রেপো থেকে কোড আনার কমান্ড কোনটি?",
+        "sources": [],
+        "explanation": "git pull রিমোট থেকে ডাউনলোড করে এবং মার্জ করে।",
+        "type": "mcq",
+        "options": [
+          "git fetch",
+          "git clone",
+          "git push",
+          "git pull"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M206",
+        "topic": "git-version-control",
+        "prompt": "Git-এ 브랜্চ pengg cód কে main-এ যোগ করার কমান্ড কোনটি?",
+        "sources": [],
+        "explanation": "git merge একটি ব্রাঞ্চের পরিবর্তন অন্য 브랜্চে যোগ করে।",
+        "type": "mcq",
+        "options": [
+          "git add",
+          "git branch",
+          "git merge",
+          "git commit"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M207",
+        "topic": "ai-ml-basics",
+        "prompt": "AI ও ML-এর পার্থক্য কী?",
+        "sources": [],
+        "explanation": "AI হলো една Wide discipline এবং ML এর একটি ছোট অংশ।",
+        "type": "mcq",
+        "options": [
+          "AI বিস্তৃত বিষয়, ML তার উপসেট",
+          "ML বড়, AI ছোট",
+          "শুধু ML موجودة",
+          "AI ও ML একই বিষয়"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M208",
+        "topic": "ai-ml-basics",
+        "prompt": "Supervised learning-এ কী Tyson ডেটা ব্যবহার করা হয়?",
+        "sources": [],
+        "explanation": "Supervised learning ইনপুট-আউটপুট জোড়া দিয়ে লেবেলড ডেটা ব্যবহার করে।",
+        "type": "mcq",
+        "options": [
+          "লেবেলড ডেটা",
+          "শুধু টেক্সট",
+          "অলেবেলড ডেটা",
+          "শুধু ছবি"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M209",
+        "topic": "ai-ml-basics",
+        "prompt": "কlustering কোন catégorie-র ML?",
+        "sources": [],
+        "explanation": "Clustering লেবেল ছাড়া প্যাটার্ন খোঁজে, তাই এটি unsupervised learning।",
+        "type": "mcq",
+        "options": [
+          "Supervised learning",
+          "Unsupervised learning",
+          "Reinforcement learning",
+          "Deep learning"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M210",
+        "topic": "ai-ml-basics",
+        "prompt": "Classification কোন কাজের জন্য ব্যবহার করা হয়?",
+        "sources": [],
+        "explanation": "Classification ডেটাকে আগে থেকে নির্ধারিত کلاسে ভাগ করে।",
+        "type": "mcq",
+        "options": [
+          "ডেটা মুছে ফেলা",
+          "ডেটা কপি করা",
+          "ডেটাকে বargasে ভাগ করা",
+          "ডেটা খোঁজা"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M211",
+        "topic": "ai-ml-basics",
+        "prompt": "Regression মডেল কী predict করে?",
+        "sources": [],
+        "explanation": "Regression বিশিষ্ট সংখ্যার মান (যেমন দাম, তাপমাত্রা) predict করে।",
+        "type": "mcq",
+        "options": [
+          "চিত্র",
+          "নির_interrupted সংখ্যার মান",
+          "শুধু হ্যাঁ বা না",
+          "ক্যাটাগরি"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M212",
+        "topic": "ai-ml-basics",
+        "prompt": "Deep learning কী?",
+        "sources": [],
+        "explanation": "Deep learning নিউরাল নেটওয়ার্ক ব্যবহার করে ML এর একটি বিশেষ শাখা।",
+        "type": "mcq",
+        "options": [
+          "শুধু HTML",
+          "শুধু SQL",
+          "শুধু CSS",
+          "নিউরাল নেটওয়ার্ক ভিত্তিক ML"
+        ],
+        "answer": 3
       },
       {
         "id": "W49",
@@ -3215,7 +4132,7 @@ window.GOVT_PREP_DATA = [
         "topic": "bangla",
         "prompt": "‘গুরুচণ্ডালী দোষ’ কী? একটি বাক্যে সাধু ও চলিত রীতির মিশ্রণ দেখিয়ে শুদ্ধ করুন।",
         "sources": [],
-        "explanation": "সাধু ও চলিত রীতির অসংগত মিশ্রণ। ‘তাহারা আজ যাবে’ → চলিত ‘তারা আজ যাবে’ বা সাধু ‘তাহারা আজ যাইবে’।",
+        "explanation": "সাধু ও চলিত রীতির অসংগত মিশ্রণ। ‘তাহারা আজ যাবে’ → চলিত ‘তারা আজ যাবে’ বা সাধু ‘তাহারা আজ যাইbbe’।",
         "type": "written"
       },
       {
@@ -3271,7 +4188,7 @@ window.GOVT_PREP_DATA = [
         "topic": "gk",
         "prompt": "মুজিবনগর সরকারের গঠন, শপথ ও কূটনৈতিক কাজের ওপর একটি সংক্ষিপ্ত সময়রেখা লিখুন।",
         "sources": [],
-        "explanation": "১০ এপ্রিল ১৯৭১ গঠন, ১৭ এপ্রিল শপথ। পরবর্তী সময়ে বিদেশে মিশন ও প্রতিনিধিদলের মাধ্যমে আন্তর্জাতিক সমর্থনের চেষ্টা উল্লেখ করুন।",
+        "explanation": "১০ এপ্রিল ১৯৭১ গঠন, ১৭ এপ্রিল শপথ। পরবর্তী সময়ে বিদেশে মিশন ও প্রতিনিধিদলের 통해 আন্তর্জাতিক সমর্থনের চেষ্টা উল্লেখ করুন।",
         "type": "written"
       },
       {
@@ -3303,7 +4220,7 @@ window.GOVT_PREP_DATA = [
         "topic": "algorithms",
         "prompt": "Insertion sort দিয়ে [9, 3, 6, 2] সাজান। প্রতিটি insertion-এর পরে array লিখুন।",
         "sources": [],
-        "explanation": "[3, 9, 6, 2] → [3, 6, 9, 2] → [2, 3, 6, 9]। প্রতিবার নতুন মানটি সাজানো বাঁ অংশে বসে।",
+        "explanation": "[3, 9, 6, 2] → [3, 6, 9, 2] → [2, 3, 6, 9]। প্রতিবার নতুন মানটি সাজanao বাঁ অংশে বসে।",
         "type": "written"
       },
       {
@@ -3320,6 +4237,134 @@ window.GOVT_PREP_DATA = [
         "prompt": "192.168.1.128/27 subnet-এর network, usable range এবং broadcast বের করুন।",
         "sources": [],
         "explanation": "ব্লক আকার ৩২। Network 192.168.1.128, usable 192.168.1.129–192.168.1.158, broadcast 192.168.1.159।",
+        "type": "written"
+      },
+      {
+        "id": "W65",
+        "topic": "bangla-sahityo",
+        "prompt": "কাজী নজরুল ইসলামের জন্মমৃত্যু বর্ষ ও njihের দুটি গুরুত্বপূর্ণ রচনা লিখুন।",
+        "sources": [],
+        "explanation": "জন্ম ১৮৯৯, মৃত্যু ১৯৭৬। গুরুত্বপূর্ণ রচনা: ‘বিদ্রোহী’ কবিতা ও ‘অগ্নিবীণা’ কাব্যসংগ্রহ।",
+        "type": "written"
+      },
+      {
+        "id": "W66",
+        "topic": "bangla-sahityo",
+        "prompt": "বেগম রোকেয়ার নারী মুক্তির চিন্তধারা ও ‘সুলতানার স্বপ্ন’ গল্পের মূল বিষয়বস্তু ব্যাখ্যা করুন।",
+        "sources": [],
+        "explanation": "বেগম রোকেয়া নারীর শিক্ষা ও স্বাধীনতার পক্ষপতি ছিলেন। ‘সুলতানার স্বপ্ন’ে নারীদের পরিচালিত বিশ্বের চিত্র ফুটে ওٹھে।",
+        "type": "written"
+      },
+      {
+        "id": "W67",
+        "topic": "english-writing",
+        "prompt": "Write a 150-word formal letter to a bank manager requesting an education loan. Mention course, amount, and repayment plan.",
+        "sources": [],
+        "explanation": "Include sender address, date, bank manager's name, subject line, salutation, body with loan details, and polite closing.",
+        "type": "written"
+      },
+      {
+        "id": "W68",
+        "topic": "english-writing",
+        "prompt": "Write a 120-word report on a cybersecurity training program conducted for government employees. State date, venue, topics covered, and outcome.",
+        "sources": [],
+        "explanation": "Use report format: title, date, introduction, body with facts, and conclusion with recommendations.",
+        "type": "written"
+      },
+      {
+        "id": "W69",
+        "topic": "gk-science",
+        "prompt": "পৃথিবীর বায়ুমণ্ডলের প্রধান গ্যাসের নাম ও তাদের approximate শতাংশ লিখুন।",
+        "sources": [],
+        "explanation": "নাইট্রোজেন প্রায় ৭৮%, অক্সিজেন প্রায় ২১%, বাকি ১% আরগন, কার্বন ডাই-অক্সাইড ও অন্যান্য গ্যাস।",
+        "type": "written"
+      },
+      {
+        "id": "W70",
+        "topic": "gk-science",
+        "prompt": "Newton-এর গতির তিনটি নীতি সংক্ষেপে লিখুন।",
+        "sources": [],
+        "explanation": "১ম: নিরন্তর গতির inertia; ২য়: Force = mass × acceleration; ৩য়: প্রতিটি ক্রিয়ার সমান ও opposite বিক্রিয়া আছে।",
+        "type": "written"
+      },
+      {
+        "id": "W71",
+        "topic": "python-programming",
+        "prompt": "Python-এ একটি লিস্ট থেকে জোড় সংখ্যা বের করার ফাংশন লিখুন। [1, 2, 3, 4, 5, 6] দিয়ে পরীক্ষা করুন।",
+        "sources": [],
+        "explanation": "[x for x in lst if x % 2 == 0] ব্যবহার করুন। ফল: [2, 4, 6]।",
+        "type": "written"
+      },
+      {
+        "id": "W72",
+        "topic": "python-programming",
+        "prompt": "Python-এ একটি ফাইলে লাইন সংখ্যা গুনে প্রিন্ট করার কোড লিখুন।",
+        "sources": [],
+        "explanation": "with open(\"file.txt\") as f: lines = f.readlines(); print(len(lines))। ফাইল নিরাপদে খোলা ও বন্ধ হয়।",
+        "type": "written"
+      },
+      {
+        "id": "W73",
+        "topic": "web-technology",
+        "prompt": "একটি সাধারণ HTML রেজিস্ট্রেশন ফর্মের কোড লিখুন যার নাম, ইমেইল ও পাসওয়ার্ড ফিল্ড থাকবে।",
+        "sources": [],
+        "explanation": "<form> ট্যাগের ভেতরে <input type=\"text\">, <input type=\"email\">, <input type=\"password\"> ও <button type=\"submit\"> ব্যবহার করুন।",
+        "type": "written"
+      },
+      {
+        "id": "W74",
+        "topic": "web-technology",
+        "prompt": "CSS দিয়ে একটি ডিভের ব্যাকগ্রাউন্ড নীল করা ও ফন্ট সাইজ ১৬px করার কোড লিখুন।",
+        "sources": [],
+        "explanation": "div { background-color: blue; font-size: 16px; } সিলেক্টর দিয়ে ডিভ স্টাইল করা যায়।",
+        "type": "written"
+      },
+      {
+        "id": "W75",
+        "topic": "cloud-basics",
+        "prompt": "IaaS, PaaS ও SaaS-এর পার্থক্য এক টেবিলে লিখুন।",
+        "sources": [],
+        "explanation": "IaaS: ভার্চুয়াল হার্ডওয়্যার; PaaS: ডেভেলপমেন্ট প্ল্যাটফর্ম; SaaS: পূর্ণ সফটওয়্যার পরিষেবা।",
+        "type": "written"
+      },
+      {
+        "id": "W76",
+        "topic": "cloud-basics",
+        "prompt": "ক্লাউড কম্পিউটিংয়ে ডাটা সুরক্ষার দুটি গুরুত্বপূর্ণobi লিখুন।",
+        "sources": [],
+        "explanation": "এনক্রিপশন ও অ্যাক্সেস কন্ট্রোল; নিয়মিত ব্যাকআপ।",
+        "type": "written"
+      },
+      {
+        "id": "W77",
+        "topic": "git-version-control",
+        "prompt": "একটি নতুন গিট রেপোজিটরি তৈরি করে প্রথম কমিট করার ধাপগুলো লিখুন।",
+        "sources": [],
+        "explanation": "git init, git add ., git commit -m \"Initial commit\"। ধাপগুলো ক্রমানুসারে নম্বর দিন।",
+        "type": "written"
+      },
+      {
+        "id": "W78",
+        "topic": "git-version-control",
+        "prompt": "গিট ব্রাঞ্চ কী এবং একাধিক brandன்ச ব্যবস্থাপনা কীভাবে করা যায়?",
+        "sources": [],
+        "explanation": "ব্রাঞ্চ হলো কোডের একটি পৃথক লাইন। git branch, git checkout, git merge ব্যবহার করে branch ব্যবস্থাপনা করা যায়।",
+        "type": "written"
+      },
+      {
+        "id": "W79",
+        "topic": "ai-ml-basics",
+        "prompt": "Supervised ও Unsupervised learning-এর পার্থক্য টেবিলে লিখুন।",
+        "sources": [],
+        "explanation": "Supervised: লেবেলড ডেটা, outliers predict; Unsupervised: অলেবেলড ডেটা, প্যাটার্ন খোঁজা।",
+        "type": "written"
+      },
+      {
+        "id": "W80",
+        "topic": "ai-ml-basics",
+        "prompt": "একটি মেশিন লার্নিং মডেল train ও test করার ধাপগুলো লিখুন।",
+        "sources": [],
+        "explanation": "ডেটা সংগ্রহ, প্রিপ্রসেসিং, মডেল সিলেকশন, ট্রেইনিং, ইভ্যালুয়েশন, ডিপ্লয়মেন্ট।",
         "type": "written"
       }
     ]

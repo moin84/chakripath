@@ -20,13 +20,20 @@
       {"id":"gk","name":"সাধারণ জ্ঞান","symbol":"globe","color":"amber","description":"বাংলাদেশ, আন্তর্জাতিক বিষয় ও বিজ্ঞান"},
       {"id":"technical","name":"টেকনিক্যাল","symbol":"code","color":"blue","description":"প্রোগ্রামিং, ডেটাবেজ, নেটওয়ার্ক ও আরও বিষয়"}
     ],
-    "topics": [
+"topics": [
       {
         "id":"bangla","group":"bangla","title":"বাংলা ব্যাকরণ ও সাহিত্য",
         "read":["শব্দগঠন, উপসর্গ, প্রত্যয়, সন্ধি ও সমাস","কারক, বানান, বাগধারা ও বাক্য সংকোচন","লেখক–রচনা, সারাংশ, ভাবসম্প্রসারণ ও পত্র"],
         "lesson":"উপসর্গ শব্দের আগে বসে অর্থ বদলায়, প্রত্যয় শব্দ বা ধাতুর পরে যুক্ত হয়। সন্ধিতে ধ্বনির মিলন হয়। সমাসে একাধিক পদ মিলে একটি পদ হয়। সমাস ধরতে আগে ব্যাসবাক্য, অর্থাৎ ভেঙে বলা বাক্যাংশটি লিখুন।",
         "example":"‘নীলপদ্ম’ ভেঙে হয় ‘নীল যে পদ্ম’। নীল শব্দটি পদ্মের গুণ বোঝায়, তাই এটি কর্মধারয় সমাস। ‘অপমান’-এ ‘অপ’ উপসর্গ।",
         "sources":[["NCTB নবম–দশম · বাংলা ব্যাকরণ ও নির্মিতি","https://nctbbooks.com/book/bangla-byakoron-class-nine-ten/","শব্দগঠন, সমাস, সন্ধি ও নির্মিতি অধ্যায়"],["বাংলা গদ্য · বাংলাপিডিয়া","https://bn.banglapedia.org/index.php?title=বাংলা_গদ্য","বাংলা গদ্যের বিকাশ ও লেখক"]]
+      },
+      {
+        "id":"bangla-sahityo","group":"bangla","title":"বাংলা সাহিত্য ও লেখক",
+        "read":["আধুনিক কবিতা, উপন্যাস ও ছোটগল্পের പ്രധാന লেখক","কাব্য নাটক, রবীন্দ্রসাহিত্য ও নজরুলসাহিত্য","সাহিত্য PURস্কার ও ভাষা আন্দোলন"],
+        "lesson":"প্র considerato লেখকের জন্মমৃত্যু বর্ষ, গুরুত্বপূর্ণ রচনাসমূহ ও সাহিত্য পুরস্কারের নাম মনে রাখা জরুরি। ভাষা আন্দোলনের ঘটনাক্রম ও শহীদদের নাম বাজে রাখুন।",
+        "example":"কাজী নজরুল ইসলামের ‘বিদ্রোহী’ কবিতা ‘অগ্নিবীণা’ কাব্যসংগ্রহে রয়েছে। বেগম রোকেয়া ‘সুলতানার স্বপ্ন’ রচনা করেন।",
+        "sources":[["বাংলা সাহিত্য · বাংলাপিডিয়া","https://bn.banglapedia.org/index.php?title=বাংলা_সাহিত্য","বাংলা সাহিত্যের ইতিহাস ও লেখক"],["ভাষা আন্দোলন · বাংলাপিডিয়া","https://bn.banglapedia.org/index.php?title=ভাষা_আন্দোলন","১৯৫২ সালের ভাষা আন্দোলন ও শহীদ দিবস"]]
       },
       {
         "id":"english","group":"english","title":"English grammar and writing",
@@ -36,6 +43,13 @@
         "sources":[["British Council · B1–B2 Grammar","https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2","Conditionals, passives ও reported speech"],["British Council · B2 Writing","https://learnenglish.britishcouncil.org/free-resources/writing/b2","Letter of complaint, essay ও report"]]
       },
       {
+        "id":"english-writing","group":"english","title":"English writing and comprehension",
+        "read":["Essay, letter, report ও application লেখন strategy","Passage পড়ে সরल ও যৌক্তিক উত্তর দেওয়া","বাক্য সংশোধন, শব্দার্থ ও idiom"],
+        "lesson":"Lिखিত পরীক্ষায় ব্যাকরণের ভুল কম থাকলে নম্বর বেশি পাওয়া যায়। Thema-based Essay লিখার সময় ভূমিকা, মূল অংশ ও উপসংহারেন ভাগ করুন। Passage comprehension-এ répondu দেওয়ার আগে পাঠটি দুবার পড়ুন।",
+        "example":"Letter of complaint-এ prাপক, বিষয়, সমস্যা ও প্রত্যাশিত সমাধান সংক্ষিপ্তে লিখুন। Essay-এ ভূমিকার পর principais দ tidal পয়েন্ট দিন।",
+        "sources":[["British Council · B2 Writing","https://learnenglish.britishcouncil.org/free-resources/writing/b2","Letter, essay ও report"],["British Council · Reading B1","https://learnenglish.britishcouncil.org/free-resources/reading/b1-reading","Passage reading ও comprehension"]]
+      },
+      {
         "id":"gk","group":"gk","title":"বাংলাদেশ, আন্তর্জাতিক বিষয় ও বিজ্ঞান",
         "read":["মুক্তিযুদ্ধ, মুজিবনগর সরকার, সংবিধান ও বাংলাদেশের ভূগোল","জাতিসংঘ, আঞ্চলিক সংস্থা, বাণিজ্য ও জলবায়ু","বিজ্ঞানের একক, শক্তি, পরিবেশ ও প্রযুক্তি"],
         "lesson":"একই ঘটনার একাধিক তারিখ থাকলে তারিখের পাশে ঘটনাটি লিখুন। সংবিধান পড়ার সময় অনুচ্ছেদ নম্বরের পাশাপাশি তার মূল বক্তব্য নিজের ভাষায় এক লাইনে লিখুন।",
@@ -43,11 +57,25 @@
         "sources":[["বাংলাপিডিয়া · মুজিবনগর সরকার","https://bn.banglapedia.org/index.php/মুজিবনগর_সরকার","গঠন, শপথ ও মুক্তিযুদ্ধে ভূমিকা"],["বাংলাদেশ কোড · সংবিধান","https://bdlaws.minlaw.gov.bd/act-367.html","প্রস্তাবনা, রাষ্ট্র পরিচালনার মূলনীতি ও মৌলিক অধিকার"],["জাতিসংঘ সনদ","https://www.un.org/en/about-us/un-charter","জাতিসংঘের অঙ্গ ও নিরাপত্তা পরিষদ"]]
       },
       {
+        "id":"gk-science","group":"gk","title":"বিজ্ঞান ও প্রযুক্তি সাধারণ জ্ঞান",
+        "read":["ভৌত বিজ্ঞান, জৈব বিজ্ঞান ও পরিবেশ","ভূমি, গ্রহ, নক্ষত্র ও মহাকাশ","বিজ্ঞানী, আবিষ্কার ও নোবেল পুরস্কার"],
+        "lesson":"বিজ্ঞানী ও তাদের আবিষ্কারের নাম জোড়া করে মনে রাখুন। মৌলিক বিজ্ঞানী— নিউটন, আইনস্টাইন, মারি কিউরি ও তাদের কাজে সংযোগ স্থাপন করুন। মহাকাশ গবেষণার গুরুত্বপূর্ণ মিশন ও তারিখ লিখুন।",
+        "example":"আইনস্টাইনের সাপেক্ষতাবাদ সিদ্ধান্ত, নিউটনের গতির три 법칙, মারি কিউরির radioactivity আবিষ্কার।",
+        "sources":[["বritannica · Science","https://www.britannica.com/science","বিশাল বিষয়বিত্ত সাধারণ বিজ্ঞান"],["নোবেল পুরস্কার · ওয়েবসাইট","https://www.nobelprize.org","পুরস্কারপ্রাপ্ত বিজ্ঞানী ও আবিষ্কার"]]
+      },
+      {
         "id":"programming","group":"technical","title":"C প্রোগ্রামিং ও OOP",
         "read":["ভেরিয়েবল, অপারেটর, শর্ত, লুপ ও function","Array, string, pointer ও recursion","Class, object, overloading, overriding ও compiler-এর ধাপ"],
         "lesson":"C function প্রতিটি argument-এর মান কপি করে। ঠিকানা পাঠালে function সেই ঠিকানায় লিখে মূল চলক বদলাতে পারে। Recursion-এ function নিজেকে আবার ডাকে। থামার জন্য base case দরকার।",
         "example":"int n = 6; int *p = &n; *p = 9; শেষ লাইনে p যে ঠিকানাটি ধরে রেখেছে, সেখানে ৯ লেখা হয়। ফলে n-এর মান ৯।",
         "sources":[["Harvard CS50x · Week 1: C","https://cs50.harvard.edu/x/weeks/1/","ভেরিয়েবল, অপারেটর, condition ও loop"],["Harvard CS50x · Week 4: Memory","https://cs50.harvard.edu/x/weeks/4/","ঠিকানা ও pointer"],["ARBS · C Programming Basics","https://itjobs.arbsacademy.com/topics/programming-basics","পরীক্ষাভিত্তিক C উদাহরণ"]]
+      },
+      {
+        "id":"python-programming","group":"technical","title":"Python প্রোগ্রামিং",
+        "read":["ভেরিয়েবল, ডেটা টাইপ, অপারেটর ও শর্তালোבוע","List, tuple, dictionary ও set","Function, module, file handling ও exception"],
+        "lesson":"Python-এ indentation কোড ব্লক সংজ্ঞায়িত করে। List মিউটেবল, tuple ইমিউটেবল। Dictionary key-value জোড়া দিয়ে ডেটা সংরক্ষণ করে। File handling-এ with স্টেটমেন্ট ব্যবহার করলে ফাইল স্বয়ংক্রিয় বন্ধ হয়।",
+        "example":"names = [\"Alice\", \"Bob\"]; names.append(\"Charlie\") লিস্টে নতুন নাম যোগ করে। with open(\"file.txt\") as f: প্যাটার্নে ফাইল নিরাপদে খোলা ও বন্ধ হয়।",
+        "sources":[["Python.org · Tutorial","https://docs.python.org/3/tutorial/","বেসিক সিনট্যাক্স ও ডেটা স্ট্রাকচার"],["Harvard CS50x · Week 6: Python","https://cs50.harvard.edu/x/weeks/6/","Function, module ও exception handling"]]
       },
       {
         "id":"algorithms","group":"technical","title":"ডেটা স্ট্রাকচার ও অ্যালগরিদম",
@@ -60,15 +88,22 @@
         "id":"database","group":"technical","title":"ডেটাবেজ ও SQL",
         "read":["Primary key, foreign key ও relational model","SELECT, JOIN, GROUP BY ও HAVING","স্বাভাবিক রূপ (normalization), transaction ও ACID"],
         "lesson":"WHERE দল বানানোর আগে row বেছে নেয়। GROUP BY সমজাতীয় row-কে একত্র করে। HAVING দল গঠনের পরে তার ওপর শর্ত দেয়।",
-        "example":"SELECT DeptID, COUNT(*) FROM Employee GROUP BY DeptID HAVING COUNT(*) >= 2; এই কুয়েরিতে কমপক্ষে দুই কর্মী আছে এমন বিভাগ দেখা যাবে।",
+        "example":"SELECT DeptID, COUNT(*) FROM Employee GROUP BY DeptID HAVING COUNT(*) >= 2; এই কুয়েরিতে কমপক্ষে দুই কর্মী আছে এমন বিভাগ देखा যাবে।",
         "sources":[["Harvard CS50x · Week 7: SQL","https://cs50.harvard.edu/x/weeks/7/","Table, query, JOIN ও index"],["Harvard CS50 SQL · Relating","https://cs50.harvard.edu/sql/weeks/1/","Primary key, foreign key ও JOIN"]]
       },
       {
         "id":"networking","group":"technical","title":"নেটওয়ার্ক ও ওয়েব",
         "read":["IP, MAC, IPv4 subnetting, DNS ও ARP","TCP, UDP, HTTP, HTTPS এবং session","Bandwidth, throughput ও দুই ধরনের delay"],
-        "lesson":"IPv4 ঠিকানায় ৩২ বিট। /26 মানে নেটওয়ার্কের জন্য ২৬ বিট, ফলে host-এর জন্য ৬ বিট থাকে। সাধারণ subnet-এ network ও broadcast বাদ দিয়ে ৬২টি host ঠিকানা ব্যবহার করা যায়।",
+        "lesson":"IPv4 ঠিকানায় ৩২ বিট। /26 মানে নেটওয়ার্কের জন্য ২৬ বিট, intestine host-এর জন্য ৬ বিট থাকে। সাধারণ subnet-এ network ও broadcast বাদ দিয়ে ৬২টি host ঠিকানা ব্যবহার করা যায়।",
         "example":"192.168.10.64/26-এর network .64, broadcast .127 এবং ব্যবহারযোগ্য .65 থেকে .126।",
         "sources":[["Cisco Networking Academy · Networking Basics","https://www.netacad.com/courses/networking-basics","IP, router, switch ও protocol"],["MDN · HTTP overview","https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview","Request, response, state ও cookie"]]
+      },
+      {
+        "id":"web-technology","group":"technical","title":"ওয়েব প্রযুক্তি (HTML, CSS, JS)",
+        "read":["HTML ট্যাগ, ফরম ও সেমান্টিক 엘িমেন্ট","CSS সিলেক্টর, বক্স মডেল ও responsive ডিজাইন","JavaScript ভেরিয়েবল, ফাংশন, DOM ও event"],
+        "lesson":"HTML দিয়ে পেজের কাঠামো তৈরি হয়, CSS দিয়ে সাজানো হয় এবং JavaScript দিয়ে ইন্টারঅ্যাক্টিভিটি যোগ হয়। Semantic HTML ট্যাগ (header, section, article) সার্চ ইঞ্জিন ও স্ক্রিন রিডারকে সাহায্য করে।",
+        "example":"<header> ট্যাগ পেজের শিরোনাম ও নেভিগেশন ধারণ করে। CSS-এ `.class` ক্লাস সিলেক্টর এবং `#id` আইডি সিলেক্টর ব্যবহার করা যায়।",
+        "sources":[["MDN · HTML basics","https://developer.mozilla.org/en-US/docs/Learn/HTML","HTML ট্যাগ ও ফরম"],["MDN · CSS first steps","https://developer.mozilla.org/en-US/docs/Learn/CSS_first_steps","CSS সিলেক্টর ও বক্স মডেল"],["MDN · JavaScript basics","https://developer.mozilla.org/en-US/docs/Learn/JavaScript","ভেরিয়েবল, ফাংশন ও DOM"]]
       },
       {
         "id":"systems","group":"technical","title":"অপারেটিং সিস্টেম ও ডিজিটাল লজিক",
@@ -83,6 +118,27 @@
         "lesson":"Functional requirement বলে সিস্টেম কী কাজ করবে। Non-functional requirement বলে সেই কাজ কত দ্রুত, কত নির্ভরযোগ্যভাবে বা কী সীমার মধ্যে করতে হবে।",
         "example":"‘আবেদন জমা হলে রসিদ দেখাবে’ একটি কাজ। ‘১০০ সমসাময়িক ব্যবহারকারীর পরীক্ষায় ৯৫% অনুরোধ ২ সেকেন্ডে শেষ হবে’ পরিমাপযোগ্য গুণমান।",
         "sources":[["Pro Git · Git Basics","https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository","Stage, commit ও diff"],["Google · Machine Learning Crash Course","https://developers.google.com/machine-learning/crash-course","ডেটা, classification ও overfitting"]]
+      },
+      {
+        "id":"cloud-basics","group":"technical","title":"ক্লাউড কম্পিউটিং মৌলিক",
+        "read":["IaaS, PaaS ও SaaS 서비스","পাবলিক, প্রাইভেট ও হাইব্রিড ক্লাউড","ভিर्चুয়ালাইজেশন, কন্টেইনার ও সার্ভারলেস"],
+        "lesson":"IaaS হার্ডওয়্যার রিসোর্স দেয়, PaaS অ্যাপ বিল্ড করার প্ল্যাটফর্ম দেয় এবং SaaS পুরো সফটওয়্যার পরিষেবা দেয়। পাবলিক ক্লাউড অনেক ব্যবহারকারী ভাগ করে নেয়, প্রাইভেট ক্লাউড একটি সংস্থার জন্য রぞয়িত থাকে।",
+        "example":"AWS EC2 হলো IaaS, Google App Engine হলো PaaS এবং Gmail হলো SaaS পরিষেবা।",
+        "sources":[["AWS · What is Cloud Computing","https://aws.amazon.com/what-is-cloud-computing/","ক্লাউড পরিষেবা ভিত্তি"],["Microsoft Azure · Cloud concepts","https://learn.microsoft.com/en-us/training/modules/describe-cloud-concepts/","IaaS, PaaS, SaaS"]]
+      },
+      {
+        "id":"git-version-control","group":"technical","title":"Git ও সংস্করণ ব্যবস্থাপনা",
+        "read":["Repository, commit, branch ও merge"," staging area, reset, revert ও rebase","Remote repository, pull request ও collaboration"],
+        "lesson":"Git-ХХ‌که دستور lavoro করে। `git add` ফাইল staging area-তে রাখে, `git commit` স্ন্যাপশট তৈরি করে। Branch নতুন ফিচার তৈরি করতে ব্যবহার হয় এবং main-এ merge করার আগে পরীক্ষা করা হয়।",
+        "example":"git init রেপোজিটরি শুরু করে। git branch feature-login নতুন ব্রাঞ্চ তৈরি করে এবং git merge feature-login main-এ যোগ করে।",
+        "sources":[["Pro Git · Git Basics","https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository","Stage, commit ও diff"],["GitHub · Hello World","https://docs.github.com/en/get-started/quickstart/hello-world","Branch, commit ও pull request"]]
+      },
+      {
+        "id":"ai-ml-basics","group":"technical","title":"কৃত্রিম বুদ্ধিমত্তা ও মেশিন লার্নিং মৌলিক",
+        "read":["AI, ML ও DL-এর পার্থক্য","Supervised ও unsupervised learning","Classification, regression ও clustering"],
+        "lesson":"AI হলো విస্তৃত বিষয়, ML তার একটি উপসেট এবং DL মেশিন লার্নিংয়ের একটি বিশেষ শাখা। Supervised learning-তে লেবেলড ডেটা ব্যবহার করে মডেল প্রশিক্ষিত করা হয় এবং unsupervised learning-ে লেবেল ছাড়া প্যাটার্ন খোঁজা হয়।",
+        "example":"ইমেইল স্পাম শনাক্তকরণে supervised learning ব্যবহার করা হয়। গ্রাহককে ভাগ করতে clustering পদ্ধতি ব্যবহৃত হয়।",
+        "sources":[["Google · Machine Learning Crash Course","https://developers.google.com/machine-learning/crash-course","ডেটা, classification ও overfitting"],["IBM · What is AI","https://www.ibm.com/topics/artificial-intelligence","AI, ML ও DL-এর apoderensione"]]
       }
     ]
   }
