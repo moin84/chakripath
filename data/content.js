@@ -1,0 +1,3327 @@
+window.GOVT_PREP_DATA = [
+  {
+    "id": "assistant-programmer",
+    "name": "সহকারী প্রোগ্রামার",
+    "exam": "BPSC নন-ক্যাডার · ৯ম গ্রেড",
+    "bank": "../assistant-programmer/Question Bank.md",
+    "questionFile": "assistant-programmer.txt",
+    "reviewed": "2026-12-21",
+    "patternLabel": "BPSC নন-ক্যাডার",
+    "patternSource": "https://bpsc.gov.bd/pages/static-pages/691997b9933eb65569dde757",
+    "writtenPattern": "লিখিত · ২০০ নম্বর · ৪ ঘণ্টা",
+    "mock": {
+      "minutes": 60,
+      "penalty": 0.5,
+      "distribution": {
+        "bangla": 20,
+        "english": 20,
+        "gk": 20,
+        "technical": 40
+      }
+    },
+    "groups": [
+      {
+        "id": "bangla",
+        "name": "বাংলা",
+        "symbol": "অ",
+        "color": "green",
+        "description": "ব্যাকরণ, সাহিত্য ও লিখিত অনুশীলন"
+      },
+      {
+        "id": "english",
+        "name": "ইংরেজি",
+        "symbol": "Aa",
+        "color": "purple",
+        "description": "Grammar, vocabulary ও writing"
+      },
+      {
+        "id": "gk",
+        "name": "সাধারণ জ্ঞান",
+        "symbol": "globe",
+        "color": "amber",
+        "description": "বাংলাদেশ, আন্তর্জাতিক বিষয় ও বিজ্ঞান"
+      },
+      {
+        "id": "technical",
+        "name": "টেকনিক্যাল",
+        "symbol": "code",
+        "color": "blue",
+        "description": "প্রোগ্রামিং, ডেটাবেজ, নেটওয়ার্ক ও আরও বিষয়"
+      }
+    ],
+    "topics": [
+      {
+        "id": "bangla",
+        "group": "bangla",
+        "title": "বাংলা ব্যাকরণ ও সাহিত্য",
+        "read": [
+          "শব্দগঠন, উপসর্গ, প্রত্যয়, সন্ধি ও সমাস",
+          "কারক, বানান, বাগধারা ও বাক্য সংকোচন",
+          "লেখক–রচনা, সারাংশ, ভাবসম্প্রসারণ ও পত্র"
+        ],
+        "lesson": "উপসর্গ শব্দের আগে বসে অর্থ বদলায়, প্রত্যয় শব্দ বা ধাতুর পরে যুক্ত হয়। সন্ধিতে ধ্বনির মিলন হয়। সমাসে একাধিক পদ মিলে একটি পদ হয়। সমাস ধরতে আগে ব্যাসবাক্য, অর্থাৎ ভেঙে বলা বাক্যাংশটি লিখুন।",
+        "example": "‘নীলপদ্ম’ ভেঙে হয় ‘নীল যে পদ্ম’। নীল শব্দটি পদ্মের গুণ বোঝায়, তাই এটি কর্মধারয় সমাস। ‘অপমান’-এ ‘অপ’ উপসর্গ।",
+        "sources": [
+          [
+            "NCTB নবম–দশম · বাংলা ব্যাকরণ ও নির্মিতি",
+            "https://nctbbooks.com/book/bangla-byakoron-class-nine-ten/",
+            "শব্দগঠন, সমাস, সন্ধি ও নির্মিতি অধ্যায়"
+          ],
+          [
+            "বাংলা গদ্য · বাংলাপিডিয়া",
+            "https://bn.banglapedia.org/index.php?title=বাংলা_গদ্য",
+            "বাংলা গদ্যের বিকাশ ও লেখক"
+          ]
+        ]
+      },
+      {
+        "id": "english",
+        "group": "english",
+        "title": "English grammar and writing",
+        "read": [
+          "Tense, conditionals, prepositions ও subject–verb agreement",
+          "Passive voice, reported speech ও sentence transformation",
+          "Synonym, antonym, essay, letter ও report"
+        ],
+        "lesson": "Passive voice-এ যে ব্যক্তি বা বস্তুর ওপর কাজটি হয়, তাকে বাক্যের subject করুন। মূল tense ঠিক রেখে be verb ও past participle বসান।",
+        "example": "Active: The clerk checked the form. Passive: The form was checked by the clerk. Checked অতীতের ঘটনা, তাই is-এর জায়গায় was বসেছে।",
+        "sources": [
+          [
+            "British Council · B1–B2 Grammar",
+            "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2",
+            "Conditionals, passives ও reported speech"
+          ],
+          [
+            "British Council · B2 Writing",
+            "https://learnenglish.britishcouncil.org/free-resources/writing/b2",
+            "Letter of complaint, essay ও report"
+          ]
+        ]
+      },
+      {
+        "id": "gk",
+        "group": "gk",
+        "title": "বাংলাদেশ, আন্তর্জাতিক বিষয় ও বিজ্ঞান",
+        "read": [
+          "মুক্তিযুদ্ধ, মুজিবনগর সরকার, সংবিধান ও বাংলাদেশের ভূগোল",
+          "জাতিসংঘ, আঞ্চলিক সংস্থা, বাণিজ্য ও জলবায়ু",
+          "বিজ্ঞানের একক, শক্তি, পরিবেশ ও প্রযুক্তি"
+        ],
+        "lesson": "একই ঘটনার একাধিক তারিখ থাকলে তারিখের পাশে ঘটনাটি লিখুন। সংবিধান পড়ার সময় অনুচ্ছেদ নম্বরের পাশাপাশি তার মূল বক্তব্য নিজের ভাষায় এক লাইনে লিখুন।",
+        "example": "১০ এপ্রিল ১৯৭১ মুজিবনগর সরকার গঠন, ১৭ এপ্রিল শপথ। আলোকবর্ষ দূরত্বের একক, এক বছরে আলো যত দূর যায়।",
+        "sources": [
+          [
+            "বাংলাপিডিয়া · মুজিবনগর সরকার",
+            "https://bn.banglapedia.org/index.php/মুজিবনগর_সরকার",
+            "গঠন, শপথ ও মুক্তিযুদ্ধে ভূমিকা"
+          ],
+          [
+            "বাংলাদেশ কোড · সংবিধান",
+            "https://bdlaws.minlaw.gov.bd/act-367.html",
+            "প্রস্তাবনা, রাষ্ট্র পরিচালনার মূলনীতি ও মৌলিক অধিকার"
+          ],
+          [
+            "জাতিসংঘ সনদ",
+            "https://www.un.org/en/about-us/un-charter",
+            "জাতিসংঘের অঙ্গ ও নিরাপত্তা পরিষদ"
+          ]
+        ]
+      },
+      {
+        "id": "programming",
+        "group": "technical",
+        "title": "C প্রোগ্রামিং ও OOP",
+        "read": [
+          "ভেরিয়েবল, অপারেটর, শর্ত, লুপ ও function",
+          "Array, string, pointer ও recursion",
+          "Class, object, overloading, overriding ও compiler-এর ধাপ"
+        ],
+        "lesson": "C function প্রতিটি argument-এর মান কপি করে। ঠিকানা পাঠালে function সেই ঠিকানায় লিখে মূল চলক বদলাতে পারে। Recursion-এ function নিজেকে আবার ডাকে। থামার জন্য base case দরকার।",
+        "example": "int n = 6; int *p = &n; *p = 9; শেষ লাইনে p যে ঠিকানাটি ধরে রেখেছে, সেখানে ৯ লেখা হয়। ফলে n-এর মান ৯।",
+        "sources": [
+          [
+            "Harvard CS50x · Week 1: C",
+            "https://cs50.harvard.edu/x/weeks/1/",
+            "ভেরিয়েবল, অপারেটর, condition ও loop"
+          ],
+          [
+            "Harvard CS50x · Week 4: Memory",
+            "https://cs50.harvard.edu/x/weeks/4/",
+            "ঠিকানা ও pointer"
+          ],
+          [
+            "ARBS · C Programming Basics",
+            "https://itjobs.arbsacademy.com/topics/programming-basics",
+            "পরীক্ষাভিত্তিক C উদাহরণ"
+          ]
+        ]
+      },
+      {
+        "id": "algorithms",
+        "group": "technical",
+        "title": "ডেটা স্ট্রাকচার ও অ্যালগরিদম",
+        "read": [
+          "Stack, queue, linked list ও heap",
+          "Binary search, bubble sort, merge sort ও সময়ের জটিলতা",
+          "Graph, BFS, DFS ও greedy পদ্ধতি"
+        ],
+        "lesson": "Stack-এ সর্বশেষ যোগ করা মান আগে বের হয়। Queue-তে প্রথম যোগ করা মান আগে বের হয়। Binary search সাজানো তালিকায় মাঝের মান দেখে প্রতিবার খোঁজার অংশ অর্ধেক করে।",
+        "example": "[2, 5, 8, 11, 20]-এ ১১ খুঁজলে প্রথম মাঝের মান ৮। ১১ বড়, তাই শুধু ডান দিকের [11, 20] অংশে খুঁজতে হবে।",
+        "sources": [
+          [
+            "Harvard CS50x · Week 3: Algorithms",
+            "https://cs50.harvard.edu/x/weeks/3/",
+            "Search, sorting ও Big O"
+          ],
+          [
+            "Harvard CS50x · Week 5: Data Structures",
+            "https://cs50.harvard.edu/x/weeks/5/",
+            "Queue, stack ও linked list"
+          ]
+        ]
+      },
+      {
+        "id": "database",
+        "group": "technical",
+        "title": "ডেটাবেজ ও SQL",
+        "read": [
+          "Primary key, foreign key ও relational model",
+          "SELECT, JOIN, GROUP BY ও HAVING",
+          "স্বাভাবিক রূপ (normalization), transaction ও ACID"
+        ],
+        "lesson": "WHERE দল বানানোর আগে row বেছে নেয়। GROUP BY সমজাতীয় row-কে একত্র করে। HAVING দল গঠনের পরে তার ওপর শর্ত দেয়।",
+        "example": "SELECT DeptID, COUNT(*) FROM Employee GROUP BY DeptID HAVING COUNT(*) >= 2; এই কুয়েরিতে কমপক্ষে দুই কর্মী আছে এমন বিভাগ দেখা যাবে।",
+        "sources": [
+          [
+            "Harvard CS50x · Week 7: SQL",
+            "https://cs50.harvard.edu/x/weeks/7/",
+            "Table, query, JOIN ও index"
+          ],
+          [
+            "Harvard CS50 SQL · Relating",
+            "https://cs50.harvard.edu/sql/weeks/1/",
+            "Primary key, foreign key ও JOIN"
+          ]
+        ]
+      },
+      {
+        "id": "networking",
+        "group": "technical",
+        "title": "নেটওয়ার্ক ও ওয়েব",
+        "read": [
+          "IP, MAC, IPv4 subnetting, DNS ও ARP",
+          "TCP, UDP, HTTP, HTTPS এবং session",
+          "Bandwidth, throughput ও দুই ধরনের delay"
+        ],
+        "lesson": "IPv4 ঠিকানায় ৩২ বিট। /26 মানে নেটওয়ার্কের জন্য ২৬ বিট, ফলে host-এর জন্য ৬ বিট থাকে। সাধারণ subnet-এ network ও broadcast বাদ দিয়ে ৬২টি host ঠিকানা ব্যবহার করা যায়।",
+        "example": "192.168.10.64/26-এর network .64, broadcast .127 এবং ব্যবহারযোগ্য .65 থেকে .126।",
+        "sources": [
+          [
+            "Cisco Networking Academy · Networking Basics",
+            "https://www.netacad.com/courses/networking-basics",
+            "IP, router, switch ও protocol"
+          ],
+          [
+            "MDN · HTTP overview",
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+            "Request, response, state ও cookie"
+          ]
+        ]
+      },
+      {
+        "id": "systems",
+        "group": "technical",
+        "title": "অপারেটিং সিস্টেম ও ডিজিটাল লজিক",
+        "read": [
+          "Process, thread, FCFS ও SJF scheduling",
+          "Deadlock, paging, page fault ও thrashing",
+          "CPU, memory, সংখ্যা পদ্ধতি, logic gate ও K-map"
+        ],
+        "lesson": "Scheduling ঠিক করে কোন কাজ কখন CPU পাবে। FCFS-এ যে কাজ আগে আসে, সেটি আগে চলে। Non-preemptive SJF-এ প্রস্তুত কাজের মধ্যে সবচেয়ে কম সময়েরটি আগে চলে এবং শেষ না হওয়া পর্যন্ত CPU ছাড়ে না।",
+        "example": "সব কাজ সময়ে ০-তে এলে ৭, ২ ও ৪ ms-এর কাজ FCFS-এ ৭→২→৪, SJF-এ ২→৪→৭। Turnaround = শেষ হওয়ার সময় − আসার সময়।",
+        "sources": [
+          [
+            "University of Wisconsin–Madison · OSTEP",
+            "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+            "Scheduling, paging ও concurrency"
+          ],
+          [
+            "Nand2Tetris · Project 1",
+            "https://www.nand2tetris.org/project01",
+            "Logic gate ও Boolean function"
+          ]
+        ]
+      },
+      {
+        "id": "software",
+        "group": "technical",
+        "title": "সফটওয়্যার প্রকৌশল ও ডেটা",
+        "read": [
+          "Functional ও non-functional requirements",
+          "Unit testing, Git ও সংস্করণ ব্যবস্থাপনা",
+          "Cloud basics এবং supervised ও unsupervised learning"
+        ],
+        "lesson": "Functional requirement বলে সিস্টেম কী কাজ করবে। Non-functional requirement বলে সেই কাজ কত দ্রুত, কত নির্ভরযোগ্যভাবে বা কী সীমার মধ্যে করতে হবে।",
+        "example": "‘আবেদন জমা হলে রসিদ দেখাবে’ একটি কাজ। ‘১০০ সমসাময়িক ব্যবহারকারীর পরীক্ষায় ৯৫% অনুরোধ ২ সেকেন্ডে শেষ হবে’ পরিমাপযোগ্য গুণমান।",
+        "sources": [
+          [
+            "Pro Git · Git Basics",
+            "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository",
+            "Stage, commit ও diff"
+          ],
+          [
+            "Google · Machine Learning Crash Course",
+            "https://developers.google.com/machine-learning/crash-course",
+            "ডেটা, classification ও overfitting"
+          ]
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "M001",
+        "topic": "bangla",
+        "prompt": "‘কবর’ কবিতায় গ্রামীণ জীবনের শোক তুলে ধরেছেন কোন কবি?",
+        "sources": [
+          "https://bdquestionbank.com/assistant-programmer-non-cadre-under-multiple-ministry-job-exam-question-of-2017/"
+        ],
+        "type": "mcq",
+        "options": [
+          "ফররুখ আহমদ",
+          "জসীম উদ্‌দীন",
+          "কায়কোবাদ",
+          "সুকান্ত ভট্টাচার্য"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M002",
+        "topic": "bangla",
+        "prompt": "মুক্তিযুদ্ধের দিনলিপি ‘একাত্তরের দিনগুলি’ কার লেখা?",
+        "sources": [
+          "https://bitboxbd.com/wp-content/uploads/2021/10/bitBox-BPSC-IT-Question-Bank-Solution.pdf#page=13"
+        ],
+        "type": "mcq",
+        "options": [
+          "সুফিয়া কামাল",
+          "সেলিনা হোসেন",
+          "জাহানারা ইমাম",
+          "নীলিমা ইব্রাহিম"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M003",
+        "topic": "bangla",
+        "prompt": "কাব্যনাটক ‘পায়ের আওয়াজ পাওয়া যায়’-এর রচয়িতা কে?",
+        "sources": [
+          "https://bitboxbd.com/wp-content/uploads/2021/10/bitBox-BPSC-IT-Question-Bank-Solution.pdf#page=13"
+        ],
+        "type": "mcq",
+        "options": [
+          "সৈয়দ শামসুল হক",
+          "শওকত ওসমান",
+          "মুনীর চৌধুরী",
+          "সৈয়দ ওয়ালীউল্লাহ"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M004",
+        "topic": "bangla",
+        "prompt": "প্রমথ চৌধুরী কোন ছদ্মনামে লিখতেন?",
+        "sources": [
+          "https://bitboxbd.com/wp-content/uploads/2021/10/bitBox-BPSC-IT-Question-Bank-Solution.pdf#page=13"
+        ],
+        "type": "mcq",
+        "options": [
+          "ভানুসিংহ",
+          "কালকূট",
+          "বীরবল",
+          "পরশুরাম"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M005",
+        "topic": "bangla",
+        "prompt": "‘রূপসী বাংলা’ কাব্যের কবি কে?",
+        "sources": [
+          "https://bdquestionbank.com/assistant-programmer-non-cadre-under-multiple-ministry-job-exam-question-of-2017/"
+        ],
+        "type": "mcq",
+        "options": [
+          "সুধীন্দ্রনাথ দত্ত",
+          "জীবনানন্দ দাশ",
+          "শামসুর রাহমান",
+          "বুদ্ধদেব বসু"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M006",
+        "topic": "bangla",
+        "prompt": "বাংলা বর্ণশিক্ষার বই ‘বর্ণপরিচয়’ কে লিখেছেন?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "মদনমোহন তর্কালঙ্কার",
+          "উইলিয়াম কেরি",
+          "ঈশ্বরচন্দ্র গুপ্ত",
+          "ঈশ্বরচন্দ্র বিদ্যাসাগর"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M007",
+        "topic": "bangla",
+        "prompt": "‘অবরোধবাসিনী’ কার রচনা?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "সুফিয়া কামাল",
+          "বেগম রোকেয়া",
+          "কামিনী রায়",
+          "স্বর্ণকুমারী দেবী"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M008",
+        "topic": "bangla",
+        "prompt": "রবীন্দ্রনাথের ‘ডাকঘর’ কোন সাহিত্যধারার রচনা?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "নাটক",
+          "মহাকাব্য",
+          "উপন্যাস",
+          "প্রবন্ধ"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M009",
+        "topic": "bangla",
+        "prompt": "কোন শব্দটি মাসের প্রথম তারিখ বোঝায়?",
+        "sources": [
+          "https://examinerpro.com/all-job-question/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8-%E0%A6%B8%E0%A6%B9%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B0-%E0%A7%A8%E0%A7%A7-%E0%A7%A6%E0%A7%AF-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%A8"
+        ],
+        "type": "mcq",
+        "options": [
+          "এক",
+          "একবার",
+          "পয়লা",
+          "প্রথম"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M010",
+        "topic": "bangla",
+        "prompt": "উচ্চারিত ভাষার ক্ষুদ্রতম একক কোনটি?",
+        "sources": [
+          "https://bitboxbd.com/wp-content/uploads/2021/10/bitBox-BPSC-IT-Question-Bank-Solution.pdf#page=13"
+        ],
+        "type": "mcq",
+        "options": [
+          "পদ",
+          "বাক্য",
+          "বর্ণ",
+          "ধ্বনি"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M011",
+        "topic": "bangla",
+        "prompt": "ফোর্ট উইলিয়াম কলেজের সঙ্গে যুক্ত প্রতাপাদিত্যকে নিয়ে বাংলা গদ্যগ্রন্থটি কোনটি?",
+        "sources": [
+          "https://examinerpro.com/all-job-question/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8-%E0%A6%B8%E0%A6%B9%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B0-%E0%A7%A8%E0%A7%A7-%E0%A7%A6%E0%A7%AF-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%A8"
+        ],
+        "type": "mcq",
+        "options": [
+          "মহারাজ কৃষ্ণচন্দ্র রায়স্য চরিত্রং",
+          "রাজাবলি",
+          "রাজা প্রতাপাদিত্য চরিত্র",
+          "কথোপকথন"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M012",
+        "topic": "bangla",
+        "prompt": "কোন বানানটি শুদ্ধ?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "স্বায়ত্ত্বশাসন",
+          "সায়ত্তশাসন",
+          "স্বায়ত্বশাসন",
+          "স্বায়ত্তশাসন"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M013",
+        "topic": "bangla",
+        "prompt": "‘দিগন্ত’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "দিক্ + অন্ত",
+          "দি + গন্ত",
+          "দিগ্ + অনন্ত",
+          "দিশা + অন্ত"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M014",
+        "topic": "bangla",
+        "prompt": "‘নীলপদ্ম’ কোন সমাস?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "বহুব্রীহি",
+          "দ্বিগু",
+          "দ্বন্দ্ব",
+          "কর্মধারয়"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M015",
+        "topic": "bangla",
+        "prompt": "‘ভিক্ষুককে ভিক্ষা দাও’ বাক্যে ‘ভিক্ষুককে’ কোন কারক?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "সম্প্রদান",
+          "অপাদান",
+          "অধিকরণ",
+          "করণ"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M016",
+        "topic": "bangla",
+        "prompt": "‘লিখিত’ শব্দে ‘লিখ্’ কী?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "প্রত্যয়",
+          "ধাতু",
+          "উপসর্গ",
+          "বিভক্তি"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M017",
+        "topic": "bangla",
+        "prompt": "‘অপমান’ শব্দে উপসর্গ কোনটি?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "অ",
+          "পম",
+          "মান",
+          "অপ"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M018",
+        "topic": "bangla",
+        "prompt": "‘অরণ্যে রোদন’ বাগধারার অর্থ কী?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "দুষ্প্রাপ্য বস্তু",
+          "গোপন পরামর্শ",
+          "নিষ্ফল আবেদন",
+          "আনন্দের সংবাদ"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M019",
+        "topic": "bangla",
+        "prompt": "‘যিনি অল্প কথা বলেন’ এক কথায় কী হবে?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "বাচাল",
+          "অমিতব্যয়ী",
+          "মিতভাষী",
+          "বাগ্মী"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M020",
+        "topic": "bangla",
+        "prompt": "কোন শব্দটি ‘কন্যা’-র সমার্থক?",
+        "sources": [
+          "https://bdquestionbank.com/assistant-programmer-non-cadre-under-multiple-ministry-job-exam-question-of-2017/"
+        ],
+        "type": "mcq",
+        "options": [
+          "জননী",
+          "দুহিতা",
+          "তনয়",
+          "তাত"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M021",
+        "topic": "english",
+        "prompt": "It is high time the committee ___ its rules.",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "has revised",
+          "revises",
+          "revised",
+          "will revise"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M022",
+        "topic": "english",
+        "prompt": "No sooner had the meeting started than the projector ___.",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "stops working",
+          "will stop working",
+          "had stopped working",
+          "stopped working"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M023",
+        "topic": "english",
+        "prompt": "We look forward to ___ your proposal.",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "read",
+          "reading",
+          "be read",
+          "have read"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M024",
+        "topic": "english",
+        "prompt": "He was rather tired. What part of speech is “rather”?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "Adverb",
+          "Pronoun",
+          "Adjective",
+          "Noun"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M025",
+        "topic": "english",
+        "prompt": "The event will commemorate the volunteers. What does “commemorate” mean here?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "Honour their memory",
+          "Hire them again",
+          "Ignore their contribution",
+          "List them alphabetically"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M026",
+        "topic": "english",
+        "prompt": "At a funeral, who helps carry the coffin?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "Witnesses",
+          "Benefactors",
+          "Pallbearers",
+          "Custodians"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M027",
+        "topic": "english",
+        "prompt": "In “The window closed slowly,” how is “closed” used?",
+        "sources": [
+          "https://examinerpro.com/all-job-question/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8-%E0%A6%B8%E0%A6%B9%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B0-%E0%A7%A8%E0%A7%A7-%E0%A7%A6%E0%A7%AF-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%A8"
+        ],
+        "type": "mcq",
+        "options": [
+          "As a linking verb",
+          "As an intransitive verb",
+          "As a transitive verb",
+          "As a modal verb"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M028",
+        "topic": "english",
+        "prompt": "The quality of the reports ___ improved.",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "are",
+          "has",
+          "were",
+          "have"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M029",
+        "topic": "english",
+        "prompt": "Neither of the two answers ___ correct in standard formal English.",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "is",
+          "be",
+          "are",
+          "were"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M030",
+        "topic": "english",
+        "prompt": "Choose the correct sentence.",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "The equipment is new.",
+          "The equipment are new.",
+          "The equipments are new.",
+          "An equipment is new."
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M031",
+        "topic": "english",
+        "prompt": "If I had received the message, I ___ earlier.",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "arrived",
+          "would arrive",
+          "will arrive",
+          "would have arrived"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M032",
+        "topic": "english",
+        "prompt": "Choose the passive form of “They will publish the list tomorrow.”",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "The list is published tomorrow.",
+          "The list will publish tomorrow.",
+          "The list was published tomorrow.",
+          "The list will be published tomorrow."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M033",
+        "topic": "english",
+        "prompt": "Choose the indirect form of “She said, ‘I am ready.’”",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "She told that she is ready.",
+          "She said that she was ready.",
+          "She said that I am ready.",
+          "She said to be ready."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M034",
+        "topic": "english",
+        "prompt": "The manager made him ___ the report.",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "rewrite",
+          "to rewrite",
+          "rewriting",
+          "rewritten"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M035",
+        "topic": "english",
+        "prompt": "It took ___ hour to complete the test.",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "many",
+          "an",
+          "no article",
+          "a"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M036",
+        "topic": "english",
+        "prompt": "Choose the correct spelling.",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "Acommodation",
+          "Accomodation",
+          "Accommodation",
+          "Accommmodation"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M037",
+        "topic": "english",
+        "prompt": "Which word is closest in meaning to “prudent”?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "Judicious",
+          "Reckless",
+          "Indifferent",
+          "Hasty"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M038",
+        "topic": "english",
+        "prompt": "Which word is opposite in meaning to “scarce”?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "Insufficient",
+          "Limited",
+          "Abundant",
+          "Rare"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M039",
+        "topic": "english",
+        "prompt": "What does “by leaps and bounds” mean?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "Very rapidly",
+          "Very reluctantly",
+          "At equal intervals",
+          "By accident"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M040",
+        "topic": "english",
+        "prompt": "Choose the sentence with the correct comparison.",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "This report is clearer than the draft.",
+          "This report is clearer from the draft.",
+          "This report is more clearer than the draft.",
+          "This report is as clearer as the draft."
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M041",
+        "topic": "gk",
+        "prompt": "বাংলাদেশের সংবিধান কার্যকর হয় কোন তারিখে?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "২৬ মার্চ ১৯৭১",
+          "১০ জানুয়ারি ১৯৭২",
+          "১৬ ডিসেম্বর ১৯৭২",
+          "৪ নভেম্বর ১৯৭২"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M042",
+        "topic": "gk",
+        "prompt": "বাংলাদেশের সংবিধানের রাষ্ট্র পরিচালনার মূলনীতি কোন অনুচ্ছেদে উল্লেখ আছে?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "১১",
+          "২৭",
+          "৮",
+          "৭"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M043",
+        "topic": "gk",
+        "prompt": "মুজিবনগরে অস্থায়ী সরকার শপথ নেয় কবে?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "১৬ ডিসেম্বর ১৯৭১",
+          "১৭ এপ্রিল ১৯৭১",
+          "৭ মার্চ ১৯৭১",
+          "১০ এপ্রিল ১৯৭১"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M044",
+        "topic": "gk",
+        "prompt": "বাংলাদেশের উপর দিয়ে কোন অক্ষরেখাটি গেছে?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "সুমেরুবৃত্ত",
+          "কর্কটক্রান্তি",
+          "মকরক্রান্তি",
+          "বিষুবরেখা"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M045",
+        "topic": "gk",
+        "prompt": "বাংলাদেশের প্রবালসমৃদ্ধ দ্বীপ হিসেবে পরিচিত কোনটি?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "হাতিয়া",
+          "মহেশখালী",
+          "সেন্ট মার্টিন",
+          "সন্দ্বীপ"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M046",
+        "topic": "gk",
+        "prompt": "পদ্মা ও যমুনা নদীর মিলনস্থল কোন এলাকার কাছে?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "সিরাজগঞ্জ শহর",
+          "গোয়ালন্দ",
+          "ভৈরব",
+          "কাপ্তাই"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M047",
+        "topic": "gk",
+        "prompt": "বাংলাদেশের প্রথম যোগাযোগ উপগ্রহ মূলত কী কাজে ব্যবহৃত হয়?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "যোগাযোগ ও সম্প্রচার",
+          "বনাঞ্চলের ছবি তোলা",
+          "GPS অবস্থান নির্ণয়",
+          "ভূকম্পন পর্যবেক্ষণ"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M048",
+        "topic": "gk",
+        "prompt": "BRRI সংক্ষিপ্ত রূপটি কোন প্রতিষ্ঠানের?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "বাংলাদেশ কৃষি গবেষণা কাউন্সিল",
+          "বাংলাদেশ পাট গবেষণা ইনস্টিটিউট",
+          "বাংলাদেশ পরমাণু কৃষি গবেষণা ইনস্টিটিউট",
+          "বাংলাদেশ ধান গবেষণা ইনস্টিটিউট"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M049",
+        "topic": "gk",
+        "prompt": "সমুদ্রসম্পদের টেকসই ব্যবহার কোন ধারণার ভিত্তি?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "আচরণগত অর্থনীতি",
+          "মুদ্রানীতি",
+          "কৃষি অর্থনীতি",
+          "সুনীল অর্থনীতি"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M050",
+        "topic": "gk",
+        "prompt": "UNICEF-এর সদর দপ্তর কোন শহরে?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "নাইরোবি",
+          "জেনেভা",
+          "নিউইয়র্ক",
+          "ভিয়েনা"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M051",
+        "topic": "gk",
+        "prompt": "জাতিসংঘ সনদ কার্যকর হওয়ার দিন কোনটি?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "২৬ জুন ১৯৪৫",
+          "২৪ অক্টোবর ১৯৪৫",
+          "১০ ডিসেম্বর ১৯৪৮",
+          "১ জানুয়ারি ১৯৪২"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M052",
+        "topic": "gk",
+        "prompt": "কূটনীতিতে কোনো বিদেশি প্রতিনিধিকে অগ্রহণযোগ্য ঘোষণা করতে কোন শব্দবন্ধ ব্যবহৃত হয়?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "Persona non grata",
+          "Status quo",
+          "De facto",
+          "Bona fide"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M053",
+        "topic": "gk",
+        "prompt": "কিয়োটো প্রটোকলে কোন সমস্যা মোকাবেলার জন্য নিঃসরণ কমানোর কথা বলা হয়েছে?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "জলবায়ু পরিবর্তন",
+          "মরুকরণ",
+          "সামুদ্রিক প্লাস্টিক",
+          "শব্দদূষণ"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M054",
+        "topic": "gk",
+        "prompt": "আয়তনে দক্ষিণ আমেরিকার সবচেয়ে বড় দেশ কোনটি?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "ব্রাজিল",
+          "আর্জেন্টিনা",
+          "কলম্বিয়া",
+          "পেরু"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M055",
+        "topic": "gk",
+        "prompt": "হরমুজ প্রণালি পারস্য উপসাগরকে কিসের সঙ্গে যুক্ত করেছে?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "এডেন উপসাগর",
+          "লাল সাগর",
+          "কাস্পিয়ান সাগর",
+          "ওমান উপসাগর"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M056",
+        "topic": "gk",
+        "prompt": "জাতিসংঘ নিরাপত্তা পরিষদের স্থায়ী সদস্য কতটি?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "১৫",
+          "১০",
+          "৫",
+          "৪"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M057",
+        "topic": "gk",
+        "prompt": "টেকসই উন্নয়ন অভীষ্ট (SDG) কয়টি?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "২১",
+          "৮",
+          "১৫",
+          "১৭"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M058",
+        "topic": "gk",
+        "prompt": "আলোকবর্ষ কী পরিমাপ করে?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "শক্তি",
+          "আলোর তীব্রতা",
+          "সময়",
+          "দূরত্ব"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M059",
+        "topic": "gk",
+        "prompt": "কোন গ্যাসের অতীত ব্যবহার ওজোন স্তর ক্ষয়ের সঙ্গে সরাসরি সম্পর্কিত?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "নিয়ন",
+          "ক্লোরোফ্লুরোকার্বন (CFC)",
+          "হিলিয়াম",
+          "অক্সিজেন"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M060",
+        "topic": "gk",
+        "prompt": "মঙ্গলের লালচে রঙের প্রধান কারণ কী?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "লোহার অক্সাইডসমৃদ্ধ ধূলি",
+          "পানির বাষ্প",
+          "বায়ুমণ্ডলের নাইট্রোজেন",
+          "পৃষ্ঠের জমাট মিথেন"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M061",
+        "topic": "programming",
+        "prompt": "C-তে `x = 7`-এ `=` কী কাজ করে?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "সমতা পরীক্ষা করে",
+          "ঠিকানা বের করে",
+          "ভাগশেষ বের করে",
+          "মান নির্ধারণ করে"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M062",
+        "topic": "programming",
+        "prompt": "লুপের শর্ত প্রথমবারই মিথ্যা হলেও কোন C লুপের body একবার চলে?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "while",
+          "for",
+          "do-while",
+          "কোনোটিই চলে না"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M063",
+        "topic": "programming",
+        "prompt": "C-তে `7 / 2`-এর মান কত, যখন দুটি operand-ই `int`?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "4",
+          "3.5",
+          "3",
+          "1"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M064",
+        "topic": "programming",
+        "prompt": "Python-এ `list(range(2, 8, 2))` কী দেয়?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "[2, 4, 6, 8]",
+          "[0, 2, 4, 6]",
+          "[2, 3, 4, 5, 6, 7]",
+          "[2, 4, 6]"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M065",
+        "topic": "programming",
+        "prompt": "`int n = 6; int *p = &n;`-এ `*p` পড়লে কী পাওয়া যায়?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "6",
+          "0",
+          "p-এর ঠিকানা",
+          "n-এর ঠিকানা"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M066",
+        "topic": "programming",
+        "prompt": "ASCII-তে ছোট হাতের `a`-এর মান ৯৭ হলে `d`-এর মান কত?",
+        "sources": [
+          "https://bitboxbd.com/wp-content/uploads/2021/10/bitBox-BPSC-IT-Question-Bank-Solution.pdf#page=13"
+        ],
+        "type": "mcq",
+        "options": [
+          "101",
+          "100",
+          "99",
+          "68"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M067",
+        "topic": "programming",
+        "prompt": "C-তে `strlen(\"code\")` কত দেয়?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "3",
+          "4",
+          "0",
+          "5"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M068",
+        "topic": "programming",
+        "prompt": "একটি recursive function-এ যে শর্তে আর নিজেকে call করে না, তাকে কী বলে?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "Type cast",
+          "Return type",
+          "Loop invariant",
+          "Base case"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M069",
+        "topic": "programming",
+        "prompt": "একই নামের method-এ ভিন্ন parameter list ব্যবহারের নাম কী?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "Encapsulation",
+          "Overloading",
+          "Overriding",
+          "Serialization"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M070",
+        "topic": "programming",
+        "prompt": "C++-এ object তৈরি হলে class-এর কোন বিশেষ member-এর কোনো return type থাকে না?",
+        "sources": [
+          "https://examinerpro.com/all-job-question/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8-%E0%A6%B8%E0%A6%B9%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B0-%E0%A7%A8%E0%A7%A7-%E0%A7%A6%E0%A7%AF-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%A8"
+        ],
+        "type": "mcq",
+        "options": [
+          "Friend function returning int",
+          "Virtual getter",
+          "Constructor",
+          "Static data member"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M071",
+        "topic": "programming",
+        "prompt": "কম্পাইলারের কোন ধাপ source text থেকে token বা অর্থবহ একক বের করে?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "Lexical analysis",
+          "Code generation",
+          "Syntax analysis",
+          "Linking"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M072",
+        "topic": "algorithms",
+        "prompt": "Stack-এ `push(4)`, `push(9)`, `pop()` করলে কত ফেরত আসে?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "4",
+          "13",
+          "9",
+          "0"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M073",
+        "topic": "algorithms",
+        "prompt": "Queue-তে ৪, ৯, ১২ যোগ করে একবার dequeue করলে কোন মানটি বের হয়?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "25",
+          "12",
+          "4",
+          "9"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M074",
+        "topic": "algorithms",
+        "prompt": "Max-heap-এ সর্বোচ্চ মানটি কোন অবস্থানে থাকে?",
+        "sources": [
+          "https://bitboxbd.com/wp-content/uploads/2021/10/bitBox-BPSC-IT-Question-Bank-Solution.pdf#page=13"
+        ],
+        "type": "mcq",
+        "options": [
+          "শেষ leaf",
+          "Root",
+          "বাঁ দিকের leaf-এ সবসময়",
+          "মাঝের level-এ সবসময়"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M075",
+        "topic": "algorithms",
+        "prompt": "সাজানো array-তে binary search-এর worst-case সময় কত?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "O(n²)",
+          "O(n)",
+          "O(log n)",
+          "O(n log n)"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M076",
+        "topic": "algorithms",
+        "prompt": "সাধারণ array-ভিত্তিক merge sort-এর worst-case সময় কত?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "O(n)",
+          "O(n²)",
+          "O(log n)",
+          "O(n log n)"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M077",
+        "topic": "algorithms",
+        "prompt": "ওজনহীন graph-এ সবচেয়ে কম edge-এর পথ খুঁজতে কোনটি ব্যবহার করা যায়?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "DFS-এর প্রথম পাওয়া পথ",
+          "Heap sort",
+          "Binary search",
+          "BFS"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M078",
+        "topic": "algorithms",
+        "prompt": "কোন সংখ্যাটি সামনে ও পেছনে একইভাবে পড়া যায়?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "53215",
+          "52235",
+          "52325",
+          "52135"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M079",
+        "topic": "database",
+        "prompt": "কোনটি relational database management system (RDBMS)?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "PostgreSQL",
+          "Git",
+          "Redis",
+          "Apache HTTP Server"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M080",
+        "topic": "database",
+        "prompt": "একটি টেবিলের প্রতি রেকর্ডকে এককভাবে শনাক্ত করার জন্য নির্বাচিত key কোনটি?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "Foreign key",
+          "Search term",
+          "Sort key",
+          "Primary key"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M081",
+        "topic": "database",
+        "prompt": "অর্ডারের `CustomerID` দিয়ে Customer টেবিলের `CustomerID`-কে উল্লেখ করা হলে অর্ডার টেবিলে এটি কী?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "Stored procedure",
+          "View",
+          "Foreign key",
+          "Default value"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M082",
+        "topic": "database",
+        "prompt": "`GROUP BY` করার পর দলভিত্তিক `COUNT(*) > 2` শর্ত কোথায় লিখবেন?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "HAVING",
+          "ORDER BY",
+          "DISTINCT",
+          "WHERE"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M083",
+        "topic": "database",
+        "prompt": "ACID-এ committed পরিবর্তন সিস্টেম বন্ধ হলেও টিকে থাকার ধর্ম কোনটি?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "Atomicity",
+          "Isolation",
+          "Consistency",
+          "Durability"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M084",
+        "topic": "database",
+        "prompt": "কোন JOIN-এ বাঁ টেবিলের সব row থাকে, ডান টেবিলে মিল না থাকলেও?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "INNER JOIN",
+          "CROSS JOIN",
+          "LEFT JOIN",
+          "RIGHT JOIN"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M085",
+        "topic": "networking",
+        "prompt": "IPv6 ঠিকানায় মোট কয় বিট?",
+        "sources": [
+          "https://bitboxbd.com/wp-content/uploads/2021/10/bitBox-BPSC-IT-Question-Bank-Solution.pdf#page=13"
+        ],
+        "type": "mcq",
+        "options": [
+          "64",
+          "128",
+          "48",
+          "32"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M086",
+        "topic": "networking",
+        "prompt": "একটি সাধারণ IPv4 `/26` subnet-এ network ও broadcast বাদে কয়টি host ঠিকানা থাকে?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "126",
+          "62",
+          "30",
+          "64"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M087",
+        "topic": "networking",
+        "prompt": "ই-মেইল পাঠানো বা mail server-এর মধ্যে বার্তা স্থানান্তরের protocol কোনটি?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-dept-of-ict-exam-2020"
+        ],
+        "type": "mcq",
+        "options": [
+          "SMTP",
+          "ARP",
+          "POP3",
+          "IMAP"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M088",
+        "topic": "networking",
+        "prompt": "URL-এর পূর্ণরূপ কোনটি?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "Universal Resource Log",
+          "Unified Record Locator",
+          "Uniform Routing Link",
+          "Uniform Resource Locator"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M089",
+        "topic": "networking",
+        "prompt": "DNS resolver সাধারণত একটি domain name-এর জন্য কোন রেকর্ড দিয়ে IPv4 ঠিকানা পায়?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "TXT",
+          "MX",
+          "AAAA",
+          "A"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M090",
+        "topic": "networking",
+        "prompt": "ওয়েব অনুরোধে TLS দিয়ে সংযোগ সুরক্ষিত থাকলে কোন scheme ব্যবহার হয়?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "http",
+          "https",
+          "file",
+          "mailto"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M091",
+        "topic": "networking",
+        "prompt": "অফিসের অ্যাপে কর্মীর কাজের জন্য যতটুকু দরকার, ঠিক ততটুকু অনুমতি দেওয়াকে কী বলে?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "Load balancing",
+          "Least privilege",
+          "Single sign-on",
+          "Caching"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M092",
+        "topic": "systems",
+        "prompt": "নিচের কোনটি Linux kernel-ভিত্তিক মুক্ত উৎসের অপারেটিং সিস্টেম?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "Ubuntu",
+          "macOS",
+          "iOS",
+          "Windows 11"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M093",
+        "topic": "systems",
+        "prompt": "CPU যে পরের instruction আনবে, তার ঠিকানা সাধারণত কোন register-এ থাকে?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-dept-of-ict-exam-2020"
+        ],
+        "type": "mcq",
+        "options": [
+          "Status register",
+          "Accumulator",
+          "Stack pointer",
+          "Program counter"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M094",
+        "topic": "systems",
+        "prompt": "বিদ্যুৎ বন্ধ হলে সাধারণত কোন ধরনের মেমরির তথ্য হারায়?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-dept-of-ict-exam-2020"
+        ],
+        "type": "mcq",
+        "options": [
+          "Flash",
+          "DRAM",
+          "EEPROM",
+          "ROM"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M095",
+        "topic": "systems",
+        "prompt": "CPU-র ভেতরে instruction চালানোর জন্য অল্প পরিমাণ data সরাসরি ধরে রাখে কোনটি?",
+        "sources": [
+          "https://examinerpro.com/all-job-question/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8-%E0%A6%B8%E0%A6%B9%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%80-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B0-%E0%A7%A8%E0%A7%A7-%E0%A7%A6%E0%A7%AF-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%A8"
+        ],
+        "type": "mcq",
+        "options": [
+          "Register",
+          "Main memory",
+          "SSD",
+          "Optical disc"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M096",
+        "topic": "systems",
+        "prompt": "দুটি input ভিন্ন হলে ১ দেয় কোন logic gate?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "NOR",
+          "XNOR",
+          "AND",
+          "XOR"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M097",
+        "topic": "systems",
+        "prompt": "AC থেকে DC তৈরির প্রথম ধাপে কোন circuit ব্যবহার হয়?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "Modulator",
+          "Oscillator",
+          "Rectifier",
+          "Inverter"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M098",
+        "topic": "software",
+        "prompt": "Git-এ staged পরিবর্তনের একটি snapshot রাখতে কোন command ব্যবহৃত হয়?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "git commit",
+          "git status",
+          "git diff",
+          "git fetch"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M099",
+        "topic": "software",
+        "prompt": "সফটওয়্যারের একটি পৃথক function ছোট পরিসরে যাচাই করার পরীক্ষাকে কী বলে?",
+        "sources": [],
+        "type": "mcq",
+        "options": [
+          "Load test",
+          "Unit test",
+          "End-to-end test",
+          "Acceptance test"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M100",
+        "topic": "software",
+        "prompt": "আগে থেকে label না দেওয়া data-কে মিল অনুযায়ী দলে ভাগ করার পদ্ধতি কোনটি?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-29-10-2026"
+        ],
+        "type": "mcq",
+        "options": [
+          "Linear regression",
+          "Naive Bayes classification",
+          "Logistic regression",
+          "K-means clustering"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "W01",
+        "topic": "bangla",
+        "prompt": "‘প্রযুক্তিনির্ভর প্রজন্মের সুযোগ ও দায়িত্ব’ বিষয়ে ২৫০–৩০০ শব্দের প্রবন্ধ লিখুন। শিক্ষা, তথ্য যাচাই ও ব্যক্তিগত তথ্য সুরক্ষার উদাহরণ দিন।",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "শিক্ষায় প্রবেশাধিকার, দক্ষতা ও সহযোগিতা → ভুল তথ্য, গোপনীয়তা ও মনোযোগের সমস্যা → উৎস যাচাই, সীমিত তথ্য প্রকাশ ও দায়িত্বশীল ব্যবহার।"
+      },
+      {
+        "id": "W02",
+        "topic": "bangla",
+        "prompt": "নিচের অনুচ্ছেদের সারাংশ লিখুন।\n\n> একটি গ্রামের পাঠাগারে বইয়ের পাশাপাশি ইন্টারনেট ব্যবহারের সুযোগ চালু হলো। শিক্ষার্থীরা পড়াশোনার তথ্য পেল, কৃষকেরা বাজারদর ও আবহাওয়ার খবর জানতে পারলেন। তবে সবাই একই দক্ষতা নিয়ে আসেননি। তাই স্বেচ্ছাসেবকেরা তথ্য খোঁজা, উৎস মিলিয়ে দেখা ও ব্যক্তিগত তথ্য গোপন রাখার ছোট প্রশিক্ষণ দিলেন। তাতেই পাঠাগারটি গ্রামের মানুষের শেখার জায়গা হয়ে উঠল।",
+        "sources": [],
+        "type": "written",
+        "explanation": "পাঠাগারের ইন্টারনেট গ্রামবাসীর তথ্যপ্রাপ্তি বাড়ায়। তথ্য খোঁজা, যাচাই ও গোপনীয়তার প্রশিক্ষণ সেই সুবিধা ব্যবহার করতে সাহায্য করে।"
+      },
+      {
+        "id": "W03",
+        "topic": "bangla",
+        "prompt": "ছোট বোনকে আত্মনির্ভরশীল হওয়ার জন্য শিক্ষা, দক্ষতা ও আর্থিক পরিকল্পনার গুরুত্ব বোঝাতে একটি ব্যক্তিগত চিঠি লিখুন।",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "সম্বোধন ও ব্যক্তিগত প্রসঙ্গ → একটি শিক্ষাগত লক্ষ্য, একটি দক্ষতা শেখার পরিকল্পনা ও সঞ্চয়ের অভ্যাস → শুভকামনা ও স্বাক্ষর।"
+      },
+      {
+        "id": "W04",
+        "topic": "bangla",
+        "prompt": "বাংলায় অনুবাদ করুন। “A public service becomes more useful when citizens can understand how to apply, track the progress of an application, and ask for help when something goes wrong.”",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "নাগরিকেরা আবেদন করার নিয়ম বুঝতে পারলে, আবেদনের অগ্রগতি জানতে পারলে এবং সমস্যায় সহায়তা চাইতে পারলে সরকারি সেবা আরও উপকারী হয়।"
+      },
+      {
+        "id": "W05",
+        "topic": "bangla",
+        "prompt": "ধাতু কী? উপসর্গ ও প্রত্যয় দিয়ে শব্দ গঠনের একটি করে উদাহরণ দিন। ‘স্বায়ত্বশাসন’ ও ‘উজ্জল’-এর শুদ্ধ বানান লিখুন।",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "ক্রিয়ার মূল অংশ ধাতু, যেমন ‘কর্’। উপসর্গ দিয়ে ‘অপ + মান = অপমান’। প্রত্যয় দিয়ে ‘লিখ্ + ইত = লিখিত’। শুদ্ধ বানান ‘স্বায়ত্তশাসন’, ‘উজ্জ্বল’।"
+      },
+      {
+        "id": "W06",
+        "topic": "bangla",
+        "prompt": "‘গড্ডলিকা প্রবাহ’ ও ‘আকাশকুসুম’-এর অর্থ লিখে পৃথক দুটি বাক্য রচনা করুন। ‘যিনি উপকারীর উপকার স্বীকার করেন’ এক কথায় প্রকাশ করুন।",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "গড্ডলিকা প্রবাহ = বিচার না করে অন্যদের অনুসরণ। আকাশকুসুম = অবাস্তব কল্পনা। এক কথায় ‘কৃতজ্ঞ’।"
+      },
+      {
+        "id": "W07",
+        "topic": "bangla",
+        "prompt": "আপনার এলাকার পাঠাগারে ইন্টারনেট সংযোগ চালুর আবেদন জানিয়ে উপজেলা নির্বাহী কর্মকর্তাকে একটি পত্র লিখুন।",
+        "sources": [],
+        "type": "written",
+        "explanation": "প্রাপক, বিষয়, পাঠাগারের অবস্থান, উপকারভোগী, সংযোগের অনুরোধ, প্রেরকের পরিচয় ও তারিখ।"
+      },
+      {
+        "id": "W08",
+        "topic": "bangla",
+        "prompt": "‘ডিজিটাল সেবা সহজ হলেই তা সবার কাছে পৌঁছায়’ কথাটির ভাবসম্প্রসারণ করুন। দৃষ্টিপ্রতিবন্ধী ব্যবহারকারী এবং দুর্বল ইন্টারনেট সংযোগের উদাহরণ দিন।",
+        "sources": [],
+        "type": "written",
+        "explanation": "ব্যবহারযোগ্য সেবার উদাহরণে স্ক্রিন রিডার দিয়ে ফর্ম পড়া, কম ডেটার পেজ ও সহায়তা কেন্দ্র দেখানো যায়।"
+      },
+      {
+        "id": "W09",
+        "topic": "english",
+        "prompt": "Write a 200–250 word essay on responsible participation in social media. Discuss verification, privacy and respectful disagreement.",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "Define digital citizenship. Give concrete examples of checking a source, protecting personal information and disagreeing respectfully."
+      },
+      {
+        "id": "W10",
+        "topic": "english",
+        "prompt": "Write a letter to a newspaper editor about delays in delivering a public service. Describe the problem and suggest two steps that could make progress visible to applicants.",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "Identify the affected service and impact. Propose visible application status and a clear expected delivery date or escalation channel."
+      },
+      {
+        "id": "W11",
+        "topic": "english",
+        "prompt": "Read the passage and answer the questions below.\n\n> A district office moved its application form online. Many applicants saved a trip, but people without reliable internet still had difficulty. The office kept a help desk open and sent status updates by text message. After three months, it surveyed applicants to find out which steps still took the longest.\n\nWhat problem remained? How did the office respond? Why did it conduct a survey? Suggest a suitable title and justify it in one sentence.",
+        "sources": [],
+        "type": "written",
+        "explanation": "Access remained difficult for applicants without reliable internet. The office retained a help desk and sent texts. The survey located bottlenecks. Possible title “Making Online Applications More Accessible”."
+      },
+      {
+        "id": "W12",
+        "topic": "english",
+        "prompt": "Supply the appropriate forms of the verbs. (a) It is time the office (publish) the results. (b) By the time we reached the station, the train (leave). (c) If the server had restarted successfully, users (receive) the alert.",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "(a) published, (b) had left, (c) would have received."
+      },
+      {
+        "id": "W13",
+        "topic": "english",
+        "prompt": "Transform these sentences as instructed. (a) The clerk checked every form. (Passive) (b) Although the network was slow, we submitted the report. (Simple) (c) Rina said, “I will send the file tomorrow.” (Indirect speech)",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "(a) Every form was checked by the clerk. (b) In spite of the slow network, we submitted the report. (c) Rina said that she would send the file the following day."
+      },
+      {
+        "id": "W14",
+        "topic": "english",
+        "prompt": "Translate into English. ‘অনলাইনে আবেদন জমা দেওয়ার পর একটি রসিদ পাওয়া যায়। রসিদে থাকা নম্বর দিয়ে আবেদনকারী তাঁর আবেদনের অবস্থা জানতে পারেন।’",
+        "sources": [],
+        "type": "written",
+        "explanation": "A receipt is issued after an application is submitted online. Applicants can use the number on the receipt to check the status of their application."
+      },
+      {
+        "id": "W15",
+        "topic": "english",
+        "prompt": "Correct the sentences. (a) She is responsible of maintaining the records. (b) The informations were inaccurate. (c) Each of the applicants have a tracking number.",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "(a) She is responsible for maintaining the records. (b) The information was inaccurate. (c) Each of the applicants has a tracking number."
+      },
+      {
+        "id": "W16",
+        "topic": "english",
+        "prompt": "Write a short report on a two-hour outage of an online service. Use these facts. Service unavailable from 10 a.m. to noon, applications resumed after recovery, and the cause is still under investigation.",
+        "sources": [],
+        "type": "written",
+        "explanation": "State the time and impact, confirm that applications resumed at noon and say that the cause is under investigation. Include a report title and date."
+      },
+      {
+        "id": "W17",
+        "topic": "gk",
+        "prompt": "বাংলাদেশের সংবিধানের ৮ অনুচ্ছেদের চারটি রাষ্ট্র পরিচালনার মূলনীতি উল্লেখ করুন। আইন প্রণয়নে এসব নীতির ভূমিকা কী?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "জাতীয়তাবাদ, সমাজতন্ত্র, গণতন্ত্র ও ধর্মনিরপেক্ষতা। আইন প্রণয়ন ও সংবিধান ব্যাখ্যায় নির্দেশক। আদালতে সরাসরি বলবৎযোগ্যতার বিষয়টি ৮(২) অনুচ্ছেদে আছে। [সংবিধানের দ্বিতীয় ভাগ](https://bdlaws.minlaw.gov.bd/act-367/act-part-print-199.html)"
+      },
+      {
+        "id": "W18",
+        "topic": "gk",
+        "prompt": "মুজিবনগর সরকার গঠন ও শপথের তারিখ লিখুন। মুক্তিযুদ্ধ সংগঠনে সরকারের দুটি ভূমিকা ব্যাখ্যা করুন।",
+        "sources": [],
+        "type": "written",
+        "explanation": "গঠন ১০ এপ্রিল ১৯৭১, শপথ ১৭ এপ্রিল ১৯৭১। মুক্তিযুদ্ধ সমন্বয় ও আন্তর্জাতিক সমর্থন অর্জনে কূটনৈতিক প্রচেষ্টা।"
+      },
+      {
+        "id": "W19",
+        "topic": "gk",
+        "prompt": "বাংলাদেশের সুনীল অর্থনীতির দুটি সম্ভাবনা এবং সামুদ্রিক পরিবেশ রক্ষায় দুটি করণীয় লিখুন।",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "টেকসই মৎস্য আহরণ ও বন্দরসেবা। করণীয়ে দূষণ নিয়ন্ত্রণ ও সংরক্ষিত সামুদ্রিক এলাকার ব্যবস্থাপনা।"
+      },
+      {
+        "id": "W20",
+        "topic": "gk",
+        "prompt": "জাতিসংঘ নিরাপত্তা পরিষদের গঠন ও আন্তর্জাতিক শান্তি রক্ষায় এর দুটি দায়িত্ব ব্যাখ্যা করুন।",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "৫ স্থায়ী ও ১০ অস্থায়ী সদস্য। সংঘাত নিরসনে পদক্ষেপ এবং শান্তিরক্ষা মিশনের অনুমোদন উদাহরণ হতে পারে। [জাতিসংঘ সনদের পঞ্চম অধ্যায়](https://www.un.org/en/about-us/un-charter/chapter-5)"
+      },
+      {
+        "id": "W21",
+        "topic": "gk",
+        "prompt": "হরমুজ প্রণালির অবস্থান এবং বিশ্ব জ্বালানি বাণিজ্যে এর গুরুত্ব ব্যাখ্যা করুন। সরবরাহে বিঘ্ন ঘটলে আমদানিকারক দেশের ওপর কী প্রভাব পড়তে পারে?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "পারস্য উপসাগর থেকে ওমান উপসাগরে যাওয়ার পথ। জ্বালানি পরিবহনে বিঘ্নে দাম, পরিবহন ব্যয় ও সরবরাহের অনিশ্চয়তা বাড়তে পারে।"
+      },
+      {
+        "id": "W22",
+        "topic": "gk",
+        "prompt": "FTA ও PTA-এর পূর্ণরূপ লিখুন। শুল্কছাড়ের পরিধি দিয়ে একটি উদাহরণসহ এদের পার্থক্য দেখান।",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "Free Trade Agreement ও Preferential Trade Agreement। FTA-তে পক্ষগুলোর মধ্যে বাণিজ্যের বড় অংশে শুল্ক বাধা কমানো বা অপসারণ হয়। PTA-তে নির্দিষ্ট পণ্য বা তালিকায় অগ্রাধিকারমূলক ছাড় থাকতে পারে।"
+      },
+      {
+        "id": "W23",
+        "topic": "gk",
+        "prompt": "আলোকবর্ষের সংজ্ঞা দিন। আলোর বেগ প্রায় ৩ লাখ কিমি/সেকেন্ড এবং বছর ৩৬৫.২৫ দিন ধরে এক আলোকবর্ষ কিলোমিটারে বের করুন।",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "এক বছরে আলো যত দূর যায়। ৩ × ১০⁵ × ৩৬৫.২৫ × ২৪ × ৩৬০০ ≈ ৯.৪৭ × ১০¹² কিমি।"
+      },
+      {
+        "id": "W24",
+        "topic": "gk",
+        "prompt": "CFC কী? এর একটি ঐতিহাসিক ব্যবহার লিখুন এবং কীভাবে এটি সমতাপমণ্ডলের ওজোন ক্ষয়ে ভূমিকা রাখে তা ব্যাখ্যা করুন।",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "Chlorofluorocarbon। পুরোনো শীতলীকরণ যন্ত্রে ব্যবহার হতো। অতিবেগুনি রশ্মির প্রভাবে বের হওয়া ক্লোরিন ওজোন ভাঙার বিক্রিয়ায় অংশ নেয়।"
+      },
+      {
+        "id": "W25",
+        "topic": "programming",
+        "prompt": "C-তে দুটি চলকের মান বদলানোর জন্য একটি function লিখুন। প্রথমে সাধারণ parameter দিয়ে চেষ্টা করে caller-এর মান কী থাকে দেখান। পরে pointer দিয়ে caller-এর মান বদলান। ইনপুট ৪ ও ৯।",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-multiple-ministry-assistant-programmer-ict-exam-19-07-2023"
+        ],
+        "type": "written",
+        "explanation": "C সব argument-এর মান কপি করে। সাধারণ parameter অদলবদল করলে caller-এ (৪, ৯) থাকে। Pointer parameter-এ ঠিকানার কপি যায়, ফলে সেই ঠিকানায় লিখলে caller-এর মান হয় (৯, ৪)।\n\n~~~c\nvoid swap(int *a, int *b)\n{\n    int temp = *a;\n    *a = *b;\n    *b = temp;\n}\n~~~"
+      },
+      {
+        "id": "W26",
+        "topic": "programming",
+        "prompt": "নিজের কাছেই আবার কল করে এমন function (recursion) ব্যবহার করে C-তে ০ থেকে ২০ পর্যন্ত একটি পূর্ণসংখ্যার factorial হিসাব করুন। ০ ও ৫ ইনপুটের ফল দেখান।",
+        "sources": [
+          "https://openpathsala.app/question-bank/department-of-agricultural-marketing-ministry-assistant-programmer-15-02-2022",
+          "https://itjobs.arbsacademy.com/papers/bpsc-multiple-ministry-assistant-programmer-ict-exam-19-07-2023"
+        ],
+        "type": "written",
+        "explanation": "থামার শর্ত n = 0 হলে 1 ফেরত দিন। অন্য ক্ষেত্রে n × factorial(n − 1)। ইনপুটের সীমা আগে যাচাই করুন, ফলের ধরন unsigned long long নেওয়া যায়। 0! = 1, 5! = 120।"
+      },
+      {
+        "id": "W27",
+        "topic": "programming",
+        "prompt": "একটি object-oriented ভাষায় recursive function দিয়ে Fibonacci ধারার প্রথম সাতটি পদ মুদ্রণ করুন। পুনরাবৃত্ত গণনা কমাতে আগের ফল রাখার পদ্ধতি ব্যাখ্যা করুন।",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "পদগুলো 0, 1, 1, 2, 3, 5, 8। F(0) = 0, F(1) = 1। পরের প্রতিটি পদের জন্য F(n − 1) + F(n − 2)। আগের ফল array-তে রেখে পুনরায় ব্যবহার করলে প্রথম n পদ বের করতে O(n) সময় লাগে।"
+      },
+      {
+        "id": "W28",
+        "topic": "programming",
+        "prompt": "C-তে একটি বর্গাকার matrix-এর প্রধান কর্ণের উপাদানগুলোর যোগফল বের করার function লিখুন। উদাহরণ হিসেবে ৩×৩ matrix-এ সারি ধরে ১ থেকে ৯ বসান।",
+        "sources": [
+          "https://itjobs.arbsacademy.com/exams/bpsc-security-services-division-assistant-programmer-written-exam-13-12-2021"
+        ],
+        "type": "written",
+        "explanation": "i = 0 থেকে n − 1 পর্যন্ত matrix[i][i] যোগ করুন। উদাহরণে 1 + 5 + 9 = 15। সময় O(n), বাড়তি জায়গা O(1)।"
+      },
+      {
+        "id": "W29",
+        "topic": "programming",
+        "prompt": "C++-এ method overloading ও overriding-এর ছোট উদাহরণ দিন। একই base class দুবার উত্তরাধিকারসূত্রে এলে diamond problem কীভাবে হয় এবং virtual inheritance কীভাবে সমাধান করে তা বোঝান।",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-multiple-ministry-assistant-programmer-ict-exam-19-07-2023"
+        ],
+        "type": "written",
+        "explanation": "একই শ্রেণিতে add(int, int) ও add(double, double) দিয়ে overloading দেখান। Base-এর virtual draw() ও Derived-এর draw() override দিয়ে overriding দেখান। দুই মধ্যবর্তী শ্রেণি একই base-কে virtual হিসেবে নিলে সবচেয়ে নিচের derived object-এ base-এর একটি অংশ থাকে।"
+      },
+      {
+        "id": "W30",
+        "topic": "programming",
+        "prompt": "Compiler ও interpreter-এর কাজ তুলনা করুন। Token তৈরি থেকে target code তৈরি পর্যন্ত compiler-এর প্রধান ধাপগুলো ক্রমে লিখুন।",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-multiple-ministry-assistant-programmer-ict-exam-19-07-2023"
+        ],
+        "type": "written",
+        "explanation": "সাধারণ compiler আগে source থেকে অন্য রূপের code তৈরি করে। Interpreter source বা intermediate representation চালায়। মূল ধাপ lexical analysis → syntax analysis → semantic analysis → intermediate code → প্রয়োজনীয় optimization → target code।"
+      },
+      {
+        "id": "W31",
+        "topic": "algorithms",
+        "prompt": "Bubble sort দিয়ে [13, 5, 10, 2, 7] ঊর্ধ্বক্রমে সাজান। প্রতিটি পূর্ণ pass-এর পর array লিখুন। Worst-case সময়ের জটিলতা উল্লেখ করুন।",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "প্রথম pass [5, 10, 2, 7, 13], দ্বিতীয় [5, 2, 7, 10, 13], তৃতীয় [2, 5, 7, 10, 13], চতুর্থ অপরিবর্তিত। Worst case O(n²)।"
+      },
+      {
+        "id": "W32",
+        "topic": "algorithms",
+        "prompt": "Merge sort-এর ছদ্মকোড লিখে [8, 3, 7, 4] সাজান। সাধারণ array implementation-এ merge sort ও heap sort-এর বাড়তি মেমরি এবং সমান মানের ক্রম সংরক্ষণের বৈশিষ্ট্য তুলনা করুন।",
+        "sources": [
+          "https://www.slideshare.net/slideshow/bpsc-previous-year-question-for-ap-ane-ame-ada-ae/250196993",
+          "https://itjobs.arbsacademy.com/exams/bpsc-security-services-division-assistant-programmer-written-exam-13-12-2021"
+        ],
+        "type": "written",
+        "explanation": "অর্ধেক করে ভাগ করুন। এক উপাদানে থেমে সাজানো দুই অর্ধ থেকে ছোট মানটি তুলে merge করুন। [8, 3] → [3, 8], [7, 4] → [4, 7], চূড়ান্ত [3, 4, 7, 8]। সমান মানে বাঁ দিক আগে নিলে merge sort stable, অর্থাৎ সমান মানের আগের ক্রম রাখে। সাধারণ array সংস্করণে O(n) বাড়তি জায়গা লাগে। Iterative in-place heap sort-এ O(1) বাড়তি জায়গা লাগে এবং সাধারণত stable নয়।"
+      },
+      {
+        "id": "W33",
+        "topic": "algorithms",
+        "prompt": "A–B, A–C, B–D এবং C–D edge-সহ undirected graph-এর adjacency list ও adjacency matrix তৈরি করুন। প্রতিবেশী বর্ণানুক্রমে ধরে A থেকে স্তরে স্তরে খোঁজার পদ্ধতি (BFS) দেখান। Graph-টি bipartite কি না বলুন।",
+        "sources": [
+          "https://www.slideshare.net/slideshow/bpsc-previous-year-question-for-ap-ane-ame-ada-ae/250196993",
+          "https://itjobs.arbsacademy.com/papers/bpsc-multiple-ministry-assistant-programmer-ict-exam-19-07-2023"
+        ],
+        "type": "written",
+        "explanation": "তালিকা A→B,C; B→A,D; C→A,D; D→B,C। A,B,C,D ক্রমে matrix-এর সারি 0110, 1001, 1001, 0110। BFS ক্রম A→B→C→D। দুই ভাগ {A,D} ও {B,C}, তাই graph-টি bipartite।"
+      },
+      {
+        "id": "W34",
+        "topic": "algorithms",
+        "prompt": "ব্যাগের ধারণক্ষমতা ১২ একক। A, B ও C পণ্যের (ওজন, মূল্য) যথাক্রমে (৪, ২৪), (৫, ২০), (৬, ১৮)। পণ্যের ভগ্নাংশ নেওয়া গেলে কোন ক্রমে কতটুকু নেবেন এবং সর্বোচ্চ মূল্য কত?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "একক ওজনের মূল্য A = ৬, B = ৪, C = ৩। A ও B পুরো নেওয়ার পর ৩ একক জায়গায় C-এর অর্ধেক নিন। মোট মূল্য ২৪ + ২০ + ৯ = ৫৩।"
+      },
+      {
+        "id": "W35",
+        "topic": "database",
+        "prompt": "ধরা যাক সম্পর্কটি Enrollment(StudentID, CourseID, StudentName, CourseTitle, Grade)। যৌথ key (StudentID, CourseID)। StudentID দিয়ে StudentName এবং CourseID দিয়ে CourseTitle নির্ধারিত হয়। Grade-এর জন্য দুই ID-ই দরকার। শর্তগুলো ধরে টেবিলটি তৃতীয় স্বাভাবিক রূপে (3NF) ভাঙুন।",
+        "sources": [
+          "https://itjobs.arbsacademy.com/exams/bpsc-assistant-programmer-ict-written-test-2019"
+        ],
+        "type": "written",
+        "explanation": "Student(StudentID, StudentName), Course(CourseID, CourseTitle), Enrollment(StudentID, CourseID, Grade)। শেষ টেবিলের যৌথ primary key দুই ID, এবং প্রতিটি ID নিজ টেবিলে foreign key।"
+      },
+      {
+        "id": "W36",
+        "topic": "database",
+        "prompt": "Department(DeptID, Name) ও Employee(EmpID, DeptID, Salary) আছে। SQL-এ (ক) কর্মীশূন্য বিভাগসহ প্রতিটি বিভাগের কর্মীসংখ্যা এবং (খ) অন্তত দুই কর্মী আছে এমন বিভাগের গড় বেতন দেখান। DeptID ও EmpID নিজ নিজ টেবিলের primary key।",
+        "sources": [],
+        "type": "written",
+        "explanation": "LEFT JOIN-এ কর্মীশূন্য বিভাগও থাকে। COUNT(e.EmpID) তাদের জন্য শূন্য দেয়। দ্বিতীয় query-তে কর্মী থাকা বিভাগগুলোর মধ্যে HAVING দিয়ে ন্যূনতম সংখ্যা যাচাই করুন।\n\n~~~sql\nSELECT d.DeptID, d.Name, COUNT(e.EmpID) AS employee_count\nFROM Department AS d\nLEFT JOIN Employee AS e ON e.DeptID = d.DeptID\nGROUP BY d.DeptID, d.Name;\n\nSELECT d.DeptID, d.Name, AVG(e.Salary) AS average_salary\nFROM Department AS d\nJOIN Employee AS e ON e.DeptID = d.DeptID\nGROUP BY d.DeptID, d.Name\nHAVING COUNT(*) >= 2;\n~~~"
+      },
+      {
+        "id": "W37",
+        "topic": "database",
+        "prompt": "এক হিসাব থেকে অন্য হিসাবে টাকা পাঠানোর উদাহরণে ACID-এর চারটি বৈশিষ্ট্য ব্যাখ্যা করুন। মাঝপথে লেনদেন ব্যর্থ হলে rollback কী করবে এবং backup থেকে পুনরুদ্ধারে roll-forward-এর ভূমিকা কী?",
+        "sources": [
+          "https://openpathsala.app/question-bank/department-of-agricultural-marketing-ministry-assistant-programmer-15-02-2022",
+          "https://itjobs.arbsacademy.com/papers/bpsc-multiple-ministry-assistant-programmer-ict-exam-19-07-2023"
+        ],
+        "type": "written",
+        "explanation": "Atomicity-তে টাকা কাটা ও যোগ হওয়া একসঙ্গে সফল হয়। Consistency-তে মোট টাকার মতো নিয়ম বজায় থাকে। Isolation-এ সমসাময়িক লেনদেন অন্য লেনদেনের অসম্পূর্ণ অবস্থা থেকে সুরক্ষিত থাকে, ব্যবহৃত isolation level অনুযায়ী। Durability-তে commit হওয়া ফল টিকে থাকে। Rollback অসম্পূর্ণ পরিবর্তন বাতিল করে। Roll-forward backup-এর পরের প্রযোজ্য log record দিয়ে ডেটা সামনে এগিয়ে আনে।"
+      },
+      {
+        "id": "W38",
+        "topic": "networking",
+        "prompt": "192.168.10.0/24-কে সমান চারটি subnet-এ ভাগ করুন। প্রতিটির network address, ব্যবহারযোগ্য host range ও broadcast address লিখুন।",
+        "sources": [],
+        "type": "written",
+        "explanation": "সব subnet-এর prefix /26 এবং mask 255.255.255.192। ঠিকানাগুলোর প্রথম তিন octet 192.168.10।\n\n| Network | প্রথম–শেষ ব্যবহারযোগ্য host | Broadcast |\n|---|---|---|\n| .0 | .1–.62 | .63 |\n| .64 | .65–.126 | .127 |\n| .128 | .129–.190 | .191 |\n| .192 | .193–.254 | .255 |"
+      },
+      {
+        "id": "W39",
+        "topic": "networking",
+        "prompt": "একই IPv4 লোকাল নেটওয়ার্কে প্রাপকের IP জানা থাকলে প্রেরক কীভাবে তার MAC address পায়? ARP-এর ধাপ এবং router-এর routing ও forwarding-এর পার্থক্য লিখুন।",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-multiple-ministry-assistant-programmer-ict-exam-19-07-2023"
+        ],
+        "type": "written",
+        "explanation": "Sender cache পরীক্ষা করে। mapping না পেলে ARP request broadcast করে এবং সংশ্লিষ্ট host সাধারণত unicast reply-এ MAC জানায়। Routing পথ সম্পর্কে তথ্য নির্ধারণ করে। Forwarding সেই তথ্য ব্যবহার করে packet পরের সংযোগে পাঠায়।"
+      },
+      {
+        "id": "W40",
+        "topic": "networking",
+        "prompt": "১০ Mbps গতির ২০০ কিমি সংযোগে ১,৫০০ বাইটের packet পাঠানো হচ্ছে। মাধ্যমে সংকেতের বেগ ২ × ১০⁸ m/s। Transmission delay এবং propagation delay আলাদাভাবে নির্ণয় করুন।",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "Transmission = ১,৫০০ × ৮ ÷ ১০⁷ s = ১.২ ms। Propagation = ২০০,০০০ ÷ (২ × ১০⁸) s = ১ ms।"
+      },
+      {
+        "id": "W41",
+        "topic": "networking",
+        "prompt": "TCP সংযোগ স্থাপনের ধাপ দেখান। এরপর HTTP-কে কেন stateless বলা হয় এবং একটি সাইট কীভাবে cookie ও server-side session দিয়ে ব্যবহারকারীর অবস্থান মনে রাখতে পারে তা ব্যাখ্যা করুন।",
+        "sources": [
+          "https://www.slideshare.net/slideshow/bpsc-previous-year-question-for-ap-ane-ame-ada-ae/250196993",
+          "https://itjobs.arbsacademy.com/exams/bpsc-security-services-division-assistant-programmer-written-exam-13-12-2021"
+        ],
+        "type": "written",
+        "explanation": "TCP handshake SYN → SYN-ACK → ACK। HTTP-তে প্রতিটি request-এর নিজস্ব অর্থ থাকে। Browser cookie-তে session ID রেখে পরের request-এ পাঠায়। সার্ভার সেই ID দিয়ে session record খুঁজে পায়।"
+      },
+      {
+        "id": "W42",
+        "topic": "networking",
+        "prompt": "স্থির তথ্য দেখানো ওয়েবপেজ ও ডেটাবেজ থেকে তথ্য নিয়ে পেজ তৈরি করা ওয়েবসাইটের পার্থক্য একটি সরকারি সেবার উদাহরণে বোঝান। HTTPS সংযোগে TLS কী সুরক্ষা দেয়?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "স্থির পেজে সবার জন্য আগে তৈরি নির্দেশনা থাকতে পারে। গতিশীল পেজে tracking number অনুযায়ী আবেদনের অবস্থা ডেটাবেজ থেকে আসে। TLS চলাচলের সময় তথ্যের গোপনীয়তা ও অখণ্ডতা রক্ষা করে এবং স্বাভাবিক certificate যাচাইয়ে সার্ভারের পরিচয় নিশ্চিত করে।"
+      },
+      {
+        "id": "W43",
+        "topic": "systems",
+        "prompt": "P1, P2, P3 ও P4 একই সময়ে (০ ms) আসে। তাদের CPU burst time যথাক্রমে ৭, ২, ৪ ও ২ ms। FCFS এবং non-preemptive SJF-এর সময়রেখা (Gantt chart), প্রতিটির turnaround time এবং গড় waiting time বের করুন। সমান burst-এ তালিকায় প্রথমটি আগে নিন।",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "FCFS সময়রেখা 0–P1–7–P2–9–P3–13–P4–15। SJF সময়রেখা 0–P2–2–P4–4–P3–8–P1–15। P1, P2, P3, P4 ক্রমে turnaround FCFS-এ (৭, ৯, ১৩, ১৫), SJF-এ (১৫, ২, ৮, ৪) ms। Waiting = turnaround − burst। গড় waiting যথাক্রমে ৭.২৫ ও ৩.৫ ms।"
+      },
+      {
+        "id": "W44",
+        "topic": "systems",
+        "prompt": "Deadlock কী? চারটি প্রয়োজনীয় শর্ত উদাহরণসহ ব্যাখ্যা করুন। একই ধরনের তিনটি resource আছে, প্রতিটি process সর্বোচ্চ দুটি চায় এবং তিনটি process একসঙ্গে চলছে। deadlock কীভাবে সম্ভব এবং নিশ্চয়তার জন্য মোট কতটি resource লাগবে? ধরে নিন কাজ শেষ হলে সব resource ফেরত দেয়।",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-multiple-ministry-assistant-programmer-ict-exam-19-07-2023"
+        ],
+        "type": "written",
+        "explanation": "পরস্পরের দখলে থাকা resource-এর জন্য process-গুলো অপেক্ষায় থেমে গেলে deadlock হতে পারে। শর্তগুলো mutual exclusion, hold and wait, no preemption এবং circular wait। তিন process একটি করে resource ধরে আরও একটি চাইলে তিনটি resource-এ আটকে যেতে পারে। চারটি থাকলে একটি process শেষ করে resource ছাড়তে পারে।"
+      },
+      {
+        "id": "W45",
+        "topic": "systems",
+        "prompt": "মেমরিকে সমান আকারের ভাগে ব্যবস্থাপনা করার পদ্ধতি (paging), page fault ও thrashing বোঝান। অতিরিক্ত page fault হলে একটি সম্ভাব্য প্রতিকার লিখুন।",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-multiple-ministry-assistant-programmer-ict-exam-19-07-2023"
+        ],
+        "type": "written",
+        "explanation": "Paging-এ virtual memory page-কে physical frame-এ মানচিত্রায়িত করা হয়। প্রয়োজনীয় page RAM-এ না থাকলে page fault হতে পারে এবং OS সেটি আনতে পারে। বারবার page আনা-নেওয়ায় কাজের চেয়ে বেশি সময় গেলে thrashing। সক্রিয় process কমানো বা প্রয়োজনীয় process-কে বেশি frame দেওয়া সম্ভাব্য প্রতিকার।"
+      },
+      {
+        "id": "W46",
+        "topic": "systems",
+        "prompt": "SSD, GPU ও CPU cache-এর কাজ আলাদা করে লিখুন। ২.৫ GHz clock-এর এক cycle কত nanosecond? Microprocessor ও microcontroller-এর দুটি ব্যবহার উল্লেখ করুন।",
+        "sources": [
+          "https://openpathsala.app/question-bank/department-of-agricultural-marketing-ministry-assistant-programmer-15-02-2022",
+          "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
+        ],
+        "type": "written",
+        "explanation": "SSD স্থায়ী storage, GPU বহু কাজ সমান্তরালে করতে পারে, cache ব্যবহৃত data বা instruction দ্রুত পাওয়ার জন্য CPU-এর কাছে রাখে। 1 ÷ 2.5 GHz = 0.4 ns। সাধারণ কম্পিউটারে microprocessor এবং যন্ত্রের নিয়ন্ত্রণে microcontroller ব্যবহারের উদাহরণ দিন।"
+      },
+      {
+        "id": "W47",
+        "topic": "systems",
+        "prompt": "Karnaugh map (K-map), অর্থাৎ পাশাপাশি থাকা মানের ঘর দলবদ্ধ করে, F(A,B,C,D) = Σm(0, 2, 5, 7, 8, 10, 13, 15) সরল করুন। তালিকার সংখ্যাগুলো ABCD ইনপুটের দশমিক মান যেখানে F = 1। B ও D দিয়ে ফলটি কোন পরিচিত logic gate নির্দেশ করে?",
+        "sources": [
+          "https://itjobs.arbsacademy.com/papers/bpsc-multiple-ministry-assistant-programmer-ict-exam-19-07-2023"
+        ],
+        "type": "written",
+        "explanation": "(0,2,8,10) দল থেকে B′D′ এবং (5,7,13,15) দল থেকে BD। F = B′D′ + BD। B ও D সমান হলে আউটপুট ১ হয়, অর্থাৎ XNOR।"
+      },
+      {
+        "id": "W48",
+        "topic": "software",
+        "prompt": "একটি অনলাইন আবেদন ব্যবস্থায় আবেদন জমা, রসিদ ও অবস্থা দেখার সুবিধা থাকবে। দুটি functional requirement, দুটি পরিমাপযোগ্য non-functional requirement ও তিনটি test case লিখুন। অন্তত একটি test case-এ ব্যর্থ অনুরোধের প্রত্যাশিত ফল লিখুন।",
+        "sources": [],
+        "type": "written",
+        "explanation": "Functional উদাহরণ আবেদন জমা দিয়ে রসিদ পাওয়া ও নম্বর দিয়ে অবস্থা দেখা। Non-functional উদাহরণ ১০০ সমসাময়িক ব্যবহারকারীর পরীক্ষায় ৯৫% status request ২ সেকেন্ডে শেষ এবং প্রতিদিন backup নেওয়া। Test case-এ বৈধ আবেদন → রসিদ, বাধ্যতামূলক ঘর খালি → validation message ও রসিদ তৈরি বন্ধ, বৈধ receipt number → সংশ্লিষ্ট আবেদনকারীর অনুমোদিত status।"
+      },
+      {
+        "id": "M101",
+        "topic": "bangla",
+        "prompt": "‘জনকল্যাণ’ শব্দের ব্যাসবাক্য কোনটি?",
+        "sources": [],
+        "explanation": "‘জনের’ পদে সম্বন্ধ বোঝাচ্ছে। ‘জনের কল্যাণ’ ষষ্ঠী তৎপুরুষের উদাহরণ।",
+        "type": "mcq",
+        "options": [
+          "জনের কল্যাণ",
+          "কল্যাণ যে জন",
+          "জন ও কল্যাণ",
+          "কল্যাণের জন"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M102",
+        "topic": "bangla",
+        "prompt": "‘অভ্যাগত’ শব্দের কাছাকাছি অর্থ কোনটি?",
+        "sources": [],
+        "explanation": "যিনি কোনো স্থানে এসে উপস্থিত হন, তাঁকে অভ্যাগত বলা হয়।",
+        "type": "mcq",
+        "options": [
+          "উপকারভোগী",
+          "অতিথি",
+          "প্রতিনিধি",
+          "আয়োজক"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M103",
+        "topic": "bangla",
+        "prompt": "‘শিশুরা মাঠে খেলছে’ বাক্যে ‘মাঠে’ কোন কারক?",
+        "sources": [],
+        "explanation": "খেলার স্থান নির্দেশ করে ‘মাঠে’। স্থান বোঝালে অধিকরণ কারক হয়।",
+        "type": "mcq",
+        "options": [
+          "কর্তা",
+          "করণ",
+          "অধিকরণ",
+          "অপাদান"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M104",
+        "topic": "bangla",
+        "prompt": "‘ছুরি দিয়ে ফল কাটে’ বাক্যে ‘ছুরি দিয়ে’ কোন কারক?",
+        "sources": [],
+        "explanation": "ছুরি কাজ করার উপকরণ। উপকরণ যে পদে প্রকাশ পায় সেটি করণ কারক।",
+        "type": "mcq",
+        "options": [
+          "কর্ম",
+          "করণ",
+          "কর্তা",
+          "অধিকরণ"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M105",
+        "topic": "bangla",
+        "prompt": "কোনটি শুদ্ধ বানান?",
+        "sources": [],
+        "explanation": "শুদ্ধ রূপ ‘নিরীক্ষণ’। শেষ বর্ণ ণ এবং র-এর পর ঈ-কার।",
+        "type": "mcq",
+        "options": [
+          "নিরিক্ষণ",
+          "নীরিক্ষণ",
+          "নিরীক্ষণ",
+          "নিরীক্ষন"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M106",
+        "topic": "bangla",
+        "prompt": "‘দুর্গম’ শব্দে কোন উপসর্গ আছে?",
+        "sources": [],
+        "explanation": "‘দুর্’ উপসর্গ কঠিন বা অসুবিধাজনক অর্থ যোগ করেছে।",
+        "type": "mcq",
+        "options": [
+          "দ",
+          "দু",
+          "গম",
+          "দুর্"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M107",
+        "topic": "bangla",
+        "prompt": "‘রাজপুত্র’ কোন সমাস?",
+        "sources": [],
+        "explanation": "ব্যাসবাক্য ‘রাজার পুত্র’। ‘রাজার’ ষষ্ঠী বিভক্তির পদ।",
+        "type": "mcq",
+        "options": [
+          "অব্যয়ীভাব",
+          "দ্বন্দ্ব",
+          "ষষ্ঠী তৎপুরুষ",
+          "বহুব্রীহি"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M108",
+        "topic": "bangla",
+        "prompt": "‘পিতা-মাতা’ কোন সমাসের উদাহরণ?",
+        "sources": [],
+        "explanation": "ব্যাসবাক্য ‘পিতা ও মাতা’। দুই পদের অর্থই প্রধান।",
+        "type": "mcq",
+        "options": [
+          "কর্মধারয়",
+          "দ্বিগু",
+          "দ্বন্দ্ব",
+          "বহুব্রীহি"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M109",
+        "topic": "bangla",
+        "prompt": "‘সদাচার’ শব্দের সন্ধিবিচ্ছেদ কোনটি?",
+        "sources": [],
+        "explanation": "‘সৎ’ ও ‘আচার’ যুক্ত হয়ে ‘সদাচার’ হয়।",
+        "type": "mcq",
+        "options": [
+          "সদ + আকার",
+          "সদা + চর",
+          "সৎ + আচার",
+          "সৎ + চর"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M110",
+        "topic": "bangla",
+        "prompt": "‘তিনি মাথার ঘাম পায়ে ফেলে কাজ করেন’ বাক্যে বাগধারার অর্থ কী?",
+        "sources": [],
+        "explanation": "‘মাথার ঘাম পায়ে ফেলা’ কঠোর পরিশ্রম বোঝায়।",
+        "type": "mcq",
+        "options": [
+          "সিদ্ধান্ত বদলানো",
+          "অপেক্ষা করা",
+          "কঠোর পরিশ্রম করা",
+          "কাজ শেষে চলে যাওয়া"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M111",
+        "topic": "bangla",
+        "prompt": "‘যা সহজে পাওয়া যায় না’ এক কথায় কী?",
+        "sources": [],
+        "explanation": "‘দুর্লভ’ হলো যা লাভ করা কঠিন।",
+        "type": "mcq",
+        "options": [
+          "সুলভ",
+          "দুর্বোধ্য",
+          "সুদূর",
+          "দুর্লভ"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M112",
+        "topic": "bangla",
+        "prompt": "‘অকূল পাথার’ বাগধারা কোন পরিস্থিতি বোঝাতে ব্যবহৃত হয়?",
+        "sources": [],
+        "explanation": "পাথারের কূল পাওয়া কঠিন। প্রচলিত অর্থ গভীর বিপদ।",
+        "type": "mcq",
+        "options": [
+          "সহজ কাজ",
+          "কঠিন বিপদ",
+          "মূল্যবান উপহার",
+          "বিরাট উৎসব"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M113",
+        "topic": "bangla",
+        "prompt": "‘বিদ্রোহী’ কবিতার কবি কে?",
+        "sources": [],
+        "explanation": "‘বিদ্রোহী’ কাজী নজরুল ইসলামের কবিতা। এটি তাঁর ‘অগ্নিবীণা’ কাব্যে আছে।",
+        "type": "mcq",
+        "options": [
+          "জসীম উদ্‌দীন",
+          "কাজী নজরুল ইসলাম",
+          "জীবনানন্দ দাশ",
+          "সুকান্ত ভট্টাচার্য"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M114",
+        "topic": "bangla",
+        "prompt": "‘সুলতানার স্বপ্ন’ কার রচনা?",
+        "sources": [],
+        "explanation": "বেগম রোকেয়া ইংরেজিতে Sultana’s Dream রচনা করেন।",
+        "type": "mcq",
+        "options": [
+          "বেগম রোকেয়া",
+          "সেলিনা হোসেন",
+          "জাহানারা ইমাম",
+          "সুফিয়া কামাল"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M115",
+        "topic": "bangla",
+        "prompt": "‘পদ্মা নদীর মাঝি’ উপন্যাসের রচয়িতা কে?",
+        "sources": [],
+        "explanation": "মানিক বন্দ্যোপাধ্যায়ের উপন্যাসটিতে নদীনির্ভর মানুষের জীবন উঠে এসেছে।",
+        "type": "mcq",
+        "options": [
+          "বিভূতিভূষণ বন্দ্যোপাধ্যায়",
+          "শরৎচন্দ্র চট্টোপাধ্যায়",
+          "তারাশঙ্কর বন্দ্যোপাধ্যায়",
+          "মানিক বন্দ্যোপাধ্যায়"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M116",
+        "topic": "bangla",
+        "prompt": "কোন বাক্যে ‘ও’ সংযোজক হিসেবে কাজ করেছে?",
+        "sources": [],
+        "explanation": "প্রথম বাক্যে ‘ও’ দুটি সমমানের পদ যুক্ত করেছে।",
+        "type": "mcq",
+        "options": [
+          "রিনা ও মিনা পড়ছে।",
+          "আমিও পড়ছি।",
+          "ও বইটি দাও।",
+          "তুমিও এসো।"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M117",
+        "topic": "english",
+        "prompt": "You ___ submit the form by Friday. It is compulsory.",
+        "sources": [],
+        "explanation": "Must expresses an obligation. The second sentence makes the obligation explicit.",
+        "type": "mcq",
+        "options": [
+          "might",
+          "would",
+          "must",
+          "could"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M118",
+        "topic": "english",
+        "prompt": "The list of shortlisted applicants ___ on the noticeboard.",
+        "sources": [],
+        "explanation": "The subject is the singular noun list. Of shortlisted applicants modifies it.",
+        "type": "mcq",
+        "options": [
+          "were",
+          "have",
+          "is",
+          "are"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M119",
+        "topic": "english",
+        "prompt": "She has worked in this office ___ 2021.",
+        "sources": [],
+        "explanation": "Use since with the starting point and for with a period of time.",
+        "type": "mcq",
+        "options": [
+          "from last",
+          "for",
+          "during",
+          "since"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M120",
+        "topic": "english",
+        "prompt": "Choose the correct sentence.",
+        "sources": [],
+        "explanation": "Interested normally takes in, followed by a noun or an -ing form.",
+        "type": "mcq",
+        "options": [
+          "I am interested on learn SQL.",
+          "I am interested to learning SQL.",
+          "I am interested for learning SQL.",
+          "I am interested in learning SQL."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M121",
+        "topic": "english",
+        "prompt": "Choose the passive form of “Someone has updated the records.”",
+        "sources": [],
+        "explanation": "Present perfect passive uses have or has + been + a past participle.",
+        "type": "mcq",
+        "options": [
+          "The records have updated.",
+          "The records are being updated.",
+          "The records have been updated.",
+          "The records were being updated."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M122",
+        "topic": "english",
+        "prompt": "A week later: Maya said, “I saw the notice yesterday.” Choose the reported version.",
+        "sources": [],
+        "explanation": "Here the past simple is backshifted to had seen, and yesterday becomes the previous day.",
+        "type": "mcq",
+        "options": [
+          "Maya said that she had saw the notice the previous day.",
+          "Maya said that she sees the notice the following day.",
+          "Maya said that I saw the notice yesterday.",
+          "Maya said that she had seen the notice the previous day."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M123",
+        "topic": "english",
+        "prompt": "We cancelled the meeting ___ the office was closed.",
+        "sources": [],
+        "explanation": "Because introduces a clause. Because of introduces a noun phrase.",
+        "type": "mcq",
+        "options": [
+          "because",
+          "despite",
+          "because of",
+          "although of"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M124",
+        "topic": "english",
+        "prompt": "Choose the correctly punctuated phrase for a room shared by multiple teachers.",
+        "sources": [],
+        "explanation": "The plural teachers already ends in s, so the possessive apostrophe comes after s.",
+        "type": "mcq",
+        "options": [
+          "the teachers’ room",
+          "the teachers room",
+          "the teacher’s room",
+          "the teacher room’s"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M125",
+        "topic": "english",
+        "prompt": "Which word is nearest in meaning to “concise”?",
+        "sources": [],
+        "explanation": "Concise means brief and clear, using few words.",
+        "type": "mcq",
+        "options": [
+          "Vague",
+          "Brief",
+          "Casual",
+          "Verbose"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M126",
+        "topic": "english",
+        "prompt": "Which word is the opposite of “temporary”?",
+        "sources": [],
+        "explanation": "Temporary means lasting for a limited time. Permanent means intended to last.",
+        "type": "mcq",
+        "options": [
+          "Permanent",
+          "Flexible",
+          "Current",
+          "Brief"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M127",
+        "topic": "english",
+        "prompt": "A candidate who pays close attention to small details is ___.",
+        "sources": [],
+        "explanation": "Meticulous describes someone who is very careful and precise.",
+        "type": "mcq",
+        "options": [
+          "Meticulous",
+          "Impulsive",
+          "Indifferent",
+          "Careless"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M128",
+        "topic": "english",
+        "prompt": "What does “on the same page” mean in “We are on the same page about the deadline”?",
+        "sources": [],
+        "explanation": "The idiom means sharing an understanding about a matter.",
+        "type": "mcq",
+        "options": [
+          "We are writing on paper.",
+          "We are reading a newspaper.",
+          "We have missed the deadline.",
+          "We agree or share an understanding."
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M129",
+        "topic": "english",
+        "prompt": "Choose the correct spelling.",
+        "sources": [],
+        "explanation": "Separate is spelled s-e-p-a-r-a-t-e.",
+        "type": "mcq",
+        "options": [
+          "Separate",
+          "Seperate",
+          "Separrate",
+          "Separete"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M130",
+        "topic": "english",
+        "prompt": "She asked me where ___.",
+        "sources": [],
+        "explanation": "A reported question uses statement order: subject before the verb.",
+        "type": "mcq",
+        "options": [
+          "did the office be",
+          "is the office?",
+          "the office was",
+          "was the office"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M131",
+        "topic": "english",
+        "prompt": "If the office opens early tomorrow, we ___ the work by noon.",
+        "sources": [],
+        "explanation": "This first conditional uses present simple in the if-clause and will in the result clause.",
+        "type": "mcq",
+        "options": [
+          "had finished",
+          "will finish",
+          "finished",
+          "would have finished"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M132",
+        "topic": "english",
+        "prompt": "Choose the suitable formal request.",
+        "sources": [],
+        "explanation": "A formal request gives the purpose clearly and uses polite wording.",
+        "type": "mcq",
+        "options": [
+          "Tell me you got it, okay?",
+          "You must confirm it right now.",
+          "I need that thing back ASAP.",
+          "Could you please confirm receipt of my application?"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M133",
+        "topic": "gk",
+        "prompt": "মুজিবনগর সরকার গঠিত হয় কবে?",
+        "sources": [],
+        "explanation": "সরকার গঠিত হয় ১০ এপ্রিল। শপথ হয় ১৭ এপ্রিল।",
+        "type": "mcq",
+        "options": [
+          "১৭ এপ্রিল ১৯৭১",
+          "১৬ ডিসেম্বর ১৯৭১",
+          "২৬ মার্চ ১৯৭১",
+          "১০ এপ্রিল ১৯৭১"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M134",
+        "topic": "gk",
+        "prompt": "আন্তর্জাতিক মাতৃভাষা দিবস কোন তারিখে পালিত হয়?",
+        "sources": [],
+        "explanation": "২১ ফেব্রুয়ারি ভাষা আন্দোলনের স্মৃতিবাহী দিন এবং আন্তর্জাতিক মাতৃভাষা দিবস।",
+        "type": "mcq",
+        "options": [
+          "২৬ মার্চ",
+          "১৪ ডিসেম্বর",
+          "১৬ ডিসেম্বর",
+          "২১ ফেব্রুয়ারি"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M135",
+        "topic": "gk",
+        "prompt": "স্বাধীন বাংলাদেশের সংবিধান গণপরিষদে গৃহীত হয় কবে?",
+        "sources": [],
+        "explanation": "৪ নভেম্বর গৃহীত হয়। ১৬ ডিসেম্বর ১৯৭২ কার্যকর হয়।",
+        "type": "mcq",
+        "options": [
+          "১০ জানুয়ারি ১৯৭২",
+          "১৬ ডিসেম্বর ১৯৭২",
+          "২৬ মার্চ ১৯৭১",
+          "৪ নভেম্বর ১৯৭২"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M136",
+        "topic": "gk",
+        "prompt": "সংবিধানের কোন ভাগে মৌলিক অধিকার রয়েছে?",
+        "sources": [],
+        "explanation": "তৃতীয় ভাগ মৌলিক অধিকার নিয়ে। দ্বিতীয় ভাগে রাষ্ট্র পরিচালনার মূলনীতি।",
+        "type": "mcq",
+        "options": [
+          "দ্বিতীয় ভাগ",
+          "প্রথম ভাগ",
+          "চতুর্থ ভাগ",
+          "তৃতীয় ভাগ"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M137",
+        "topic": "gk",
+        "prompt": "বাংলাদেশের জাতীয় সংসদের সাধারণ নির্বাচিত আসন কয়টি?",
+        "sources": [],
+        "explanation": "৩০০ সাধারণ নির্বাচিত আসনের পাশাপাশি নারীদের জন্য ৫০টি সংরক্ষিত আসন আছে।",
+        "type": "mcq",
+        "options": [
+          "৫০",
+          "৪০০",
+          "৩৫০",
+          "৩০০"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M138",
+        "topic": "gk",
+        "prompt": "বাংলাদেশের দক্ষিণে কোন জলভাগ রয়েছে?",
+        "sources": [],
+        "explanation": "বঙ্গোপসাগর বাংলাদেশের দক্ষিণে ভারত মহাসাগরের একটি অংশ।",
+        "type": "mcq",
+        "options": [
+          "আরব সাগর",
+          "বঙ্গোপসাগর",
+          "লোহিত সাগর",
+          "আন্দামান সাগর"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M139",
+        "topic": "gk",
+        "prompt": "কোন নদীর ওপর কাপ্তাই বাঁধ নির্মিত?",
+        "sources": [],
+        "explanation": "কাপ্তাই বাঁধ রাঙামাটিতে কর্ণফুলী নদীর ওপর।",
+        "type": "mcq",
+        "options": [
+          "সুরমা",
+          "তিস্তা",
+          "গড়াই",
+          "কর্ণফুলী"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M140",
+        "topic": "gk",
+        "prompt": "জাতিসংঘের আন্তর্জাতিক বিচার আদালত কোন শহরে?",
+        "sources": [],
+        "explanation": "International Court of Justice নেদারল্যান্ডসের দ্য হেগে।",
+        "type": "mcq",
+        "options": [
+          "জেনেভা",
+          "রোম",
+          "নিউইয়র্ক",
+          "দ্য হেগ"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M141",
+        "topic": "gk",
+        "prompt": "জাতিসংঘ সনদ অনুযায়ী নিরাপত্তা পরিষদের মোট সদস্য কত?",
+        "sources": [],
+        "explanation": "৫ স্থায়ী ও ১০ অস্থায়ী সদস্য মিলে ১৫।",
+        "type": "mcq",
+        "options": [
+          "১০",
+          "৫",
+          "১৯৩",
+          "১৫"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M142",
+        "topic": "gk",
+        "prompt": "WHO কোন ক্ষেত্র নিয়ে কাজ করে?",
+        "sources": [],
+        "explanation": "WHO হলো World Health Organization।",
+        "type": "mcq",
+        "options": [
+          "আন্তর্জাতিক ডাক",
+          "বেসামরিক বিমান চলাচল",
+          "জনস্বাস্থ্য",
+          "সামুদ্রিক পরিবহন"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M143",
+        "topic": "gk",
+        "prompt": "SAARC-এর সদর দপ্তর কোথায়?",
+        "sources": [],
+        "explanation": "SAARC সচিবালয় নেপালের কাঠমান্ডুতে।",
+        "type": "mcq",
+        "options": [
+          "কলম্বো",
+          "ঢাকা",
+          "কাঠমান্ডু",
+          "থিম্পু"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M144",
+        "topic": "gk",
+        "prompt": "কোন একক দিয়ে শক্তি পরিমাপ করা হয়?",
+        "sources": [],
+        "explanation": "জুল শক্তির একক। ওয়াট প্রতি সেকেন্ডে শক্তি সরবরাহের হার।",
+        "type": "mcq",
+        "options": [
+          "অ্যাম্পিয়ার",
+          "জুল",
+          "ভোল্ট",
+          "ওয়াট"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M145",
+        "topic": "gk",
+        "prompt": "শব্দ শূন্যস্থানে চলতে পারে কি?",
+        "sources": [],
+        "explanation": "শব্দ একটি যান্ত্রিক তরঙ্গ। এর জন্য পদার্থের মাধ্যম লাগে।",
+        "type": "mcq",
+        "options": [
+          "পানির চেয়ে দ্রুত চলে",
+          "শুধু উচ্চ কম্পাঙ্কে চলে",
+          "পারে না",
+          "আলোর গতিতে চলে"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M146",
+        "topic": "gk",
+        "prompt": "বায়ুমণ্ডলের অধিকাংশ ওজোন কোন স্তরে?",
+        "sources": [],
+        "explanation": "ওজোন স্তর মূলত সমতাপমণ্ডলে, যা ক্ষতিকর অতিবেগুনি রশ্মি শোষণ করে।",
+        "type": "mcq",
+        "options": [
+          "বহির্মণ্ডল",
+          "ক্ষুব্ধমণ্ডল",
+          "সমতাপমণ্ডল",
+          "তাপমণ্ডল"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M147",
+        "topic": "gk",
+        "prompt": "সৌর প্যানেলের ফটোভোলটাইক কোষ কী রূপান্তর ঘটায়?",
+        "sources": [],
+        "explanation": "ফটোভোলটাইক কোষ আলো থেকে বৈদ্যুতিক শক্তি তৈরি করে।",
+        "type": "mcq",
+        "options": [
+          "বিদ্যুৎ থেকে রাসায়নিক শক্তি",
+          "শব্দ থেকে বিদ্যুৎ",
+          "তাপ থেকে শব্দ",
+          "আলোকশক্তি থেকে বিদ্যুৎ"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M148",
+        "topic": "gk",
+        "prompt": "বায়ুশক্তির বিদ্যুৎ উৎপাদনে টারবাইনের ব্লেড কোন শক্তি গ্রহণ করে?",
+        "sources": [],
+        "explanation": "চলমান বায়ু ব্লেড ঘোরায়। জেনারেটর এ ঘূর্ণন থেকে বিদ্যুৎ উৎপাদন করে।",
+        "type": "mcq",
+        "options": [
+          "শব্দশক্তি",
+          "সৌর কোষের বৈদ্যুতিক শক্তি",
+          "রাসায়নিক শক্তি",
+          "বায়ুর গতিশক্তি"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M149",
+        "topic": "programming",
+        "prompt": "C-তে 17 % 5-এর ফল কত?",
+        "sources": [],
+        "explanation": "17 = 5 × 3 + 2। % ভাগশেষ দেয়।",
+        "type": "mcq",
+        "options": [
+          "3",
+          "3.4",
+          "2",
+          "12"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M150",
+        "topic": "programming",
+        "prompt": "C-তে int x = 4; x += 3; চালালে x কত?",
+        "sources": [],
+        "explanation": "x += 3 মানে x-এর আগের মানের সঙ্গে ৩ যোগ করে একই চলকে রাখা।",
+        "type": "mcq",
+        "options": [
+          "4",
+          "12",
+          "1",
+          "7"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M151",
+        "topic": "programming",
+        "prompt": "C-তে int a[5]; ঘোষণা করলে শেষ বৈধ index কত?",
+        "sources": [],
+        "explanation": "Index ০ থেকে শুরু। পাঁচ উপাদানের শেষ index ৪।",
+        "type": "mcq",
+        "options": [
+          "4",
+          "1",
+          "5",
+          "6"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M152",
+        "topic": "programming",
+        "prompt": "C-তে int n = 8; int *p = &n; *p = 3; শেষে n কত?",
+        "sources": [],
+        "explanation": "p-তে n-এর ঠিকানা আছে। *p-তে ৩ লেখার ফলে n বদলায়।",
+        "type": "mcq",
+        "options": [
+          "3",
+          "0",
+          "11",
+          "8"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M153",
+        "topic": "algorithms",
+        "prompt": "খালি stack-এ ১২ ও ৭ push করে একবার pop করলে উপরে কোন মান থাকবে?",
+        "sources": [],
+        "explanation": "৭ সর্বশেষ ঢুকেছে, তাই আগে বের হয়। এরপর ১২ উপরে।",
+        "type": "mcq",
+        "options": [
+          "12",
+          "stack খালি",
+          "19",
+          "7"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M154",
+        "topic": "algorithms",
+        "prompt": "সাজানো array-তে binary search কোন অংশটি আগে পরীক্ষা করে?",
+        "sources": [],
+        "explanation": "মাঝের মানের সঙ্গে তুলনা করে অর্ধেক অংশ বাদ দেওয়া হয়।",
+        "type": "mcq",
+        "options": [
+          "সবসময় প্রথম উপাদান",
+          "সব উপাদান একসঙ্গে",
+          "সবসময় শেষ উপাদান",
+          "মাঝের উপাদান"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M155",
+        "topic": "algorithms",
+        "prompt": "ওজনহীন graph-এ BFS সাধারণত কোন ডেটা স্ট্রাকচার ব্যবহার করে?",
+        "sources": [],
+        "explanation": "খোঁজার পরবর্তী স্তরের নোডগুলো queue-তে যোগ হয়।",
+        "type": "mcq",
+        "options": [
+          "Queue",
+          "Hash table একাই",
+          "Stack",
+          "Max heap"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "M156",
+        "topic": "database",
+        "prompt": "SQL-এ কোনটি row বাছাই করে তারপর GROUP BY হতে দেয়?",
+        "sources": [],
+        "explanation": "WHERE পৃথক row যাচাই করে। HAVING তৈরি হওয়া দলের ওপর শর্ত দেয়।",
+        "type": "mcq",
+        "options": [
+          "HAVING",
+          "WHERE",
+          "LIMIT",
+          "ORDER BY"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M157",
+        "topic": "database",
+        "prompt": "LEFT JOIN-এ ডান টেবিলে মিল না থাকলে ডান টেবিলের column-এ কী দেখা যায়?",
+        "sources": [],
+        "explanation": "Row থাকে, তবে ডান টেবিলের অনুপস্থিত মান NULL হয়।",
+        "type": "mcq",
+        "options": [
+          "বাঁ টেবিলের key",
+          "খালি string বাধ্যতামূলক",
+          "0",
+          "NULL"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M158",
+        "topic": "database",
+        "prompt": "একটি transaction-এর সব কাজ একসঙ্গে সফল বা বাতিল হওয়ার বৈশিষ্ট্য কোনটি?",
+        "sources": [],
+        "explanation": "Atomicity লেনদেনকে একটি অবিভাজ্য একক হিসেবে ধরে।",
+        "type": "mcq",
+        "options": [
+          "Isolation",
+          "Indexing",
+          "Atomicity",
+          "Durability"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M159",
+        "topic": "networking",
+        "prompt": "একটি সাধারণ IPv4 /27 subnet-এ ব্যবহারযোগ্য host address কয়টি?",
+        "sources": [],
+        "explanation": "Host bit ৫টি। ২⁵ − ২ = ৩০।",
+        "type": "mcq",
+        "options": [
+          "62",
+          "32",
+          "30",
+          "28"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "M160",
+        "topic": "networking",
+        "prompt": "DNS-এ IPv6 ঠিকানার রেকর্ড কোনটি?",
+        "sources": [],
+        "explanation": "AAAA রেকর্ড IPv6 দেয়। A রেকর্ড IPv4 দেয়।",
+        "type": "mcq",
+        "options": [
+          "TXT",
+          "A",
+          "MX",
+          "AAAA"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M161",
+        "topic": "networking",
+        "prompt": "প্রায় একই ধরনের তথ্য বারবার পাঠানো লাইভ সম্প্রচারে connectionless transport protocol কোনটি?",
+        "sources": [],
+        "explanation": "UDP সংযোগ স্থাপনের handshake ছাড়াই datagram পাঠায়।",
+        "type": "mcq",
+        "options": [
+          "SMTP",
+          "UDP",
+          "ARP",
+          "TCP"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M162",
+        "topic": "systems",
+        "prompt": "দুটি input একই হলে কোন gate ১ দেয়?",
+        "sources": [],
+        "explanation": "XNOR-এ ০০ ও ১১ দিলে ১ হয়।",
+        "type": "mcq",
+        "options": [
+          "XOR",
+          "AND",
+          "OR",
+          "XNOR"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "M163",
+        "topic": "systems",
+        "prompt": "সক্রিয় process-এর প্রয়োজনীয় page RAM-এ না থাকলে কী হতে পারে?",
+        "sources": [],
+        "explanation": "Page fault সামলাতে OS প্রয়োজনীয় page মেমরিতে আনতে পারে।",
+        "type": "mcq",
+        "options": [
+          "Cache hit",
+          "Page fault",
+          "Clock drift",
+          "Compilation"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "M164",
+        "topic": "software",
+        "prompt": "বাধ্যতামূলক ইনপুট খালি রাখলে ফর্ম error দেখায় কি না যাচাই করা কীসের উদাহরণ?",
+        "sources": [],
+        "explanation": "Input ও প্রত্যাশিত ফল দিয়ে সিস্টেমের আচরণ যাচাই করা test case-এর কাজ।",
+        "type": "mcq",
+        "options": [
+          "ডেটাবেজ index",
+          "Test case",
+          "ব্যাকআপ",
+          "সংস্করণ tag"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "W49",
+        "topic": "bangla",
+        "prompt": "‘ডিজিটাল শিক্ষায় সমান সুযোগ’ বিষয়ে ২০০ শব্দের প্রবন্ধ লিখুন।",
+        "sources": [],
+        "explanation": "ডিভাইস ও ইন্টারনেটের ব্যয়, শিক্ষক প্রশিক্ষণ, কম ডেটায় ব্যবহারযোগ্য পাঠ এবং স্থানীয় সহায়তা কেন্দ্র নিয়ে আলোচনা করুন।",
+        "type": "written"
+      },
+      {
+        "id": "W50",
+        "topic": "bangla",
+        "prompt": "‘পিতামাতা’, ‘নীলাকাশ’ ও ‘রাজকন্যা’-র ব্যাসবাক্য ও সমাস লিখুন।",
+        "sources": [],
+        "explanation": "পিতা ও মাতা → দ্বন্দ্ব। নীল যে আকাশ → কর্মধারয়। রাজার কন্যা → ষষ্ঠী তৎপুরুষ।",
+        "type": "written"
+      },
+      {
+        "id": "W51",
+        "topic": "bangla",
+        "prompt": "‘গুরুচণ্ডালী দোষ’ কী? একটি বাক্যে সাধু ও চলিত রীতির মিশ্রণ দেখিয়ে শুদ্ধ করুন।",
+        "sources": [],
+        "explanation": "সাধু ও চলিত রীতির অসংগত মিশ্রণ। ‘তাহারা আজ যাবে’ → চলিত ‘তারা আজ যাবে’ বা সাধু ‘তাহারা আজ যাইবে’।",
+        "type": "written"
+      },
+      {
+        "id": "W52",
+        "topic": "bangla",
+        "prompt": "সরকারি অনলাইন ফর্মের ভাষা সরল করার অনুরোধ জানিয়ে সংশ্লিষ্ট দপ্তরে একটি আবেদন লিখুন।",
+        "sources": [],
+        "explanation": "বিষয়, দপ্তরের পরিচয়, অস্পষ্ট নির্দেশনার একটি উদাহরণ, সাধারণ ভাষা ও নমুনা ফর্মের অনুরোধ, প্রেরকের পরিচয়।",
+        "type": "written"
+      },
+      {
+        "id": "W53",
+        "topic": "english",
+        "prompt": "Write a 120-word report on a help desk that reduced long queues in a government office.",
+        "sources": [],
+        "explanation": "State place and time, explain what changed, describe an observed improvement, and include a next step. Avoid inventing figures.",
+        "type": "written"
+      },
+      {
+        "id": "W54",
+        "topic": "english",
+        "prompt": "Transform into passive: “The office will email the receipt.” Then report: Nila said, “I have submitted my form.”",
+        "sources": [],
+        "explanation": "The receipt will be emailed by the office. Nila said that she had submitted her form.",
+        "type": "written"
+      },
+      {
+        "id": "W55",
+        "topic": "english",
+        "prompt": "Translate: ‘কোনো তথ্য ভুল হলে আবেদনকারী নির্ধারিত সময়ের মধ্যে তা সংশোধন করতে পারবেন।’",
+        "sources": [],
+        "explanation": "If any information is incorrect, applicants can correct it within the specified period.",
+        "type": "written"
+      },
+      {
+        "id": "W56",
+        "topic": "english",
+        "prompt": "Write a short formal email asking for clarification about the documents needed for an exam.",
+        "sources": [],
+        "explanation": "Use a meaningful subject line, identify the exam, ask specific questions about originals/copies, and close politely.",
+        "type": "written"
+      },
+      {
+        "id": "W57",
+        "topic": "gk",
+        "prompt": "জাতিসংঘ সাধারণ পরিষদ ও নিরাপত্তা পরিষদের গঠন এবং কার্যক্রমের দুটি পার্থক্য লিখুন।",
+        "sources": [],
+        "explanation": "সাধারণ পরিষদে সব সদস্যরাষ্ট্র, নিরাপত্তা পরিষদে ১৫ সদস্য। সাধারণ পরিষদ বিস্তৃত বিষয় আলোচনা ও সুপারিশ করতে পারে। নিরাপত্তা পরিষদের প্রধান দায়িত্ব আন্তর্জাতিক শান্তি ও নিরাপত্তা।",
+        "type": "written"
+      },
+      {
+        "id": "W58",
+        "topic": "gk",
+        "prompt": "মুজিবনগর সরকারের গঠন, শপথ ও কূটনৈতিক কাজের ওপর একটি সংক্ষিপ্ত সময়রেখা লিখুন।",
+        "sources": [],
+        "explanation": "১০ এপ্রিল ১৯৭১ গঠন, ১৭ এপ্রিল শপথ। পরবর্তী সময়ে বিদেশে মিশন ও প্রতিনিধিদলের মাধ্যমে আন্তর্জাতিক সমর্থনের চেষ্টা উল্লেখ করুন।",
+        "type": "written"
+      },
+      {
+        "id": "W59",
+        "topic": "gk",
+        "prompt": "ওজোন স্তর ক্ষয় ও জলবায়ু পরিবর্তনের মধ্যে প্রধান পার্থক্য ব্যাখ্যা করুন।",
+        "sources": [],
+        "explanation": "ওজোন ক্ষয়ে অতিবেগুনি রশ্মি বেশি পৌঁছায়। জলবায়ু পরিবর্তনে গ্রিনহাউস গ্যাসের কারণে পৃথিবীর তাপধারণ ও জলবায়ুর ধরন বদলায়।",
+        "type": "written"
+      },
+      {
+        "id": "W60",
+        "topic": "gk",
+        "prompt": "বৈদ্যুতিক ক্ষমতা ও শক্তির পার্থক্য লিখুন। একটি ১০০ ওয়াটের বাতি ৫ ঘণ্টায় কত কিলোওয়াট-ঘণ্টা শক্তি ব্যবহার করবে?",
+        "sources": [],
+        "explanation": "ক্ষমতা শক্তি ব্যবহারের হার। শক্তি = ক্ষমতা × সময় = ০.১ kW × ৫ ঘণ্টা = ০.৫ kWh।",
+        "type": "written"
+      },
+      {
+        "id": "W61",
+        "topic": "programming",
+        "prompt": "C-তে ৫ উপাদানের array থেকে সবচেয়ে বড় মান খুঁজতে loop লিখুন। [-5, -2, -9, -3, -1] দিয়ে পরীক্ষা করুন।",
+        "sources": [],
+        "explanation": "max = a[0] দিয়ে শুরু করুন, index ১ থেকে ৪ পর্যন্ত মান তুলনা করুন। ফল -১। শুরুতে max = 0 করলে সব ঋণাত্মক ইনপুটে ভুল হবে।",
+        "type": "written"
+      },
+      {
+        "id": "W62",
+        "topic": "algorithms",
+        "prompt": "Insertion sort দিয়ে [9, 3, 6, 2] সাজান। প্রতিটি insertion-এর পরে array লিখুন।",
+        "sources": [],
+        "explanation": "[3, 9, 6, 2] → [3, 6, 9, 2] → [2, 3, 6, 9]। প্রতিবার নতুন মানটি সাজানো বাঁ অংশে বসে।",
+        "type": "written"
+      },
+      {
+        "id": "W63",
+        "topic": "database",
+        "prompt": "Ticket(id, status) টেবিলে প্রতিটি status-এর সংখ্যা বের করুন। দুইটির কম টিকিট আছে এমন status বাদ দিন।",
+        "sources": [],
+        "explanation": "SELECT status, COUNT(*) FROM Ticket GROUP BY status HAVING COUNT(*) >= 2; এখানে শর্তটি দলের গণনায়, তাই HAVING।",
+        "type": "written"
+      },
+      {
+        "id": "W64",
+        "topic": "networking",
+        "prompt": "192.168.1.128/27 subnet-এর network, usable range এবং broadcast বের করুন।",
+        "sources": [],
+        "explanation": "ব্লক আকার ৩২। Network 192.168.1.128, usable 192.168.1.129–192.168.1.158, broadcast 192.168.1.159।",
+        "type": "written"
+      }
+    ]
+  }
+];

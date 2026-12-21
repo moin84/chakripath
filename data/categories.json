@@ -1,0 +1,89 @@
+[
+  {
+    "id": "assistant-programmer",
+    "name": "সহকারী প্রোগ্রামার",
+    "exam": "BPSC নন-ক্যাডার · ৯ম গ্রেড",
+    "bank": "../assistant-programmer/Question Bank.md",
+    "questionFile": "assistant-programmer.txt",
+    "reviewed": "2026-12-21",
+    "patternLabel": "BPSC নন-ক্যাডার",
+    "patternSource": "https://bpsc.gov.bd/pages/static-pages/691997b9933eb65569dde757",
+    "writtenPattern": "লিখিত · ২০০ নম্বর · ৪ ঘণ্টা",
+    "mock": {
+      "minutes": 60,
+      "penalty": 0.5,
+      "distribution": {"bangla": 20, "english": 20, "gk": 20, "technical": 40}
+    },
+    "groups": [
+      {"id":"bangla","name":"বাংলা","symbol":"অ","color":"green","description":"ব্যাকরণ, সাহিত্য ও লিখিত অনুশীলন"},
+      {"id":"english","name":"ইংরেজি","symbol":"Aa","color":"purple","description":"Grammar, vocabulary ও writing"},
+      {"id":"gk","name":"সাধারণ জ্ঞান","symbol":"globe","color":"amber","description":"বাংলাদেশ, আন্তর্জাতিক বিষয় ও বিজ্ঞান"},
+      {"id":"technical","name":"টেকনিক্যাল","symbol":"code","color":"blue","description":"প্রোগ্রামিং, ডেটাবেজ, নেটওয়ার্ক ও আরও বিষয়"}
+    ],
+    "topics": [
+      {
+        "id":"bangla","group":"bangla","title":"বাংলা ব্যাকরণ ও সাহিত্য",
+        "read":["শব্দগঠন, উপসর্গ, প্রত্যয়, সন্ধি ও সমাস","কারক, বানান, বাগধারা ও বাক্য সংকোচন","লেখক–রচনা, সারাংশ, ভাবসম্প্রসারণ ও পত্র"],
+        "lesson":"উপসর্গ শব্দের আগে বসে অর্থ বদলায়, প্রত্যয় শব্দ বা ধাতুর পরে যুক্ত হয়। সন্ধিতে ধ্বনির মিলন হয়। সমাসে একাধিক পদ মিলে একটি পদ হয়। সমাস ধরতে আগে ব্যাসবাক্য, অর্থাৎ ভেঙে বলা বাক্যাংশটি লিখুন।",
+        "example":"‘নীলপদ্ম’ ভেঙে হয় ‘নীল যে পদ্ম’। নীল শব্দটি পদ্মের গুণ বোঝায়, তাই এটি কর্মধারয় সমাস। ‘অপমান’-এ ‘অপ’ উপসর্গ।",
+        "sources":[["NCTB নবম–দশম · বাংলা ব্যাকরণ ও নির্মিতি","https://nctbbooks.com/book/bangla-byakoron-class-nine-ten/","শব্দগঠন, সমাস, সন্ধি ও নির্মিতি অধ্যায়"],["বাংলা গদ্য · বাংলাপিডিয়া","https://bn.banglapedia.org/index.php?title=বাংলা_গদ্য","বাংলা গদ্যের বিকাশ ও লেখক"]]
+      },
+      {
+        "id":"english","group":"english","title":"English grammar and writing",
+        "read":["Tense, conditionals, prepositions ও subject–verb agreement","Passive voice, reported speech ও sentence transformation","Synonym, antonym, essay, letter ও report"],
+        "lesson":"Passive voice-এ যে ব্যক্তি বা বস্তুর ওপর কাজটি হয়, তাকে বাক্যের subject করুন। মূল tense ঠিক রেখে be verb ও past participle বসান।",
+        "example":"Active: The clerk checked the form. Passive: The form was checked by the clerk. Checked অতীতের ঘটনা, তাই is-এর জায়গায় was বসেছে।",
+        "sources":[["British Council · B1–B2 Grammar","https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2","Conditionals, passives ও reported speech"],["British Council · B2 Writing","https://learnenglish.britishcouncil.org/free-resources/writing/b2","Letter of complaint, essay ও report"]]
+      },
+      {
+        "id":"gk","group":"gk","title":"বাংলাদেশ, আন্তর্জাতিক বিষয় ও বিজ্ঞান",
+        "read":["মুক্তিযুদ্ধ, মুজিবনগর সরকার, সংবিধান ও বাংলাদেশের ভূগোল","জাতিসংঘ, আঞ্চলিক সংস্থা, বাণিজ্য ও জলবায়ু","বিজ্ঞানের একক, শক্তি, পরিবেশ ও প্রযুক্তি"],
+        "lesson":"একই ঘটনার একাধিক তারিখ থাকলে তারিখের পাশে ঘটনাটি লিখুন। সংবিধান পড়ার সময় অনুচ্ছেদ নম্বরের পাশাপাশি তার মূল বক্তব্য নিজের ভাষায় এক লাইনে লিখুন।",
+        "example":"১০ এপ্রিল ১৯৭১ মুজিবনগর সরকার গঠন, ১৭ এপ্রিল শপথ। আলোকবর্ষ দূরত্বের একক, এক বছরে আলো যত দূর যায়।",
+        "sources":[["বাংলাপিডিয়া · মুজিবনগর সরকার","https://bn.banglapedia.org/index.php/মুজিবনগর_সরকার","গঠন, শপথ ও মুক্তিযুদ্ধে ভূমিকা"],["বাংলাদেশ কোড · সংবিধান","https://bdlaws.minlaw.gov.bd/act-367.html","প্রস্তাবনা, রাষ্ট্র পরিচালনার মূলনীতি ও মৌলিক অধিকার"],["জাতিসংঘ সনদ","https://www.un.org/en/about-us/un-charter","জাতিসংঘের অঙ্গ ও নিরাপত্তা পরিষদ"]]
+      },
+      {
+        "id":"programming","group":"technical","title":"C প্রোগ্রামিং ও OOP",
+        "read":["ভেরিয়েবল, অপারেটর, শর্ত, লুপ ও function","Array, string, pointer ও recursion","Class, object, overloading, overriding ও compiler-এর ধাপ"],
+        "lesson":"C function প্রতিটি argument-এর মান কপি করে। ঠিকানা পাঠালে function সেই ঠিকানায় লিখে মূল চলক বদলাতে পারে। Recursion-এ function নিজেকে আবার ডাকে। থামার জন্য base case দরকার।",
+        "example":"int n = 6; int *p = &n; *p = 9; শেষ লাইনে p যে ঠিকানাটি ধরে রেখেছে, সেখানে ৯ লেখা হয়। ফলে n-এর মান ৯।",
+        "sources":[["Harvard CS50x · Week 1: C","https://cs50.harvard.edu/x/weeks/1/","ভেরিয়েবল, অপারেটর, condition ও loop"],["Harvard CS50x · Week 4: Memory","https://cs50.harvard.edu/x/weeks/4/","ঠিকানা ও pointer"],["ARBS · C Programming Basics","https://itjobs.arbsacademy.com/topics/programming-basics","পরীক্ষাভিত্তিক C উদাহরণ"]]
+      },
+      {
+        "id":"algorithms","group":"technical","title":"ডেটা স্ট্রাকচার ও অ্যালগরিদম",
+        "read":["Stack, queue, linked list ও heap","Binary search, bubble sort, merge sort ও সময়ের জটিলতা","Graph, BFS, DFS ও greedy পদ্ধতি"],
+        "lesson":"Stack-এ সর্বশেষ যোগ করা মান আগে বের হয়। Queue-তে প্রথম যোগ করা মান আগে বের হয়। Binary search সাজানো তালিকায় মাঝের মান দেখে প্রতিবার খোঁজার অংশ অর্ধেক করে।",
+        "example":"[2, 5, 8, 11, 20]-এ ১১ খুঁজলে প্রথম মাঝের মান ৮। ১১ বড়, তাই শুধু ডান দিকের [11, 20] অংশে খুঁজতে হবে।",
+        "sources":[["Harvard CS50x · Week 3: Algorithms","https://cs50.harvard.edu/x/weeks/3/","Search, sorting ও Big O"],["Harvard CS50x · Week 5: Data Structures","https://cs50.harvard.edu/x/weeks/5/","Queue, stack ও linked list"]]
+      },
+      {
+        "id":"database","group":"technical","title":"ডেটাবেজ ও SQL",
+        "read":["Primary key, foreign key ও relational model","SELECT, JOIN, GROUP BY ও HAVING","স্বাভাবিক রূপ (normalization), transaction ও ACID"],
+        "lesson":"WHERE দল বানানোর আগে row বেছে নেয়। GROUP BY সমজাতীয় row-কে একত্র করে। HAVING দল গঠনের পরে তার ওপর শর্ত দেয়।",
+        "example":"SELECT DeptID, COUNT(*) FROM Employee GROUP BY DeptID HAVING COUNT(*) >= 2; এই কুয়েরিতে কমপক্ষে দুই কর্মী আছে এমন বিভাগ দেখা যাবে।",
+        "sources":[["Harvard CS50x · Week 7: SQL","https://cs50.harvard.edu/x/weeks/7/","Table, query, JOIN ও index"],["Harvard CS50 SQL · Relating","https://cs50.harvard.edu/sql/weeks/1/","Primary key, foreign key ও JOIN"]]
+      },
+      {
+        "id":"networking","group":"technical","title":"নেটওয়ার্ক ও ওয়েব",
+        "read":["IP, MAC, IPv4 subnetting, DNS ও ARP","TCP, UDP, HTTP, HTTPS এবং session","Bandwidth, throughput ও দুই ধরনের delay"],
+        "lesson":"IPv4 ঠিকানায় ৩২ বিট। /26 মানে নেটওয়ার্কের জন্য ২৬ বিট, ফলে host-এর জন্য ৬ বিট থাকে। সাধারণ subnet-এ network ও broadcast বাদ দিয়ে ৬২টি host ঠিকানা ব্যবহার করা যায়।",
+        "example":"192.168.10.64/26-এর network .64, broadcast .127 এবং ব্যবহারযোগ্য .65 থেকে .126।",
+        "sources":[["Cisco Networking Academy · Networking Basics","https://www.netacad.com/courses/networking-basics","IP, router, switch ও protocol"],["MDN · HTTP overview","https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview","Request, response, state ও cookie"]]
+      },
+      {
+        "id":"systems","group":"technical","title":"অপারেটিং সিস্টেম ও ডিজিটাল লজিক",
+        "read":["Process, thread, FCFS ও SJF scheduling","Deadlock, paging, page fault ও thrashing","CPU, memory, সংখ্যা পদ্ধতি, logic gate ও K-map"],
+        "lesson":"Scheduling ঠিক করে কোন কাজ কখন CPU পাবে। FCFS-এ যে কাজ আগে আসে, সেটি আগে চলে। Non-preemptive SJF-এ প্রস্তুত কাজের মধ্যে সবচেয়ে কম সময়েরটি আগে চলে এবং শেষ না হওয়া পর্যন্ত CPU ছাড়ে না।",
+        "example":"সব কাজ সময়ে ০-তে এলে ৭, ২ ও ৪ ms-এর কাজ FCFS-এ ৭→২→৪, SJF-এ ২→৪→৭। Turnaround = শেষ হওয়ার সময় − আসার সময়।",
+        "sources":[["University of Wisconsin–Madison · OSTEP","https://pages.cs.wisc.edu/~remzi/OSTEP/","Scheduling, paging ও concurrency"],["Nand2Tetris · Project 1","https://www.nand2tetris.org/project01","Logic gate ও Boolean function"]]
+      },
+      {
+        "id":"software","group":"technical","title":"সফটওয়্যার প্রকৌশল ও ডেটা",
+        "read":["Functional ও non-functional requirements","Unit testing, Git ও সংস্করণ ব্যবস্থাপনা","Cloud basics এবং supervised ও unsupervised learning"],
+        "lesson":"Functional requirement বলে সিস্টেম কী কাজ করবে। Non-functional requirement বলে সেই কাজ কত দ্রুত, কত নির্ভরযোগ্যভাবে বা কী সীমার মধ্যে করতে হবে।",
+        "example":"‘আবেদন জমা হলে রসিদ দেখাবে’ একটি কাজ। ‘১০০ সমসাময়িক ব্যবহারকারীর পরীক্ষায় ৯৫% অনুরোধ ২ সেকেন্ডে শেষ হবে’ পরিমাপযোগ্য গুণমান।",
+        "sources":[["Pro Git · Git Basics","https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository","Stage, commit ও diff"],["Google · Machine Learning Crash Course","https://developers.google.com/machine-learning/crash-course","ডেটা, classification ও overfitting"]]
+      }
+    ]
+  }
+]

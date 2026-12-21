@@ -1,0 +1,81 @@
+# ধরন|আইডি|পাঠ|প্রশ্ন|MCQ সঠিক উত্তর|ভুল ১|ভুল ২|ভুল ৩|ব্যাখ্যা (লিখিতের জন্য শুধু প্রথম চার ঘর ও উত্তর)
+M|M101|bangla|‘জনকল্যাণ’ শব্দের ব্যাসবাক্য কোনটি?|জনের কল্যাণ|জন ও কল্যাণ|কল্যাণ যে জন|কল্যাণের জন|‘জনের’ পদে সম্বন্ধ বোঝাচ্ছে। ‘জনের কল্যাণ’ ষষ্ঠী তৎপুরুষের উদাহরণ।
+M|M102|bangla|‘অভ্যাগত’ শব্দের কাছাকাছি অর্থ কোনটি?|অতিথি|আয়োজক|উপকারভোগী|প্রতিনিধি|যিনি কোনো স্থানে এসে উপস্থিত হন, তাঁকে অভ্যাগত বলা হয়।
+M|M103|bangla|‘শিশুরা মাঠে খেলছে’ বাক্যে ‘মাঠে’ কোন কারক?|অধিকরণ|করণ|কর্তা|অপাদান|খেলার স্থান নির্দেশ করে ‘মাঠে’। স্থান বোঝালে অধিকরণ কারক হয়।
+M|M104|bangla|‘ছুরি দিয়ে ফল কাটে’ বাক্যে ‘ছুরি দিয়ে’ কোন কারক?|করণ|কর্তা|কর্ম|অধিকরণ|ছুরি কাজ করার উপকরণ। উপকরণ যে পদে প্রকাশ পায় সেটি করণ কারক।
+M|M105|bangla|কোনটি শুদ্ধ বানান?|নিরীক্ষণ|নিরিক্ষণ|নিরীক্ষন|নীরিক্ষণ|শুদ্ধ রূপ ‘নিরীক্ষণ’। শেষ বর্ণ ণ এবং র-এর পর ঈ-কার।
+M|M106|bangla|‘দুর্গম’ শব্দে কোন উপসর্গ আছে?|দুর্|গম|দু|দ|‘দুর্’ উপসর্গ কঠিন বা অসুবিধাজনক অর্থ যোগ করেছে।
+M|M107|bangla|‘রাজপুত্র’ কোন সমাস?|ষষ্ঠী তৎপুরুষ|দ্বন্দ্ব|বহুব্রীহি|অব্যয়ীভাব|ব্যাসবাক্য ‘রাজার পুত্র’। ‘রাজার’ ষষ্ঠী বিভক্তির পদ।
+M|M108|bangla|‘পিতা-মাতা’ কোন সমাসের উদাহরণ?|দ্বন্দ্ব|কর্মধারয়|দ্বিগু|বহুব্রীহি|ব্যাসবাক্য ‘পিতা ও মাতা’। দুই পদের অর্থই প্রধান।
+M|M109|bangla|‘সদাচার’ শব্দের সন্ধিবিচ্ছেদ কোনটি?|সৎ + আচার|সদা + চর|সদ + আকার|সৎ + চর|‘সৎ’ ও ‘আচার’ যুক্ত হয়ে ‘সদাচার’ হয়।
+M|M110|bangla|‘তিনি মাথার ঘাম পায়ে ফেলে কাজ করেন’ বাক্যে বাগধারার অর্থ কী?|কঠোর পরিশ্রম করা|সিদ্ধান্ত বদলানো|অপেক্ষা করা|কাজ শেষে চলে যাওয়া|‘মাথার ঘাম পায়ে ফেলা’ কঠোর পরিশ্রম বোঝায়।
+M|M111|bangla|‘যা সহজে পাওয়া যায় না’ এক কথায় কী?|দুর্লভ|সুলভ|দুর্বোধ্য|সুদূর|‘দুর্লভ’ হলো যা লাভ করা কঠিন।
+M|M112|bangla|‘অকূল পাথার’ বাগধারা কোন পরিস্থিতি বোঝাতে ব্যবহৃত হয়?|কঠিন বিপদ|সহজ কাজ|বিরাট উৎসব|মূল্যবান উপহার|পাথারের কূল পাওয়া কঠিন। প্রচলিত অর্থ গভীর বিপদ।
+M|M113|bangla|‘বিদ্রোহী’ কবিতার কবি কে?|কাজী নজরুল ইসলাম|জীবনানন্দ দাশ|জসীম উদ্‌দীন|সুকান্ত ভট্টাচার্য|‘বিদ্রোহী’ কাজী নজরুল ইসলামের কবিতা। এটি তাঁর ‘অগ্নিবীণা’ কাব্যে আছে।
+M|M114|bangla|‘সুলতানার স্বপ্ন’ কার রচনা?|বেগম রোকেয়া|সুফিয়া কামাল|সেলিনা হোসেন|জাহানারা ইমাম|বেগম রোকেয়া ইংরেজিতে Sultana’s Dream রচনা করেন।
+M|M115|bangla|‘পদ্মা নদীর মাঝি’ উপন্যাসের রচয়িতা কে?|মানিক বন্দ্যোপাধ্যায়|তারাশঙ্কর বন্দ্যোপাধ্যায়|বিভূতিভূষণ বন্দ্যোপাধ্যায়|শরৎচন্দ্র চট্টোপাধ্যায়|মানিক বন্দ্যোপাধ্যায়ের উপন্যাসটিতে নদীনির্ভর মানুষের জীবন উঠে এসেছে।
+M|M116|bangla|কোন বাক্যে ‘ও’ সংযোজক হিসেবে কাজ করেছে?|রিনা ও মিনা পড়ছে।|আমিও পড়ছি।|তুমিও এসো।|ও বইটি দাও।|প্রথম বাক্যে ‘ও’ দুটি সমমানের পদ যুক্ত করেছে।
+M|M117|english|You ___ submit the form by Friday. It is compulsory.|must|might|could|would|Must expresses an obligation. The second sentence makes the obligation explicit.
+M|M118|english|The list of shortlisted applicants ___ on the noticeboard.|is|are|were|have|The subject is the singular noun list. Of shortlisted applicants modifies it.
+M|M119|english|She has worked in this office ___ 2021.|since|for|during|from last|Use since with the starting point and for with a period of time.
+M|M120|english|Choose the correct sentence.|I am interested in learning SQL.|I am interested to learning SQL.|I am interested on learn SQL.|I am interested for learning SQL.|Interested normally takes in, followed by a noun or an -ing form.
+M|M121|english|Choose the passive form of “Someone has updated the records.”|The records have been updated.|The records are being updated.|The records were being updated.|The records have updated.|Present perfect passive uses have or has + been + a past participle.
+M|M122|english|A week later: Maya said, “I saw the notice yesterday.” Choose the reported version.|Maya said that she had seen the notice the previous day.|Maya said that I saw the notice yesterday.|Maya said that she sees the notice the following day.|Maya said that she had saw the notice the previous day.|Here the past simple is backshifted to had seen, and yesterday becomes the previous day.
+M|M123|english|We cancelled the meeting ___ the office was closed.|because|despite|although of|because of|Because introduces a clause. Because of introduces a noun phrase.
+M|M124|english|Choose the correctly punctuated phrase for a room shared by multiple teachers.|the teachers’ room|the teacher’s room|the teachers room|the teacher room’s|The plural teachers already ends in s, so the possessive apostrophe comes after s.
+M|M125|english|Which word is nearest in meaning to “concise”?|Brief|Vague|Verbose|Casual|Concise means brief and clear, using few words.
+M|M126|english|Which word is the opposite of “temporary”?|Permanent|Brief|Current|Flexible|Temporary means lasting for a limited time. Permanent means intended to last.
+M|M127|english|A candidate who pays close attention to small details is ___.|Meticulous|Indifferent|Impulsive|Careless|Meticulous describes someone who is very careful and precise.
+M|M128|english|What does “on the same page” mean in “We are on the same page about the deadline”?|We agree or share an understanding.|We are reading a newspaper.|We have missed the deadline.|We are writing on paper.|The idiom means sharing an understanding about a matter.
+M|M129|english|Choose the correct spelling.|Separate|Seperate|Separete|Separrate|Separate is spelled s-e-p-a-r-a-t-e.
+M|M130|english|She asked me where ___.|the office was|was the office|is the office?|did the office be|A reported question uses statement order: subject before the verb.
+M|M131|english|If the office opens early tomorrow, we ___ the work by noon.|will finish|would have finished|finished|had finished|This first conditional uses present simple in the if-clause and will in the result clause.
+M|M132|english|Choose the suitable formal request.|Could you please confirm receipt of my application?|Tell me you got it, okay?|You must confirm it right now.|I need that thing back ASAP.|A formal request gives the purpose clearly and uses polite wording.
+M|M133|gk|মুজিবনগর সরকার গঠিত হয় কবে?|১০ এপ্রিল ১৯৭১|১৭ এপ্রিল ১৯৭১|২৬ মার্চ ১৯৭১|১৬ ডিসেম্বর ১৯৭১|সরকার গঠিত হয় ১০ এপ্রিল। শপথ হয় ১৭ এপ্রিল।
+M|M134|gk|আন্তর্জাতিক মাতৃভাষা দিবস কোন তারিখে পালিত হয়?|২১ ফেব্রুয়ারি|২৬ মার্চ|১৬ ডিসেম্বর|১৪ ডিসেম্বর|২১ ফেব্রুয়ারি ভাষা আন্দোলনের স্মৃতিবাহী দিন এবং আন্তর্জাতিক মাতৃভাষা দিবস।
+M|M135|gk|স্বাধীন বাংলাদেশের সংবিধান গণপরিষদে গৃহীত হয় কবে?|৪ নভেম্বর ১৯৭২|১৬ ডিসেম্বর ১৯৭২|২৬ মার্চ ১৯৭১|১০ জানুয়ারি ১৯৭২|৪ নভেম্বর গৃহীত হয়। ১৬ ডিসেম্বর ১৯৭২ কার্যকর হয়।
+M|M136|gk|সংবিধানের কোন ভাগে মৌলিক অধিকার রয়েছে?|তৃতীয় ভাগ|প্রথম ভাগ|দ্বিতীয় ভাগ|চতুর্থ ভাগ|তৃতীয় ভাগ মৌলিক অধিকার নিয়ে। দ্বিতীয় ভাগে রাষ্ট্র পরিচালনার মূলনীতি।
+M|M137|gk|বাংলাদেশের জাতীয় সংসদের সাধারণ নির্বাচিত আসন কয়টি?|৩০০|৩৫০|৫০|৪০০|৩০০ সাধারণ নির্বাচিত আসনের পাশাপাশি নারীদের জন্য ৫০টি সংরক্ষিত আসন আছে।
+M|M138|gk|বাংলাদেশের দক্ষিণে কোন জলভাগ রয়েছে?|বঙ্গোপসাগর|আরব সাগর|লোহিত সাগর|আন্দামান সাগর|বঙ্গোপসাগর বাংলাদেশের দক্ষিণে ভারত মহাসাগরের একটি অংশ।
+M|M139|gk|কোন নদীর ওপর কাপ্তাই বাঁধ নির্মিত?|কর্ণফুলী|তিস্তা|সুরমা|গড়াই|কাপ্তাই বাঁধ রাঙামাটিতে কর্ণফুলী নদীর ওপর।
+M|M140|gk|জাতিসংঘের আন্তর্জাতিক বিচার আদালত কোন শহরে?|দ্য হেগ|নিউইয়র্ক|জেনেভা|রোম|International Court of Justice নেদারল্যান্ডসের দ্য হেগে।
+M|M141|gk|জাতিসংঘ সনদ অনুযায়ী নিরাপত্তা পরিষদের মোট সদস্য কত?|১৫|৫|১০|১৯৩|৫ স্থায়ী ও ১০ অস্থায়ী সদস্য মিলে ১৫।
+M|M142|gk|WHO কোন ক্ষেত্র নিয়ে কাজ করে?|জনস্বাস্থ্য|আন্তর্জাতিক ডাক|বেসামরিক বিমান চলাচল|সামুদ্রিক পরিবহন|WHO হলো World Health Organization।
+M|M143|gk|SAARC-এর সদর দপ্তর কোথায়?|কাঠমান্ডু|ঢাকা|কলম্বো|থিম্পু|SAARC সচিবালয় নেপালের কাঠমান্ডুতে।
+M|M144|gk|কোন একক দিয়ে শক্তি পরিমাপ করা হয়?|জুল|ওয়াট|অ্যাম্পিয়ার|ভোল্ট|জুল শক্তির একক। ওয়াট প্রতি সেকেন্ডে শক্তি সরবরাহের হার।
+M|M145|gk|শব্দ শূন্যস্থানে চলতে পারে কি?|পারে না|আলোর গতিতে চলে|পানির চেয়ে দ্রুত চলে|শুধু উচ্চ কম্পাঙ্কে চলে|শব্দ একটি যান্ত্রিক তরঙ্গ। এর জন্য পদার্থের মাধ্যম লাগে।
+M|M146|gk|বায়ুমণ্ডলের অধিকাংশ ওজোন কোন স্তরে?|সমতাপমণ্ডল|ক্ষুব্ধমণ্ডল|তাপমণ্ডল|বহির্মণ্ডল|ওজোন স্তর মূলত সমতাপমণ্ডলে, যা ক্ষতিকর অতিবেগুনি রশ্মি শোষণ করে।
+M|M147|gk|সৌর প্যানেলের ফটোভোলটাইক কোষ কী রূপান্তর ঘটায়?|আলোকশক্তি থেকে বিদ্যুৎ|শব্দ থেকে বিদ্যুৎ|বিদ্যুৎ থেকে রাসায়নিক শক্তি|তাপ থেকে শব্দ|ফটোভোলটাইক কোষ আলো থেকে বৈদ্যুতিক শক্তি তৈরি করে।
+M|M148|gk|বায়ুশক্তির বিদ্যুৎ উৎপাদনে টারবাইনের ব্লেড কোন শক্তি গ্রহণ করে?|বায়ুর গতিশক্তি|শব্দশক্তি|সৌর কোষের বৈদ্যুতিক শক্তি|রাসায়নিক শক্তি|চলমান বায়ু ব্লেড ঘোরায়। জেনারেটর এ ঘূর্ণন থেকে বিদ্যুৎ উৎপাদন করে।
+M|M149|programming|C-তে 17 % 5-এর ফল কত?|2|3|3.4|12|17 = 5 × 3 + 2। % ভাগশেষ দেয়।
+M|M150|programming|C-তে int x = 4; x += 3; চালালে x কত?|7|4|12|1|x += 3 মানে x-এর আগের মানের সঙ্গে ৩ যোগ করে একই চলকে রাখা।
+M|M151|programming|C-তে int a[5]; ঘোষণা করলে শেষ বৈধ index কত?|4|5|1|6|Index ০ থেকে শুরু। পাঁচ উপাদানের শেষ index ৪।
+M|M152|programming|C-তে int n = 8; int *p = &n; *p = 3; শেষে n কত?|3|8|11|0|p-তে n-এর ঠিকানা আছে। *p-তে ৩ লেখার ফলে n বদলায়।
+M|M153|algorithms|খালি stack-এ ১২ ও ৭ push করে একবার pop করলে উপরে কোন মান থাকবে?|12|7|19|stack খালি|৭ সর্বশেষ ঢুকেছে, তাই আগে বের হয়। এরপর ১২ উপরে।
+M|M154|algorithms|সাজানো array-তে binary search কোন অংশটি আগে পরীক্ষা করে?|মাঝের উপাদান|সবসময় প্রথম উপাদান|সবসময় শেষ উপাদান|সব উপাদান একসঙ্গে|মাঝের মানের সঙ্গে তুলনা করে অর্ধেক অংশ বাদ দেওয়া হয়।
+M|M155|algorithms|ওজনহীন graph-এ BFS সাধারণত কোন ডেটা স্ট্রাকচার ব্যবহার করে?|Queue|Stack|Max heap|Hash table একাই|খোঁজার পরবর্তী স্তরের নোডগুলো queue-তে যোগ হয়।
+M|M156|database|SQL-এ কোনটি row বাছাই করে তারপর GROUP BY হতে দেয়?|WHERE|HAVING|ORDER BY|LIMIT|WHERE পৃথক row যাচাই করে। HAVING তৈরি হওয়া দলের ওপর শর্ত দেয়।
+M|M157|database|LEFT JOIN-এ ডান টেবিলে মিল না থাকলে ডান টেবিলের column-এ কী দেখা যায়?|NULL|0|খালি string বাধ্যতামূলক|বাঁ টেবিলের key|Row থাকে, তবে ডান টেবিলের অনুপস্থিত মান NULL হয়।
+M|M158|database|একটি transaction-এর সব কাজ একসঙ্গে সফল বা বাতিল হওয়ার বৈশিষ্ট্য কোনটি?|Atomicity|Isolation|Durability|Indexing|Atomicity লেনদেনকে একটি অবিভাজ্য একক হিসেবে ধরে।
+M|M159|networking|একটি সাধারণ IPv4 /27 subnet-এ ব্যবহারযোগ্য host address কয়টি?|30|32|62|28|Host bit ৫টি। ২⁵ − ২ = ৩০।
+M|M160|networking|DNS-এ IPv6 ঠিকানার রেকর্ড কোনটি?|AAAA|A|MX|TXT|AAAA রেকর্ড IPv6 দেয়। A রেকর্ড IPv4 দেয়।
+M|M161|networking|প্রায় একই ধরনের তথ্য বারবার পাঠানো লাইভ সম্প্রচারে connectionless transport protocol কোনটি?|UDP|TCP|ARP|SMTP|UDP সংযোগ স্থাপনের handshake ছাড়াই datagram পাঠায়।
+M|M162|systems|দুটি input একই হলে কোন gate ১ দেয়?|XNOR|XOR|AND|OR|XNOR-এ ০০ ও ১১ দিলে ১ হয়।
+M|M163|systems|সক্রিয় process-এর প্রয়োজনীয় page RAM-এ না থাকলে কী হতে পারে?|Page fault|Cache hit|Clock drift|Compilation|Page fault সামলাতে OS প্রয়োজনীয় page মেমরিতে আনতে পারে।
+M|M164|software|বাধ্যতামূলক ইনপুট খালি রাখলে ফর্ম error দেখায় কি না যাচাই করা কীসের উদাহরণ?|Test case|ব্যাকআপ|ডেটাবেজ index|সংস্করণ tag|Input ও প্রত্যাশিত ফল দিয়ে সিস্টেমের আচরণ যাচাই করা test case-এর কাজ।
+W|W49|bangla|‘ডিজিটাল শিক্ষায় সমান সুযোগ’ বিষয়ে ২০০ শব্দের প্রবন্ধ লিখুন।|ডিভাইস ও ইন্টারনেটের ব্যয়, শিক্ষক প্রশিক্ষণ, কম ডেটায় ব্যবহারযোগ্য পাঠ এবং স্থানীয় সহায়তা কেন্দ্র নিয়ে আলোচনা করুন।
+W|W50|bangla|‘পিতামাতা’, ‘নীলাকাশ’ ও ‘রাজকন্যা’-র ব্যাসবাক্য ও সমাস লিখুন।|পিতা ও মাতা → দ্বন্দ্ব। নীল যে আকাশ → কর্মধারয়। রাজার কন্যা → ষষ্ঠী তৎপুরুষ।
+W|W51|bangla|‘গুরুচণ্ডালী দোষ’ কী? একটি বাক্যে সাধু ও চলিত রীতির মিশ্রণ দেখিয়ে শুদ্ধ করুন।|সাধু ও চলিত রীতির অসংগত মিশ্রণ। ‘তাহারা আজ যাবে’ → চলিত ‘তারা আজ যাবে’ বা সাধু ‘তাহারা আজ যাইবে’।
+W|W52|bangla|সরকারি অনলাইন ফর্মের ভাষা সরল করার অনুরোধ জানিয়ে সংশ্লিষ্ট দপ্তরে একটি আবেদন লিখুন।|বিষয়, দপ্তরের পরিচয়, অস্পষ্ট নির্দেশনার একটি উদাহরণ, সাধারণ ভাষা ও নমুনা ফর্মের অনুরোধ, প্রেরকের পরিচয়।
+W|W53|english|Write a 120-word report on a help desk that reduced long queues in a government office.|State place and time, explain what changed, describe an observed improvement, and include a next step. Avoid inventing figures.
+W|W54|english|Transform into passive: “The office will email the receipt.” Then report: Nila said, “I have submitted my form.”|The receipt will be emailed by the office. Nila said that she had submitted her form.
+W|W55|english|Translate: ‘কোনো তথ্য ভুল হলে আবেদনকারী নির্ধারিত সময়ের মধ্যে তা সংশোধন করতে পারবেন।’|If any information is incorrect, applicants can correct it within the specified period.
+W|W56|english|Write a short formal email asking for clarification about the documents needed for an exam.|Use a meaningful subject line, identify the exam, ask specific questions about originals/copies, and close politely.
+W|W57|gk|জাতিসংঘ সাধারণ পরিষদ ও নিরাপত্তা পরিষদের গঠন এবং কার্যক্রমের দুটি পার্থক্য লিখুন।|সাধারণ পরিষদে সব সদস্যরাষ্ট্র, নিরাপত্তা পরিষদে ১৫ সদস্য। সাধারণ পরিষদ বিস্তৃত বিষয় আলোচনা ও সুপারিশ করতে পারে। নিরাপত্তা পরিষদের প্রধান দায়িত্ব আন্তর্জাতিক শান্তি ও নিরাপত্তা।
+W|W58|gk|মুজিবনগর সরকারের গঠন, শপথ ও কূটনৈতিক কাজের ওপর একটি সংক্ষিপ্ত সময়রেখা লিখুন।|১০ এপ্রিল ১৯৭১ গঠন, ১৭ এপ্রিল শপথ। পরবর্তী সময়ে বিদেশে মিশন ও প্রতিনিধিদলের মাধ্যমে আন্তর্জাতিক সমর্থনের চেষ্টা উল্লেখ করুন।
+W|W59|gk|ওজোন স্তর ক্ষয় ও জলবায়ু পরিবর্তনের মধ্যে প্রধান পার্থক্য ব্যাখ্যা করুন।|ওজোন ক্ষয়ে অতিবেগুনি রশ্মি বেশি পৌঁছায়। জলবায়ু পরিবর্তনে গ্রিনহাউস গ্যাসের কারণে পৃথিবীর তাপধারণ ও জলবায়ুর ধরন বদলায়।
+W|W60|gk|বৈদ্যুতিক ক্ষমতা ও শক্তির পার্থক্য লিখুন। একটি ১০০ ওয়াটের বাতি ৫ ঘণ্টায় কত কিলোওয়াট-ঘণ্টা শক্তি ব্যবহার করবে?|ক্ষমতা শক্তি ব্যবহারের হার। শক্তি = ক্ষমতা × সময় = ০.১ kW × ৫ ঘণ্টা = ০.৫ kWh।
+W|W61|programming|C-তে ৫ উপাদানের array থেকে সবচেয়ে বড় মান খুঁজতে loop লিখুন। [-5, -2, -9, -3, -1] দিয়ে পরীক্ষা করুন।|max = a[0] দিয়ে শুরু করুন, index ১ থেকে ৪ পর্যন্ত মান তুলনা করুন। ফল -১। শুরুতে max = 0 করলে সব ঋণাত্মক ইনপুটে ভুল হবে।
+W|W62|algorithms|Insertion sort দিয়ে [9, 3, 6, 2] সাজান। প্রতিটি insertion-এর পরে array লিখুন।|[3, 9, 6, 2] → [3, 6, 9, 2] → [2, 3, 6, 9]। প্রতিবার নতুন মানটি সাজানো বাঁ অংশে বসে।
+W|W63|database|Ticket(id, status) টেবিলে প্রতিটি status-এর সংখ্যা বের করুন। দুইটির কম টিকিট আছে এমন status বাদ দিন।|SELECT status, COUNT(*) FROM Ticket GROUP BY status HAVING COUNT(*) >= 2; এখানে শর্তটি দলের গণনায়, তাই HAVING।
+W|W64|networking|192.168.1.128/27 subnet-এর network, usable range এবং broadcast বের করুন।|ব্লক আকার ৩২। Network 192.168.1.128, usable 192.168.1.129–192.168.1.158, broadcast 192.168.1.159।

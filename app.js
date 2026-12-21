@@ -1,0 +1,586 @@
+'use strict';
+
+const categories = window.GOVT_PREP_DATA;
+const main = document.querySelector('#main');
+const nav = document.querySelector('#navigation');
+const search = document.querySelector('#search');
+const searchInput = document.querySelector('#search-input');
+const numberFormat = new Intl.NumberFormat('bn-BD', { maximumFractionDigits: 2 });
+const storageKey = 'chakripath.progress.v1';
+const navigation = [
+  ['home', 'home', 'প্রস্তুতির হোম'],
+  ['study', 'book', 'পড়ার গাইড'],
+  ['practice', 'target', 'MCQ অনুশীলন'],
+  ['written', 'pen', 'লিখিত অনুশীলন'],
+  ['mock', 'clock', 'মডেল টেস্ট'],
+  ['progress', 'chart', 'আমার অগ্রগতি'],
+];
+const icons = {
+  book: '<path d="M12 7v14M3 4h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3z"/>',
+  home: '<path d="m3 10 9-7 9 7v10H3zM9 20v-6h6v6"/>',
+  target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
+  pen: '<path d="m4 16-1 5 5-1L20 8l-4-4zM14 6l4 4M4 16l4 4"/>',
+  clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  chart: '<path d="M4 4v16h16M8 16v-4m4 4V8m4 8v-6"/>',
+  search: '<circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/>',
+  chevron: '<path d="m9 6 6 6-6 6"/>',
+  arrow: '<path d="M4 12h15m-6-6 6 6-6 6"/>',
+  back: '<path d="M20 12H5m6 6-6-6 6-6"/>',
+  code: '<path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 4l-4 16"/>',
+  globe: '<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>',
+  external: '<path d="M13 5h6v6m0-6-9 9m8-1v6H5V6h6"/>',
+  shield: '<path d="M12 3 20 6v6c0 5-4 8-8 10-4-2-8-5-8-10V6zM8 12l3 3 5-5"/>',
+  play: '<path d="m9 5 11 7-11 7z"/>',
+};
+const letters = ['ক', 'খ', 'গ', 'ঘ'];
+const questionLabel = { mcq: 'MCQ', written: 'লিখিত' };
+let storageOk = true;
+let state = readState();
+let practice = { index: 0, picked: null, checked: false, ids: [] };
+let writtenPage = 0;
+let showMockReview = false;
+let current;
+let category;
+let topics;
+let record;
+
+function readState() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(storageKey) || '{}');
+    return saved && typeof saved === 'object' && !Array.isArray(saved) ? saved : {};
+  } catch {
+    storageOk = false;
+    return {};
+  }
+}
+
+function saveState() {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(state));
+  } catch {
+    storageOk = false;
+  }
+}
+
+function icon(name) {
+  return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[name]}</svg>`;
+}
+
+function h(value) {
+  return String(value ?? '').replace(/[&<>"']/g, character => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+  })[character]);
+}
+
+function url(view, filter = '', id = category.id) {
+  return '#' + [id, view, filter].filter(Boolean).map(encodeURIComponent).join('/');
+}
+
+function parseRoute() {
+  let fields;
+  try {
+    fields = location.hash.slice(1).split('/').map(decodeURIComponent);
+  } catch {
+    fields = [];
+  }
+  const [id, view, filter = ''] = fields;
+  const active = categories.find(item => item.id === id) || categories[0];
+  const valid = [...navigation.map(item => item[0]), 'search'].includes(view);
+  return { category: active, view: valid ? view : 'home', filter };
+}
+
+function button(label, href, style = 'subtle', symbol = '') {
+  return `<a class="btn ${style}" href="${h(href)}">${symbol ? icon(symbol) : ''}${h(label)}</a>`;
+}
+
+function external(label, href) {
+  return `<a href="${h(href)}" target="_blank" rel="noopener noreferrer">${h(label)} ${icon('external')}</a>`;
+}
+
+function bn(value) {
+  return numberFormat.format(value);
+}
+
+function countLabel(count, word) {
+  return `${bn(count)}${word === 'MCQ' ? 'টি MCQ' : `টি ${word}`}`;
+}
+
+function groupOf(question) {
+  return topics.get(question.topic).group;
+}
+
+function filtered(type, filter = '') {
+  return category.questions.filter(question => question.type === type && (
+    !filter || filter === question.topic || filter === groupOf(question) ||
+    (filter === 'wrong' && record.attempts[question.id] === false) ||
+    filter === question.id
+  ));
+}
+
+function pageTitle(title, description) {
+  return `<header class="page-title"><h1>${h(title)}</h1><p>${h(description)}</p></header>`;
+}
+
+function draw() {
+  const route = parseRoute();
+  if (!current || current.view !== route.view || current.filter !== route.filter || category.id !== route.category.id) {
+    practice = { index: 0, picked: null, checked: false, ids: [] };
+    writtenPage = 0;
+    showMockReview = false;
+  }
+  current = route;
+  category = route.category;
+  topics = new Map(category.topics.map(topic => [topic.id, topic]));
+  record = state[category.id] ||= { attempts: {}, drafts: {}, mock: null, lastResult: null };
+  if (record.mock && !record.mock.result && record.mock.deadline <= Date.now()) {
+    finishMock(false);
+  }
+
+  document.title = `${navigation.find(item => item[0] === route.view)?.[2] || 'খোঁজ'} · চাকরিপাঠ`;
+  document.querySelector('#brand').href = url('home');
+  document.querySelector('#brand-icon').innerHTML = icon('book');
+  document.querySelector('#search-icon').innerHTML = icon('search');
+  document.querySelector('#breadcrumb').innerHTML =
+    `<a href="${url('home')}">চাকরিপাঠ</a>${icon('chevron')}<span>${h(category.name)}</span>`;
+  nav.innerHTML = navigation.map(([view, symbol, label]) =>
+    `<a class="nav-link" href="${url(view)}"${view === route.view ? ' aria-current="page"' : ''}>${icon(symbol)}${label}</a>`
+  ).join('');
+  document.querySelector('#sidebar-footer').innerHTML = `<span>পরীক্ষার সরকারি তথ্য</span><br>${external(category.patternLabel || 'পরীক্ষার সরকারি নথি', category.patternSource)}`;
+  document.querySelector('#page-footer').innerHTML = `তথ্য পর্যালোচনা ${h(category.reviewed)} · ${storageOk ? 'অগ্রগতি এই ব্রাউজারে সংরক্ষিত হয়।' : 'ব্রাউজার সংরক্ষণের অনুমতি দিলে পরেরবারও অগ্রগতি দেখা যাবে।'}`;
+  searchInput.value = route.view === 'search' ? route.filter : '';
+  renderMain();
+}
+
+function renderMain() {
+  const views = {
+    home: homePage, study: studyPage, practice: practicePage,
+    written: writtenPageContent, mock: mockPage, progress: progressPage, search: searchPage,
+  };
+  main.innerHTML = views[current.view]();
+  updateTimer();
+}
+
+function homePage() {
+  const subjectCards = category.groups.map(group => {
+    const mcq = filtered('mcq', group.id).length;
+    const written = filtered('written', group.id).length;
+    return `<a class="group-card" href="${url('study', group.id)}">
+      <div class="group-top"><span class="tile-icon ${h(group.color)}">${icons[group.symbol] ? icon(group.symbol) : h(group.symbol)}</span><span class="arrow">${icon('arrow')}</span></div>
+      <h3>${h(group.name)}</h3><p>${h(group.description)}</p>
+      <div class="group-foot">${countLabel(mcq, 'MCQ')} · ${countLabel(written, 'লিখিত')}</div>
+    </a>`;
+  }).join('');
+  const categoryCards = categories.map(item => {
+    const mcq = item.questions.filter(question => question.type === 'mcq').length;
+    return `<a class="category-card ${item.id === category.id ? 'active' : ''}" href="${url('study', '', item.id)}">
+      <div class="category-info"><span class="tile-icon green">${icon('code')}</span><div><h3>${h(item.name)}</h3><p>${h(item.exam)}</p></div></div>
+      <div class="category-stats"><span>${countLabel(mcq, 'MCQ')}</span><span>${countLabel(item.questions.length - mcq, 'লিখিত')}</span>${icon('arrow')}</div>
+    </a>`;
+  }).join('');
+  const done = Object.keys(record.attempts).filter(id => category.questions.some(question => question.id === id)).length;
+  const count = filtered('mcq').length;
+  const technicalTopics = category.topics.filter(topic => topic.group === 'technical');
+  const testTopics = (technicalTopics.length ? technicalTopics : category.topics).slice(0, 3);
+
+  return `<section class="hero">
+    <div class="hero-content">
+      <span class="eyebrow">${icon('shield')}${h(category.exam)}</span>
+      <h1>সরকারি চাকরির<br><span>প্রস্তুতি শুরু করুন</span></h1>
+      <p>${h(category.name)} পরীক্ষার জন্য বিষয়ভিত্তিক পাঠ পড়ুন, প্রশ্ন অনুশীলন করুন, সময় ধরে মডেল টেস্ট দিন।</p>
+      <div class="actions">${button('পড়া শুরু করুন', url('study'), 'primary', 'arrow')}${button('MCQ অনুশীলন', url('practice'), 'subtle', 'play')}</div>
+    </div>
+  </section>
+  <section><header class="section-head"><h2>চাকরির ক্যাটাগরি</h2></header><div class="category-grid">${categoryCards}</div></section>
+  <section>
+    <header class="section-head"><div><h2>বিষয় ধরে পড়ুন</h2><p>প্রতিটি বিষয়ে কী পড়বেন, শেখার উৎস ও অনুশীলন।</p></div>${button('সব পাঠ', url('study'), 'subtle', 'arrow')}</header>
+    <div class="group-grid">${subjectCards}</div>
+  </section>
+  <section class="home-lower">
+    <div class="panel"><h2>${technicalTopics.length ? 'টেকনিক্যাল প্রস্তুতি' : 'পড়ার শুরু'}</h2><div class="quick-links">${testTopics.map(topic => `<a href="${url('study', topic.id)}">${icon('book')} ${h(topic.title)} <span class="arrow">${icon('chevron')}</span></a>`).join('')}</div></div>
+    <div class="panel"><h2>আমার অগ্রগতি</h2><p class="muted">${bn(done)} / ${bn(count)} MCQ চেষ্টা করেছেন</p>
+      ${progressTrack(done, count)}${button('অগ্রগতি দেখুন', url('progress'), 'subtle', 'chart')}
+    </div>
+  </section>`;
+}
+
+function tabs(view, extras = []) {
+  const list = [['', 'সব বিষয়'], ...category.groups.map(group => [group.id, group.name]), ...extras];
+  const active = list.some(([id]) => id === current.filter) ? current.filter : topics.get(current.filter)?.group;
+  return `<nav class="tab-list" aria-label="বিষয় বাছাই">${list.map(([id, label]) =>
+    `<a class="tab" href="${url(view, id)}"${active === id ? ' aria-current="page"' : ''}>${h(label)}</a>`
+  ).join('')}</nav>`;
+}
+
+function studyPage() {
+  const shown = category.topics.filter(topic => !current.filter || [topic.id, topic.group].includes(current.filter));
+  return pageTitle('পড়ার গাইড', `${category.name} · বিষয় ধরে পাঠ, উদাহরণ ও পড়ার উৎস`) +
+    tabs('study') + `<div class="content-stack">${shown.map((topic, index) => `
+      <details class="panel"${index === 0 ? ' open' : ''}>
+        <summary>${h(topic.title)} ${icon('chevron')}</summary>
+        <div class="detail-body">
+          <h3>কী পড়বেন</h3><ul class="read-list">${topic.read.map(item => `<li>${h(item)}</li>`).join('')}</ul>
+          <h3>মূল ধারণা</h3><p>${h(topic.lesson)}</p><div class="example">${h(topic.example)}</div>
+          <h3>কোথা থেকে পড়বেন</h3><ul class="resource-list">${topic.sources.map(([label, href, chapters]) =>
+            `<li>${external(label, href)}<small>${h(chapters)}</small></li>`
+          ).join('')}</ul>
+          <div class="actions">${button('সম্পর্কিত MCQ', url('practice', topic.id), 'primary', 'target')}${button('লিখিত প্রশ্ন', url('written', topic.id), 'subtle', 'pen')}</div>
+        </div>
+      </details>`).join('') || empty('এই বিষয়ের পাঠ পাওয়া যায়নি।', 'study')}</div>
+    <section class="panel"><h2>পরীক্ষার ধরন</h2>
+      <p class="muted">${bn(mockSize())} MCQ · ${bn(category.mock.minutes)} মিনিট · প্রতি ভুলে ${bn(category.mock.penalty)} নম্বর কাটা হয়<br>${h(category.writtenPattern)}</p>
+      <div class="source-links">${external('সরকারি নীতিমালা', category.patternSource)}</div>
+    </section>`;
+}
+
+function richText(text) {
+  return String(text).split(/(~~~[a-z]*\n[\s\S]*?\n~~~)/gi).map((part, index) => {
+    if (index % 2) return `<pre><code>${h(part.replace(/^~~~[a-z]*\n|\n~~~$/gi, ''))}</code></pre>`;
+    return h(part)
+      .replace(/\[([^\]\n]+)\]\((https:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>')
+      .replace(/`([^`\n]+)`/g, '<code>$1</code>')
+      .replace(/^> /gm, '')
+      .trim();
+  }).join('');
+}
+
+function questionSources(question) {
+  if (!question.sources.length) return '';
+  return `<div class="source-links">বিগত প্রশ্নের ভিত্তিতে তৈরি · ${question.sources.map((source, index) =>
+    external(question.sources.length === 1 ? 'উৎস' : `উৎস ${bn(index + 1)}`, source)
+  ).join('')}</div>`;
+}
+
+function options(question, selected, reviewed, disabled = false) {
+  return `<div class="options" role="radiogroup" aria-label="একটি উত্তর বাছুন">${question.options.map((answer, index) => {
+    const result = reviewed && index === question.answer ? ' correct'
+      : reviewed && selected === index ? ' incorrect' : '';
+    return `<label class="option${result}"><input type="radio" name="answer" value="${index}"${selected === index ? ' checked' : ''}${disabled ? ' disabled' : ''}><span>${letters[index]}. ${richText(answer)}</span></label>`;
+  }).join('')}</div>`;
+}
+
+function empty(message, view) {
+  return `<div class="panel"><p>${h(message)}</p>${button('সব দেখুন', url(view))}</div>`;
+}
+
+function practicePage() {
+  const matches = filtered('mcq', current.filter);
+  if (!practice.ids.length) practice.ids = matches.map(question => question.id);
+  const list = practice.ids.map(id => category.questions.find(question => question.id === id));
+  const title = pageTitle('MCQ অনুশীলন', 'উত্তর বেছে যাচাই করুন। ভুল প্রশ্ন পরে আবার অনুশীলন করতে পারবেন।');
+  const filters = tabs('practice', [['wrong', 'ভুল প্রশ্ন']]);
+  if (!list.length) return title + filters + empty('এই তালিকায় এখন কোনো প্রশ্ন নেই।', 'practice');
+  const question = list[practice.index];
+  const feedback = practice.checked ? `<p id="answer-feedback" tabindex="-1" role="status" class="feedback${practice.picked === question.answer ? '' : ' incorrect'}">
+      <strong>${practice.picked === question.answer ? 'সঠিক উত্তর।' : 'সঠিক উত্তর'} </strong>
+      ${richText(question.options[question.answer])}${question.explanation ? `<br>${richText(question.explanation)}` : ''}
+    </p>` : '';
+  return title + filters + `<article class="panel quiz">
+    <div class="row"><span class="eyebrow">${h(topics.get(question.topic).title)}</span><span class="muted">${bn(practice.index + 1)} / ${bn(list.length)} · ${question.id}</span></div>
+    ${progressTrack(practice.index + 1, list.length)}
+    <h2 class="quiz-question">${richText(question.prompt)}</h2>
+    <form id="practice-form">
+      ${options(question, practice.picked, practice.checked, practice.checked)}
+      ${feedback}
+      <div class="actions"><button class="btn primary"${practice.picked === null || practice.checked ? ' disabled' : ''}>উত্তর যাচাই</button>
+      ${button('এই পাঠটি পড়ুন', url('study', question.topic), 'subtle', 'book')}</div>
+    </form>
+    ${questionSources(question)}
+    <div class="row pager"><button class="btn subtle" data-action="practice-prev"${practice.index === 0 ? ' disabled' : ''}>${icon('back')} আগের প্রশ্ন</button>
+    <button class="btn subtle" data-action="practice-next"${practice.index + 1 === list.length ? ' disabled' : ''}>পরের প্রশ্ন ${icon('arrow')}</button></div>
+  </article>`;
+}
+
+function writtenPageContent() {
+  const list = filtered('written', current.filter);
+  const pageSize = 6;
+  const pages = Math.ceil(list.length / pageSize);
+  return pageTitle('লিখিত অনুশীলন', 'আগে নিজের উত্তর লিখুন, তারপর উত্তর-সংকেতের সঙ্গে মিলিয়ে দেখুন।') + tabs('written') +
+    (list.length ? `<div class="content-stack">${list.slice(writtenPage * pageSize, (writtenPage + 1) * pageSize).map((question, index) =>
+      `<details class="panel"${index === 0 ? ' open' : ''}>
+        <summary><span><span class="eyebrow">${question.id} · ${h(topics.get(question.topic).title)}</span><br>${h(question.prompt.split('\n')[0].slice(0, 115))}${question.prompt.length > 115 ? '…' : ''}</span>${icon('chevron')}</summary>
+        <div class="detail-body"><div class="question-text">${richText(question.prompt)}</div>
+          <label for="draft-${question.id}">নিজের উত্তর</label><textarea id="draft-${question.id}" data-draft="${question.id}" maxlength="12000">${h(record.drafts[question.id])}</textarea>
+          <details><summary>উত্তর-সংকেত দেখুন</summary><div class="example answer-text">${richText(question.explanation)}</div></details>
+          ${questionSources(question)}
+        </div>
+      </details>`).join('')}</div>
+      <div class="row pager"><button class="btn subtle" data-action="written-prev"${writtenPage === 0 ? ' disabled' : ''}>আগের পাতা</button><span>${bn(writtenPage + 1)} / ${bn(pages)}</span><button class="btn subtle" data-action="written-next"${writtenPage + 1 === pages ? ' disabled' : ''}>পরের পাতা</button></div>`
+      : empty('এই তালিকায় লিখিত প্রশ্ন নেই।', 'written'));
+}
+
+function progressTrack(value, max) {
+  return `<div class="progress-track" role="progressbar" aria-label="অগ্রগতি" aria-valuenow="${value}" aria-valuemin="0" aria-valuemax="${max}"><span style="width:${max ? value / max * 100 : 0}%"></span></div>`;
+}
+
+function stat(value, name) {
+  return `<div class="panel stat"><strong>${bn(value)}</strong><span class="muted">${h(name)}</span></div>`;
+}
+
+function mockSize() {
+  return Object.values(category.mock.distribution).reduce((total, count) => total + count, 0);
+}
+
+function shuffle(list) {
+  const items = [...list];
+  for (let index = items.length - 1; index > 0; index -= 1) {
+    const other = Math.floor(Math.random() * (index + 1));
+    [items[index], items[other]] = [items[other], items[index]];
+  }
+  return items;
+}
+
+function startMock() {
+  const ids = Object.entries(category.mock.distribution).flatMap(([group, count]) =>
+    shuffle(filtered('mcq', group)).slice(0, count).map(question => question.id)
+  );
+  record.mock = { ids, answers: {}, index: 0, deadline: Date.now() + category.mock.minutes * 60000, result: null };
+  showMockReview = false;
+  saveState();
+  renderMain();
+  main.focus();
+}
+
+function finishMock(render = true) {
+  const test = record.mock;
+  if (!test || test.result) return;
+  const byId = new Map(category.questions.map(question => [question.id, question]));
+  let correct = 0;
+  let incorrect = 0;
+  const breakdown = {};
+  for (const id of test.ids) {
+    const question = byId.get(id);
+    if (!question) continue;
+    const summary = breakdown[groupOf(question)] ||= { correct: 0, incorrect: 0, blank: 0 };
+    const answer = test.answers[id];
+    if (answer === undefined) {
+      summary.blank += 1;
+    } else if (answer === question.answer) {
+      correct += 1;
+      summary.correct += 1;
+      record.attempts[id] = true;
+    } else {
+      incorrect += 1;
+      summary.incorrect += 1;
+      record.attempts[id] = false;
+    }
+  }
+  test.result = { correct, incorrect, blank: test.ids.length - correct - incorrect, score: correct - category.mock.penalty * incorrect, breakdown, date: new Date().toISOString() };
+  record.lastResult = test.result;
+  saveState();
+  if (render && current.view === 'mock') {
+    renderMain();
+    main.focus();
+  }
+}
+
+function mockPage() {
+  const title = pageTitle('মডেল টেস্ট', 'বাছাই পরীক্ষার মানবণ্টন ও সময় ধরে পূর্ণ অনুশীলন।');
+  const test = record.mock;
+  if (!test) return title + `<section class="panel quiz"><h2>পূর্ণাঙ্গ MCQ পরীক্ষা</h2>
+    <p class="muted">${bn(mockSize())} প্রশ্ন · ${bn(category.mock.minutes)} মিনিট · প্রতি ভুলে ${bn(category.mock.penalty)} নম্বর কাটা হবে।</p>
+    <ul class="read-list">${category.groups.filter(group => category.mock.distribution[group.id]).map(group => `<li>${h(group.name)} · ${bn(category.mock.distribution[group.id])} প্রশ্ন</li>`).join('')}</ul>
+    <div class="actions"><button class="btn primary" data-action="mock-start">${icon('play')} পরীক্ষা শুরু করুন</button></div>
+    <div class="source-links">${external('সরকারি পরীক্ষার কাঠামো', category.patternSource)}</div></section>`;
+  if (test.result) return title + mockResults(test);
+  const questions = test.ids.map(id => category.questions.find(question => question.id === id));
+  const question = questions[test.index];
+  if (questions.some(item => !item)) {
+    return title + `<div class="panel"><p>প্রশ্নব্যাংক হালনাগাদ হয়েছে। নতুন প্রশ্ন সেট দিয়ে পরীক্ষা শুরু করুন।</p><button class="btn primary" data-action="mock-start">নতুন পরীক্ষা</button></div>`;
+  }
+  return title + `<article class="panel quiz">
+    <div class="row"><span class="eyebrow">প্রশ্ন ${bn(test.index + 1)} / ${bn(test.ids.length)} · উত্তর দিয়েছেন ${bn(Object.keys(test.answers).length)}টি</span><span id="timer" class="timer" aria-label="অবশিষ্ট সময়"></span></div>
+    <h2 class="quiz-question">${richText(question.prompt)}</h2><div id="mock-options">${options(question, test.answers[question.id], false)}</div>
+    <div class="row">
+      <div class="actions"><button class="btn subtle" data-action="mock-jump" data-index="${test.index - 1}"${test.index === 0 ? ' disabled' : ''}>আগের</button>
+      <button class="btn subtle" data-action="mock-jump" data-index="${test.index + 1}"${test.index + 1 === test.ids.length ? ' disabled' : ''}>পরের</button>
+      <button class="btn subtle" data-action="mock-clear"${test.answers[question.id] === undefined ? ' disabled' : ''}>উত্তর সরান</button></div>
+      <button class="btn primary" data-action="mock-submit">পরীক্ষা জমা দিন</button>
+    </div>
+    <details><summary>সব প্রশ্নের নম্বর দেখুন</summary><div class="navigator">${test.ids.map((id, index) =>
+      `<button data-action="mock-jump" data-index="${index}" class="${test.answers[id] !== undefined ? 'answered' : ''}"${index === test.index ? ' aria-current="step"' : ''} aria-label="প্রশ্ন ${bn(index + 1)}${test.answers[id] !== undefined ? ', উত্তর দেওয়া হয়েছে' : ''}">${bn(index + 1)}</button>`
+    ).join('')}</div></details>
+  </article>
+  <dialog id="confirm-submit"><p>এই পরীক্ষা জমা দিয়ে ফলাফল দেখতে চান?</p><form method="dialog" class="actions">
+    <button class="btn subtle" value="cancel">পরীক্ষায় ফিরুন</button><button class="btn primary" value="submit" data-action="mock-finish">জমা দিন</button>
+  </form></dialog>`;
+}
+
+function mockResults(test) {
+  const result = test.result;
+  return `<section class="content-stack">
+    <div class="panel"><div class="row"><h2>প্রাপ্ত নম্বর ${bn(result.score)} / ${bn(test.ids.length)}</h2>
+      <div class="actions"><button class="btn subtle" data-action="mock-review">${showMockReview ? 'উত্তর লুকান' : 'উত্তর মিলিয়ে দেখুন'}</button><button class="btn primary" data-action="mock-start">নতুন পরীক্ষা</button></div>
+    </div></div>
+    <div class="stats-grid">${stat(result.correct, 'সঠিক')}${stat(result.incorrect, 'ভুল')}${stat(result.blank, 'উত্তর দেননি')}</div>
+    <div class="panel"><h2>বিষয়ভিত্তিক ফল</h2><ul class="read-list">${category.groups.map(group => {
+      const row = result.breakdown[group.id];
+      return row ? `<li>${h(group.name)} · সঠিক ${bn(row.correct)}, ভুল ${bn(row.incorrect)}, ফাঁকা ${bn(row.blank)}</li>` : '';
+    }).join('')}</ul></div>
+    ${showMockReview ? test.ids.map((id, index) => {
+      const question = category.questions.find(row => row.id === id);
+      if (!question) return '';
+      const picked = test.answers[id];
+      return `<article class="panel"><h3>${bn(index + 1)}. ${richText(question.prompt)}</h3><p>
+        আপনার উত্তর · ${picked === undefined ? 'উত্তর দেননি' : richText(question.options[picked])}<br>
+        সঠিক উত্তর · ${richText(question.options[question.answer])}${question.explanation ? `<br>${richText(question.explanation)}` : ''}</p>${questionSources(question)}</article>`;
+    }).join('') : ''}
+  </section>`;
+}
+
+function progressPage() {
+  const mcq = filtered('mcq').filter(question => Object.hasOwn(record.attempts, question.id));
+  const correct = mcq.filter(question => record.attempts[question.id]).length;
+  const drafts = filtered('written').filter(question => record.drafts[question.id]?.trim()).length;
+  const recent = record.lastResult;
+  return pageTitle('আমার অগ্রগতি', 'প্রশ্নের সর্বশেষ উত্তর দিয়ে ভুলের তালিকা তৈরি হয়।') +
+    `<div class="stats-grid">${stat(mcq.length, 'MCQ চেষ্টা করেছেন')}${stat(correct, 'শেষবার সঠিক')}${stat(drafts, 'লিখিত খসড়া')}</div>
+    <section class="panel"><h2>বিষয়ভিত্তিক অনুশীলন</h2><div class="quick-links">${category.groups.map(group => {
+      const done = mcq.filter(question => groupOf(question) === group.id).length;
+      return `<a href="${url('practice', group.id)}"><strong>${h(group.name)}</strong><span class="muted">${bn(done)} / ${bn(filtered('mcq', group.id).length)}</span><span class="arrow">${icon('arrow')}</span></a>`;
+    }).join('')}</div></section>
+    <section class="panel">
+      <h2>শেষ মডেল টেস্ট</h2><p class="muted">${recent ? `নম্বর ${bn(recent.score)} · সঠিক ${bn(recent.correct)} · ভুল ${bn(recent.incorrect)}` : 'এখনও কোনো মডেল টেস্ট জমা দেননি।'}</p>
+      <div class="actions">${button('মডেল টেস্ট', url('mock'), 'primary', 'clock')}${button(`ভুল প্রশ্ন দেখুন (${bn(mcq.length - correct)})`, url('practice', 'wrong'), 'subtle', 'target')}</div>
+    </section>`;
+}
+
+function searchPage() {
+  const query = current.filter.trim().toLocaleLowerCase('bn');
+  const lessonHits = query ? category.topics.filter(topic =>
+    [topic.title, ...topic.read, topic.lesson].join(' ').toLocaleLowerCase('bn').includes(query)
+  ) : [];
+  const hits = query ? category.questions.filter(question =>
+    `${question.id} ${question.prompt}`.toLocaleLowerCase('bn').includes(query)
+  ) : [];
+  return pageTitle('খোঁজের ফল', `“${current.filter}” · ${bn(lessonHits.length)} পাঠ ও ${bn(hits.length)} প্রশ্ন`) +
+    `<div class="content-stack">${lessonHits.map(topic =>
+      `<a class="panel row" href="${url('study', topic.id)}"><strong>${h(topic.title)}</strong>${icon('arrow')}</a>`
+    ).join('')}${hits.map(question =>
+      `<a class="panel row" href="${url(question.type === 'mcq' ? 'practice' : 'written', question.id)}">
+        <strong>${question.id} · ${questionLabel[question.type]} · ${h(question.prompt.split('\n')[0].slice(0, 155))}</strong>${icon('arrow')}
+      </a>`
+    ).join('')}${!hits.length && !lessonHits.length ? empty('অন্য শব্দ বা প্রশ্নের আইডি দিয়ে খুঁজে দেখুন।', 'study') : ''}</div>`;
+}
+
+function updateTimer() {
+  const test = record?.mock;
+  if (!test || test.result) return;
+  const total = Math.max(0, Math.ceil((test.deadline - Date.now()) / 1000));
+  if (total === 0) {
+    finishMock();
+    return;
+  }
+  const timer = document.querySelector('#timer');
+  if (timer) {
+    const minutes = new Intl.NumberFormat('bn-BD', { minimumIntegerDigits: 2 });
+    timer.textContent = `${minutes.format(Math.floor(total / 60))}:${minutes.format(total % 60)}`;
+  }
+}
+
+main.addEventListener('input', event => {
+  const draft = event.target.dataset.draft;
+  if (draft) {
+    if (event.target.value.trim()) record.drafts[draft] = event.target.value;
+    else delete record.drafts[draft];
+    saveState();
+    return;
+  }
+  if (event.target.name !== 'answer') return;
+  const choice = Number(event.target.value);
+  if (current.view === 'practice') {
+    practice.picked = choice;
+    main.querySelector('#practice-form button').disabled = false;
+  } else if (current.view === 'mock' && record.mock && !record.mock.result) {
+    if (record.mock.deadline <= Date.now()) {
+      finishMock();
+      return;
+    }
+    record.mock.answers[record.mock.ids[record.mock.index]] = choice;
+    const expanded = main.querySelector('details')?.open;
+    saveState();
+    renderMain();
+    if (expanded) main.querySelector('details').open = true;
+    main.querySelector('input:checked')?.focus({ preventScroll: true });
+  }
+});
+
+main.addEventListener('submit', event => {
+  if (event.target.id !== 'practice-form') return;
+  event.preventDefault();
+  if (practice.checked || practice.picked === null) return;
+  const question = category.questions.find(item => item.id === practice.ids[practice.index]);
+  practice.checked = true;
+  record.attempts[question.id] = practice.picked === question.answer;
+  saveState();
+  renderMain();
+  main.querySelector('#answer-feedback')?.focus({ preventScroll: true });
+});
+
+main.addEventListener('click', event => {
+  const control = event.target.closest('button[data-action]');
+  if (!control) return;
+  const action = control.dataset.action;
+  if (action === 'mock-start') {
+    startMock();
+    return;
+  }
+  if (action === 'mock-submit') {
+    main.querySelector('#confirm-submit').showModal();
+    return;
+  }
+  if (action === 'mock-finish') {
+    event.preventDefault();
+    main.querySelector('#confirm-submit').close();
+    finishMock();
+    return;
+  }
+  const expanded = main.querySelector('details')?.open;
+  switch (action) {
+    case 'practice-prev':
+    case 'practice-next':
+      practice.index += action === 'practice-prev' ? -1 : 1;
+      practice.picked = null;
+      practice.checked = false;
+      break;
+    case 'written-prev':
+    case 'written-next':
+      writtenPage += action === 'written-prev' ? -1 : 1;
+      break;
+    case 'mock-jump':
+      record.mock.index = Number(control.dataset.index);
+      saveState();
+      break;
+    case 'mock-clear':
+      delete record.mock.answers[record.mock.ids[record.mock.index]];
+      saveState();
+      break;
+    case 'mock-review':
+      showMockReview = !showMockReview;
+      break;
+    default:
+      return;
+  }
+  renderMain();
+  if (expanded && action.startsWith('mock-')) {
+    const details = main.querySelector('details');
+    if (details) details.open = true;
+  }
+  main.focus({ preventScroll: true });
+  if (action.startsWith('written-')) window.scrollTo(0, 0);
+});
+
+search.addEventListener('submit', event => {
+  event.preventDefault();
+  const query = searchInput.value.trim();
+  if (query) location.hash = url('search', query);
+});
+
+window.addEventListener('hashchange', () => {
+  if (location.hash === '#main') return;
+  draw();
+  window.scrollTo(0, 0);
+  main.focus({ preventScroll: true });
+});
+
+draw();
+setInterval(updateTimer, 1000);
