@@ -126,6 +126,29 @@ def unique_ids(entries):
     return len({entry["id"] for entry in entries}) == len(entries)
 
 
+def load_exams(categories):
+    exams = json.loads((SITE / "data" / "exams.json").read_text())
+    category_ids = {category["id"] for category in categories}
+    require(exams and unique_ids(exams), "Exam IDs must be present and unique")
+    for exam in exams:
+        identifier = exam["id"]
+        require(exam["group"] in {"bb", "combined", "govt"}, f"{identifier}: unknown exam group")
+        require(all(exam[key] for key in ("title", "authority", "scope", "center", "procedure",
+                                         "stages", "study", "example", "sources")), identifier)
+        if "practiceCategory" in exam:
+            require(exam["practiceCategory"] in category_ids, f"{identifier}: unknown practice category")
+        links = [url for _, url in exam["sources"]]
+        links.extend(url for _, _, url in exam["study"])
+        require(all(urlsplit(url).scheme == "https" and urlsplit(url).hostname for url in links),
+                f"{identifier}: source must have an HTTPS URL")
+        for stage in exam["stages"]:
+            subjects = stage.get("subjects")
+            if subjects:
+                require(sum(marks for _, marks in subjects) == stage.get("marks"),
+                        f"{identifier}: incorrect marks total for {stage['name']}")
+    return exams
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true", help="Fail if the saved bundle is stale")
@@ -134,6 +157,8 @@ def main():
     require(categories and unique_ids(categories), "Category IDs must be present and unique")
     data = [load_category(category) for category in categories]
     bundle = "window.GOVT_PREP_DATA = " + json.dumps(data, ensure_ascii=False, indent=2) + ";\n"
+    exams = load_exams(data)
+    bundle += "window.GOVT_EXAM_GUIDES = " + json.dumps(exams, ensure_ascii=False, indent=2) + ";\n"
     destination = SITE / "data" / "content.js"
     if args.check:
         require(destination.exists() and destination.read_text() == bundle, "Rebuild data/content.js")
@@ -142,6 +167,7 @@ def main():
     for category in data:
         mcq_count = sum(question["type"] == "mcq" for question in category["questions"])
         print(f"{category['id']}: {mcq_count} MCQ, {len(category['questions']) - mcq_count} written")
+    print(f"{len(exams)} exam guides")
 
 
 if __name__ == "__main__":

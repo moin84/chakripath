@@ -214,3 +214,25 @@ dialog::backdrop { background: #15271cb3; }
   .stats-grid { gap: 6px; }
   .stat strong { font-size: 1.5rem; }
 }
+
+.exam-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr)); gap: 12px; }
+.exam-grid + section { margin-top: 22px; }
+.exam-card { display: flex; flex-direction: column; gap: 7px; }
+.exam-card:hover { border-color: #87a898; }
+.exam-card h2 { font-size: 1.35rem; }
+.exam-card p { margin-bottom: 8px; }
+.exam-card-link { margin-top: auto; color: var(--green); font-size: .92rem; font-weight: 600; }
+.exam-card-link svg { width: 16px; height: 16px; }
+.exam-back { margin-bottom: 14px; }
+.exam-overview { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.exam-overview h2, .exam-resources { margin-bottom: 7px; }
+.exam-overview p, .exam-stage p { margin: 5px 0 0; }
+.exam-distribution { margin-top: 9px; }
+.exam-distribution summary { color: var(--green); font-weight: 600; }
+.exam-distribution table { border-collapse: collapse; width: 100%; margin-top: 8px; }
+.exam-distribution th, .exam-distribution td { padding: 5px 9px; text-align: start; border-bottom: 1px solid var(--line); }
+.exam-distribution th[scope=row] { font-weight: 400; }
+.exam-distribution th:last-child, .exam-distribution td:last-child { text-align: end; }
+.exam-resources li + li { border-top: 1px solid var(--line); }
+.exam-resources p { margin: 4px 0; }
+@media (max-width: 680px) { .exam-overview { grid-template-columns: 1fr; gap: 12px; } }

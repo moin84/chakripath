@@ -1,6 +1,7 @@
 'use strict';
 
 const categories = window.GOVT_PREP_DATA;
+const examGuides = window.GOVT_EXAM_GUIDES;
 const main = document.querySelector('#main');
 const nav = document.querySelector('#navigation');
 const search = document.querySelector('#search');
@@ -10,12 +11,14 @@ const storageKey = 'chakripath.progress.v1';
 const navigation = [
   ['home', 'home', 'প্রস্তুতির হোম'],
   ['study', 'book', 'পড়ার গাইড'],
+  ['exams', 'exam', 'পরীক্ষার কাঠামো'],
   ['practice', 'target', 'MCQ অনুশীলন'],
   ['written', 'pen', 'লিখিত অনুশীলন'],
   ['mock', 'clock', 'মডেল টেস্ট'],
   ['progress', 'chart', 'আমার অগ্রগতি'],
 ];
 const icons = {
+  exam: '<path d="M7 3h7l4 4v14H6V3zM13 3v5h5M9 12h6m-6 4h6"></path>',
   book: '<path d="M12 7v14M3 4h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3z"/>',
   home: '<path d="m3 10 9-7 9 7v10H3zM9 20v-6h6v6"/>',
   target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
@@ -141,7 +144,7 @@ function draw() {
   document.querySelector('#brand-icon').innerHTML = icon('book');
   document.querySelector('#search-icon').innerHTML = icon('search');
   document.querySelector('#breadcrumb').innerHTML =
-    `<a href="${url('home')}">চাকরিপাঠ</a>${icon('chevron')}<span>${h(category.name)}</span>`;
+    `<a href="${url('home')}">চাকরিপাঠ</a>${icon('chevron')}<span>${h(route.view === 'exams' ? 'পরীক্ষার কাঠামো' : category.name)}</span>`;
   nav.innerHTML = navigation.map(([view, symbol, label]) =>
     `<a class="nav-link" href="${url(view)}"${view === route.view ? ' aria-current="page"' : ''}>${icon(symbol)}${label}</a>`
   ).join('');
@@ -153,7 +156,7 @@ function draw() {
 
 function renderMain() {
   const views = {
-    home: homePage, study: studyPage, practice: practicePage,
+    home: homePage, study: studyPage, exams: examsPage, practice: practicePage,
     written: writtenPageContent, mock: mockPage, progress: progressPage, search: searchPage,
   };
   main.innerHTML = views[current.view]();
@@ -190,7 +193,7 @@ function homePage() {
       <div class="actions">${button('পড়া শুরু করুন', url('study'), 'primary', 'arrow')}${button('MCQ অনুশীলন', url('practice'), 'subtle', 'play')}</div>
     </div>
   </section>
-  <section><header class="section-head"><h2>চাকরির ক্যাটাগরি</h2></header><div class="category-grid">${categoryCards}</div></section>
+  <section><header class="section-head"><h2>চাকরির ক্যাটাগরি</h2>${button('পরীক্ষার কাঠামো', url('exams'), 'subtle', 'exam')}</header><div class="category-grid">${categoryCards}</div></section>
   <section>
     <header class="section-head"><div><h2>বিষয় ধরে পড়ুন</h2><p>প্রতিটি বিষয়ে কী পড়বেন, শেখার উৎস ও অনুশীলন।</p></div>${button('সব পাঠ', url('study'), 'subtle', 'arrow')}</header>
     <div class="group-grid">${subjectCards}</div>
@@ -201,6 +204,88 @@ function homePage() {
       ${progressTrack(done, count)}${button('অগ্রগতি দেখুন', url('progress'), 'subtle', 'chart')}
     </div>
   </section>`;
+}
+
+function examsPage() {
+  const groups = [
+    ['', 'সব পরীক্ষা'],
+    ['bb', 'বাংলাদেশ ব্যাংক'],
+    ['combined', 'সমন্বিত ব্যাংক'],
+    ['govt', 'সরকারি নিয়োগ'],
+  ];
+  const selected = examGuides.find(exam => exam.id === current.filter);
+  if (selected) return examDetail(selected);
+
+  const group = groups.some(([id]) => id === current.filter) ? current.filter : '';
+  const shown = examGuides.filter(exam => !group || exam.group === group);
+  return pageTitle('পরীক্ষার কাঠামো', 'নিয়োগকারী সংস্থা ও পদ ধরে পরীক্ষার ধাপ, প্রশ্নের ধরন এবং প্রস্তুতি দেখুন।') +
+    `<nav class="tab-list" aria-label="নিয়োগকারী সংস্থা">${groups.map(([id, label]) =>
+      `<a class="tab" href="${url('exams', id)}"${id === group ? ' aria-current="page"' : ''}>${h(label)}</a>`
+    ).join('')}</nav>
+    <div class="exam-grid">${shown.map(exam => `<a class="panel exam-card" href="${url('exams', exam.id)}">
+      <span class="eyebrow">${h(exam.authority)}</span>
+      <h2>${h(exam.title)}</h2>
+      <p class="muted">${h(exam.scope)}</p>
+      <span class="exam-card-link">কাঠামো ও প্রস্তুতি দেখুন ${icon('arrow')}</span>
+    </a>`).join('')}</div>
+    <section class="panel"><h2>নিজের পরীক্ষার কেন্দ্র কীভাবে মিলাবেন</h2>
+      <ol class="read-list">
+        <li>নিয়োগ বিজ্ঞপ্তির পদ ও Job ID বা বিজ্ঞপ্তি নম্বর মিলিয়ে পরীক্ষার নোটিশ খুঁজুন।</li>
+        <li>প্রবেশপত্র ও আসনবিন্যাসে নিজের রোল, কেন্দ্রের ঠিকানা ও রিপোর্টিং সময় মিলিয়ে নিন। সংশোধিত নোটিশ থাকলে সেটি দেখুন।</li>
+        <li>অনুমোদিত কাগজপত্র ও উপকরণের তালিকা দেখুন। পরের ধাপে আগের প্রবেশপত্র চলবে কি না, সেটিও নোটিশে মিলিয়ে নিন।</li>
+      </ol>
+    </section>`;
+}
+
+function examDetail(exam) {
+  const [exampleType, prompt, answer] = exam.example;
+  return `<div class="actions exam-back">${button('সব পরীক্ষার কাঠামো', url('exams', exam.group), 'subtle', 'back')}</div>` +
+    pageTitle(exam.title, `${exam.authority} · ${exam.scope}`) +
+    `<section class="panel exam-overview">
+      <div><h2>পরীক্ষা কীভাবে হয়</h2><p>${h(exam.procedure)}</p></div>
+      <div><h2>কেন্দ্র ও আসনবিন্যাস</h2><p>${h(exam.center)}</p></div>
+    </section>
+    <section>
+      <header class="section-head"><div><h2>ধাপ ও মানবণ্টন</h2><p>এই তথ্য উপরে উল্লেখ করা নিয়োগচক্রের জন্য। নিজের পরীক্ষার বিজ্ঞপ্তি মিলিয়ে নিন।</p></div></header>
+      <div class="content-stack">${exam.stages.map(examStage).join('')}</div>
+    </section>
+    <section class="panel">
+      <h2>কী পড়বেন ও কোথা থেকে শুরু করবেন</h2>
+      <ul class="resource-list exam-resources">${exam.study.map(([title, focus, source]) => `
+        <li><strong>${h(title)}</strong><p>${h(focus)}</p>${external('পড়ার উৎস', source)}</li>`).join('')}
+      </ul>
+      ${exam.practiceCategory ? `<div class="actions">${button('বিষয়ভিত্তিক পড়ার গাইড', url('study', '', exam.practiceCategory), 'subtle', 'book')}${button('প্রশ্ন অনুশীলন', url('practice', '', exam.practiceCategory), 'primary', 'target')}</div>` : ''}
+    </section>
+    <section class="panel">
+      <header class="section-head"><div><h2>প্রশ্ন কেমন হয়</h2><p>${h(exampleType)} · নিজে চেষ্টা করার জন্য নমুনা</p></div></header>
+      <p>${h(prompt)}</p>
+      ${exam.options ? `<ol class="read-list" type="a">${exam.options.map(option => `<li>${h(option)}</li>`).join('')}</ol>` : ''}
+      <details><summary>উত্তর-সংকেত দেখুন</summary><div class="example answer-text">${h(answer)}</div></details>
+    </section>
+    <section class="panel">
+      <h2>বিজ্ঞপ্তি ও প্রশ্নের উৎস</h2>
+      <ul class="resource-list exam-resources">${exam.sources.map(([title, href]) =>
+        `<li>${external(title, href)}</li>`).join('')}</ul>
+    </section>`;
+}
+
+function examStage(stage) {
+  const facts = [
+    stage.marks && `${bn(stage.marks)} নম্বর`,
+    stage.minutes && (stage.minutes % 60 === 0 ? `${bn(stage.minutes / 60)} ঘণ্টা` : `${bn(stage.minutes)} মিনিট`),
+    stage.penalty !== undefined && `প্রতি ভুলে ${bn(stage.penalty)} নম্বর কাটা`,
+    stage.date,
+  ].filter(Boolean);
+  return `<article class="panel exam-stage">
+    <h3>${h(stage.name)}</h3>
+    ${facts.length ? `<p class="muted">${facts.map(h).join(' · ')}</p>` : ''}
+    ${stage.subjects ? `<details class="exam-distribution"><summary>বিষয়ভিত্তিক নম্বর দেখুন</summary>
+      <table aria-label="${h(stage.name)} মানবণ্টন"><thead><tr><th scope="col">বিষয়</th><th scope="col">নম্বর</th></tr></thead>
+      <tbody>${stage.subjects.map(([subject, marks]) =>
+        `<tr><th scope="row">${h(subject)}</th><td>${bn(marks)}</td></tr>`
+      ).join('')}</tbody></table></details>` : ''}
+    ${stage.note ? `<p>${h(stage.note)}</p>` : ''}
+  </article>`;
 }
 
 function tabs(view, extras = []) {
@@ -446,20 +531,25 @@ function progressPage() {
 
 function searchPage() {
   const query = current.filter.trim().toLocaleLowerCase('bn');
+  const examHits = query ? examGuides.filter(exam =>
+    [exam.title, exam.authority, exam.scope].join(' ').toLocaleLowerCase('bn').includes(query)
+  ) : [];
   const lessonHits = query ? category.topics.filter(topic =>
     [topic.title, ...topic.read, topic.lesson].join(' ').toLocaleLowerCase('bn').includes(query)
   ) : [];
   const hits = query ? category.questions.filter(question =>
     `${question.id} ${question.prompt}`.toLocaleLowerCase('bn').includes(query)
   ) : [];
-  return pageTitle('খোঁজের ফল', `“${current.filter}” · ${bn(lessonHits.length)} পাঠ ও ${bn(hits.length)} প্রশ্ন`) +
-    `<div class="content-stack">${lessonHits.map(topic =>
+  return pageTitle('খোঁজের ফল', `“${current.filter}” · ${bn(examHits.length)} পরীক্ষা, ${bn(lessonHits.length)} পাঠ ও ${bn(hits.length)} প্রশ্ন`) +
+    `<div class="content-stack">${examHits.map(exam =>
+      `<a class="panel row" href="${url('exams', exam.id)}"><strong>${h(exam.title)} · ${h(exam.authority)}</strong>${icon('arrow')}</a>`
+    ).join('')}${lessonHits.map(topic =>
       `<a class="panel row" href="${url('study', topic.id)}"><strong>${h(topic.title)}</strong>${icon('arrow')}</a>`
     ).join('')}${hits.map(question =>
       `<a class="panel row" href="${url(question.type === 'mcq' ? 'practice' : 'written', question.id)}">
         <strong>${question.id} · ${questionLabel[question.type]} · ${h(question.prompt.split('\n')[0].slice(0, 155))}</strong>${icon('arrow')}
       </a>`
-    ).join('')}${!hits.length && !lessonHits.length ? empty('অন্য শব্দ বা প্রশ্নের আইডি দিয়ে খুঁজে দেখুন।', 'study') : ''}</div>`;
+    ).join('')}${!hits.length && !lessonHits.length && !examHits.length ? empty('অন্য শব্দ বা প্রশ্নের আইডি দিয়ে খুঁজে দেখুন।', 'study') : ''}</div>`;
 }
 
 function updateTimer() {
