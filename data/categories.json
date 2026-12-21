@@ -4,6 +4,7 @@
     "name": "সহকারী প্রোগ্রামার",
     "exam": "BPSC নন-ক্যাডার · ৯ম গ্রেড",
     "bank": "../assistant-programmer/Question Bank.md",
+    "bankSnapshot": "assistant-programmer-imported.json",
     "questionFile": "assistant-programmer.txt",
     "reviewed": "2026-12-21",
     "patternLabel": "BPSC নন-ক্যাডার",
@@ -139,6 +140,239 @@
         "lesson":"AI হলো విస্তৃত বিষয়, ML তার একটি উপসেট এবং DL মেশিন লার্নিংয়ের একটি বিশেষ শাখা। Supervised learning-তে লেবেলড ডেটা ব্যবহার করে মডেল প্রশিক্ষিত করা হয় এবং unsupervised learning-ে লেবেল ছাড়া প্যাটার্ন খোঁজা হয়।",
         "example":"ইমেইল স্পাম শনাক্তকরণে supervised learning ব্যবহার করা হয়। গ্রাহককে ভাগ করতে clustering পদ্ধতি ব্যবহৃত হয়।",
         "sources":[["Google · Machine Learning Crash Course","https://developers.google.com/machine-learning/crash-course","ডেটা, classification ও overfitting"],["IBM · What is AI","https://www.ibm.com/topics/artificial-intelligence","AI, ML ও DL-এর apoderensione"]]
+      }
+    ]
+  },
+  {
+    "id": "bank-ad-general",
+    "name": "বাংলাদেশ ব্যাংক · সহকারী পরিচালক (সাধারণ)",
+    "exam": "নিজস্ব নিয়োগ · Job ID 302 (২০২৬)",
+    "questionFile": "bank-ad-general.txt",
+    "reviewed": "2026-12-22",
+    "patternLabel": "বাংলাদেশ ব্যাংক · সিলেবাস বিজ্ঞপ্তি",
+    "patternSource": "https://erecruitment.bb.org.bd/career/20260504_bb_38.pdf",
+    "writtenPattern": "লিখিত · ২০০ নম্বর · ২ ঘণ্টা",
+    "mock": {
+      "minutes": 60,
+      "penalty": 0.25,
+      "distribution": {
+        "bangla": 20,
+        "english": 20,
+        "math": 20,
+        "banking": 10,
+        "reasoning": 20,
+        "ict": 10
+      }
+    },
+    "groups": [
+      {
+        "id": "bangla",
+        "name": "বাংলা",
+        "symbol": "অ",
+        "color": "green",
+        "description": "ব্যাকরণ, শব্দার্থ ও বিশ্লেষণধর্মী লেখা"
+      },
+      {
+        "id": "english",
+        "name": "ইংরেজি",
+        "symbol": "Aa",
+        "color": "purple",
+        "description": "ব্যাকরণ, শব্দভান্ডার, অনুবাদ ও লেখা"
+      },
+      {
+        "id": "math",
+        "name": "সাধারণ গণিত",
+        "symbol": "∑",
+        "color": "blue",
+        "description": "শতকরা, সুদ, বীজগণিত ও জ্যামিতি"
+      },
+      {
+        "id": "banking",
+        "name": "আর্থিক ও ব্যাংকিং জ্ঞান",
+        "symbol": "৳",
+        "color": "green",
+        "description": "কেন্দ্রীয় ব্যাংক, মুদ্রানীতি ও লেনদেন"
+      },
+      {
+        "id": "reasoning",
+        "name": "বিশ্লেষণী দক্ষতা",
+        "symbol": "↔",
+        "color": "purple",
+        "description": "ধারা, শর্তের যুক্তি ও উপাত্ত বিশ্লেষণ"
+      },
+      {
+        "id": "ict",
+        "name": "মৌলিক আইসিটি",
+        "symbol": "code",
+        "color": "blue",
+        "description": "কম্পিউটার, স্প্রেডশিট ও ইন্টারনেট"
+      },
+      {
+        "id": "gk",
+        "name": "সাধারণ জ্ঞান",
+        "symbol": "globe",
+        "color": "amber",
+        "description": "লিখিত পরীক্ষার বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি"
+      }
+    ],
+    "topics": [
+      {
+        "id": "bangla",
+        "group": "bangla",
+        "title": "বাংলা ব্যাকরণ ও বিশ্লেষণধর্মী লেখা",
+        "read": [
+          "বানান, বাক্যশুদ্ধি, কারক, সমাস ও সন্ধি",
+          "বাগধারা, প্রবাদ, প্রায় সমোচ্চারিত শব্দ ও এক কথায় প্রকাশ",
+          "সাম্প্রতিক সমস্যা নিয়ে নির্দিষ্ট বিষয়ের কেন্দ্রে থেকে লেখা"
+        ],
+        "lesson": "সমাস ভাঙতে আগে অর্থের সম্পর্কটি খুঁজুন। যে পদকে বোঝানো হচ্ছে সেটি সমাসের ভেতরে আছে, নাকি বাইরে কোনো ব্যক্তি বা বস্তু, তা দেখুন।",
+        "example": "‘নীল যে আকাশ’ থেকে ‘নীলাকাশ’। নীল বিশেষণটি আকাশকেই বোঝাচ্ছে বলে এটি কর্মধারয় সমাস।",
+        "sources": [
+          [
+            "এনসিটিবি · বাংলা ভাষার ব্যাকরণ ও নির্মিতি",
+            "https://nctbguide.online/class-9-10/bangla-grammar/",
+            "নবম–দশম শ্রেণির বইয়ের বানান, বাক্য, সমাস ও নির্মিতি"
+          ]
+        ]
+      },
+      {
+        "id": "english",
+        "group": "english",
+        "title": "ইংরেজি ভাষা, অনুবাদ ও লেখা",
+        "read": [
+          "বাক্য গঠন, কর্তা ও ক্রিয়ার মিল, tense, finite ও non-finite verb",
+          "Clause, phrase, reported speech, idiom, phrasal verb ও বাক্য পরিবর্তন",
+          "বাংলা থেকে ইংরেজি অনুবাদ এবং সাম্প্রতিক বিষয়ে সংক্ষিপ্ত বিশ্লেষণ"
+        ],
+        "lesson": "বাক্যের ক্রিয়া বেছে নিতে মূল কর্তাটি খুঁজুন। কর্তার পরের বাক্যাংশে বহুবচন থাকলেও মূল কর্তা একবচন হলে ক্রিয়া তার সঙ্গে মিলবে।",
+        "example": "The list of documents is on the desk. এখানে কর্তা list, তাই is বসেছে।",
+        "sources": [
+          [
+            "British Council · B1–B2 Grammar",
+            "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar",
+            "Conditionals, passives ও reported speech"
+          ],
+          [
+            "British Council · B2 Writing",
+            "https://learnenglish.britishcouncil.org/skills/writing/b2-writing",
+            "বিপরীত যুক্তি ও প্রমাণসহ essay লেখা"
+          ]
+        ]
+      },
+      {
+        "id": "math",
+        "group": "math",
+        "title": "এসএসসি পর্যায়ের গণিত",
+        "read": [
+          "শতকরা, লাভ–ক্ষতি, ছাড় ও সুদ",
+          "অনুপাত, গড়, মিশ্রণ, কাজ–সময় ও গতি–দূরত্ব",
+          "সমীকরণ, ধারা, ক্ষেত্রফল ও ত্রিভুজ"
+        ],
+        "lesson": "শতকরা পরিবর্তনে কোন দামের ওপর হার বসছে, তা আগে ঠিক করুন। পরপর দুটি পরিবর্তনে দ্বিতীয় হারটি নতুন দামের ওপর বসে।",
+        "example": "১,০০০ টাকা ২০% বাড়লে ১,২০০ টাকা। এরপর ২০% কমলে ৯৬০ টাকা।",
+        "sources": [
+          [
+            "Khan Academy · Arithmetic",
+            "https://www.khanacademy.org/math/arithmetic",
+            "ভগ্নাংশ, দশমিক ও শতকরা"
+          ],
+          [
+            "Khan Academy · Pre-algebra",
+            "https://www.khanacademy.org/math/pre-algebra",
+            "অনুপাত, সমীকরণ ও জ্যামিতির মৌলিক হিসাব"
+          ]
+        ]
+      },
+      {
+        "id": "banking",
+        "group": "banking",
+        "title": "আর্থিক ও ব্যাংকিং জ্ঞান",
+        "read": [
+          "বাংলাদেশ ব্যাংকের কাজ, বাণিজ্যিক ব্যাংক, আমানত ও ঋণ",
+          "মূল্যস্ফীতি, মুদ্রানীতি, বৈদেশিক মুদ্রা ও রেমিট্যান্স",
+          "আন্তঃব্যাংক লেনদেন ও নিষ্পত্তি"
+        ],
+        "lesson": "মুদ্রানীতি হলো সুদ ও ঋণ পরিস্থিতিকে প্রভাবিত করতে কেন্দ্রীয় ব্যাংকের নেওয়া ব্যবস্থা। মূল্যস্ফীতি বেশি হলে নীতি সুদহার বাড়িয়ে ঋণের চাহিদা কমানোর চেষ্টা করা হতে পারে।",
+        "example": "আয় একই রেখে মাসের বাজার খরচ ৫,০০০ থেকে ৫,৫০০ টাকা হলে পরিবারের ক্রয়ক্ষমতা কমে।",
+        "sources": [
+          [
+            "বাংলাদেশ ব্যাংক · কেন্দ্রীয় ব্যাংকের ভূমিকা",
+            "https://www.bb.org.bd/en/index.php/financialsystems/regulator",
+            "মুদ্রানীতির উদ্দেশ্য ও তদারকি"
+          ],
+          [
+            "বাংলাদেশ ব্যাংক · পেমেন্ট সিস্টেম",
+            "https://www.bb.org.bd/en/index.php/financialactivity/paysystems",
+            "আন্তঃব্যাংক অর্থ স্থানান্তর ও নিষ্পত্তি"
+          ]
+        ]
+      },
+      {
+        "id": "reasoning",
+        "group": "reasoning",
+        "title": "বিশ্লেষণী যুক্তি ও উপাত্ত",
+        "read": [
+          "সংখ্যা ও অক্ষরের ধারা, অবস্থান ও ক্রম",
+          "শর্ত থেকে নিশ্চিত সিদ্ধান্ত, বিপরীত উদাহরণ ও যুক্তির দুর্বলতা",
+          "সারণি ও উপাত্ত থেকে তুলনা, সম্ভাবনা ও সিদ্ধান্ত"
+        ],
+        "lesson": "প্রদত্ত শর্তে কোন সিদ্ধান্তটি সব সম্ভাব্য অবস্থায় সত্য, তা দেখুন। একটি পাল্টা উদাহরণ পেলেই বোঝা যায় সিদ্ধান্তটি নিশ্চিত নয়।",
+        "example": "সব প্রশিক্ষণার্থী কর্মী। এ তথ্য থেকে কোনো একজন কর্মী অবশ্যই প্রশিক্ষণার্থী, এমন সিদ্ধান্ত আসে না।",
+        "sources": [
+          [
+            "Khan Academy · সারণি থেকে সম্ভাবনা",
+            "https://www.khanacademy.org/test-prep/v2-sat-math/x0fcc98a58ba3bea7%3Aproblem-solving-and-data-analysis-easier/x0fcc98a58ba3bea7%3Aprobability-and-relative-frequency-easier/a/v2-sat-lesson-probability-and-relative-frequency",
+            "সারি ও কলাম থেকে প্রয়োজনীয় সংখ্যা বাছাই"
+          ]
+        ]
+      },
+      {
+        "id": "ict",
+        "group": "ict",
+        "title": "কম্পিউটার, স্প্রেডশিট ও ইন্টারনেট",
+        "read": [
+          "হার্ডওয়্যার, অপারেটিং সিস্টেম, মেমোরি ও ফাইল",
+          "স্প্রেডশিটে সেল, সূত্র, সাজানো ও ছাঁকনি",
+          "ইন্টারনেট, ই-মেইল, ব্যাকআপ ও অ্যাকাউন্ট সুরক্ষা"
+        ],
+        "lesson": "স্প্রেডশিটে একটি সূত্র কপি করলে সাধারণ সেল ঠিকানা নতুন অবস্থান অনুযায়ী বদলায়। সারি বা কলামের সামনে ডলার চিহ্ন বসিয়ে সেটি স্থির রাখা যায়।",
+        "example": "A2*B2 এক সারি নিচে কপি করলে A3*B3 হয়। A2*$B$2 কপি করলে A3*$B$2 হয়।",
+        "sources": [
+          [
+            "LearnFree · Computer Basics",
+            "https://edu.gcfglobal.org/en/computerbasics/",
+            "কম্পিউটারের অংশ, অপারেটিং সিস্টেম ও ইন্টারনেট"
+          ],
+          [
+            "LearnFree · Excel Formulas",
+            "https://edu.gcfglobal.org/en/excelformulas/",
+            "সাধারণ সূত্র ও পরিবর্তনশীল বা স্থির সেল ঠিকানা"
+          ]
+        ]
+      },
+      {
+        "id": "gk",
+        "group": "gk",
+        "title": "সাধারণ জ্ঞান · লিখিত",
+        "read": [
+          "বাংলাদেশের সংবিধান, রাষ্ট্র পরিচালনা ও ইতিহাস",
+          "জাতিসংঘ ও আন্তর্জাতিক অর্থনৈতিক প্রতিষ্ঠান",
+          "বাংলাদেশ ও বিশ্বের সাম্প্রতিক অর্থনৈতিক ঘটনাপ্রবাহ"
+        ],
+        "lesson": "সংক্ষিপ্ত উত্তরে প্রথম বাক্যে নির্দিষ্ট তথ্য দিন। ব্যাখ্যা চাইলে দ্বিতীয় বাক্যে প্রতিষ্ঠানটির কাজ বা ঘটনার প্রভাব লিখুন।",
+        "example": "জাতিসংঘের প্রতিষ্ঠা ১৯৪৫ সালে। এর একটি প্রধান উদ্দেশ্য আন্তর্জাতিক শান্তি ও নিরাপত্তা বজায় রাখা।",
+        "sources": [
+          [
+            "বাংলাদেশ কোড · সংবিধান",
+            "https://bdlaws.minlaw.gov.bd/act-367.html",
+            "প্রস্তাবনা, রাষ্ট্র পরিচালনার মূলনীতি ও মৌলিক অধিকার"
+          ],
+          [
+            "জাতিসংঘ · About Us",
+            "https://www.un.org/en/about-us",
+            "প্রতিষ্ঠা, উদ্দেশ্য ও প্রধান অঙ্গসংস্থা"
+          ]
+        ]
       }
     ]
   }

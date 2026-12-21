@@ -4,6 +4,7 @@ window.GOVT_PREP_DATA = [
     "name": "সহকারী প্রোগ্রামার",
     "exam": "BPSC নন-ক্যাডার · ৯ম গ্রেড",
     "bank": "../assistant-programmer/Question Bank.md",
+    "bankSnapshot": "assistant-programmer-imported.json",
     "questionFile": "assistant-programmer.txt",
     "reviewed": "2026-12-21",
     "patternLabel": "BPSC নন-ক্যাডার",
@@ -4368,6 +4369,1911 @@ window.GOVT_PREP_DATA = [
         "type": "written"
       }
     ]
+  },
+  {
+    "id": "bank-ad-general",
+    "name": "বাংলাদেশ ব্যাংক · সহকারী পরিচালক (সাধারণ)",
+    "exam": "নিজস্ব নিয়োগ · Job ID 302 (২০২৬)",
+    "questionFile": "bank-ad-general.txt",
+    "reviewed": "2026-12-22",
+    "patternLabel": "বাংলাদেশ ব্যাংক · সিলেবাস বিজ্ঞপ্তি",
+    "patternSource": "https://erecruitment.bb.org.bd/career/20260504_bb_38.pdf",
+    "writtenPattern": "লিখিত · ২০০ নম্বর · ২ ঘণ্টা",
+    "mock": {
+      "minutes": 60,
+      "penalty": 0.25,
+      "distribution": {
+        "bangla": 20,
+        "english": 20,
+        "math": 20,
+        "banking": 10,
+        "reasoning": 20,
+        "ict": 10
+      }
+    },
+    "groups": [
+      {
+        "id": "bangla",
+        "name": "বাংলা",
+        "symbol": "অ",
+        "color": "green",
+        "description": "ব্যাকরণ, শব্দার্থ ও বিশ্লেষণধর্মী লেখা"
+      },
+      {
+        "id": "english",
+        "name": "ইংরেজি",
+        "symbol": "Aa",
+        "color": "purple",
+        "description": "ব্যাকরণ, শব্দভান্ডার, অনুবাদ ও লেখা"
+      },
+      {
+        "id": "math",
+        "name": "সাধারণ গণিত",
+        "symbol": "∑",
+        "color": "blue",
+        "description": "শতকরা, সুদ, বীজগণিত ও জ্যামিতি"
+      },
+      {
+        "id": "banking",
+        "name": "আর্থিক ও ব্যাংকিং জ্ঞান",
+        "symbol": "৳",
+        "color": "green",
+        "description": "কেন্দ্রীয় ব্যাংক, মুদ্রানীতি ও লেনদেন"
+      },
+      {
+        "id": "reasoning",
+        "name": "বিশ্লেষণী দক্ষতা",
+        "symbol": "↔",
+        "color": "purple",
+        "description": "ধারা, শর্তের যুক্তি ও উপাত্ত বিশ্লেষণ"
+      },
+      {
+        "id": "ict",
+        "name": "মৌলিক আইসিটি",
+        "symbol": "code",
+        "color": "blue",
+        "description": "কম্পিউটার, স্প্রেডশিট ও ইন্টারনেট"
+      },
+      {
+        "id": "gk",
+        "name": "সাধারণ জ্ঞান",
+        "symbol": "globe",
+        "color": "amber",
+        "description": "লিখিত পরীক্ষার বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি"
+      }
+    ],
+    "topics": [
+      {
+        "id": "bangla",
+        "group": "bangla",
+        "title": "বাংলা ব্যাকরণ ও বিশ্লেষণধর্মী লেখা",
+        "read": [
+          "বানান, বাক্যশুদ্ধি, কারক, সমাস ও সন্ধি",
+          "বাগধারা, প্রবাদ, প্রায় সমোচ্চারিত শব্দ ও এক কথায় প্রকাশ",
+          "সাম্প্রতিক সমস্যা নিয়ে নির্দিষ্ট বিষয়ের কেন্দ্রে থেকে লেখা"
+        ],
+        "lesson": "সমাস ভাঙতে আগে অর্থের সম্পর্কটি খুঁজুন। যে পদকে বোঝানো হচ্ছে সেটি সমাসের ভেতরে আছে, নাকি বাইরে কোনো ব্যক্তি বা বস্তু, তা দেখুন।",
+        "example": "‘নীল যে আকাশ’ থেকে ‘নীলাকাশ’। নীল বিশেষণটি আকাশকেই বোঝাচ্ছে বলে এটি কর্মধারয় সমাস।",
+        "sources": [
+          [
+            "এনসিটিবি · বাংলা ভাষার ব্যাকরণ ও নির্মিতি",
+            "https://nctbguide.online/class-9-10/bangla-grammar/",
+            "নবম–দশম শ্রেণির বইয়ের বানান, বাক্য, সমাস ও নির্মিতি"
+          ]
+        ]
+      },
+      {
+        "id": "english",
+        "group": "english",
+        "title": "ইংরেজি ভাষা, অনুবাদ ও লেখা",
+        "read": [
+          "বাক্য গঠন, কর্তা ও ক্রিয়ার মিল, tense, finite ও non-finite verb",
+          "Clause, phrase, reported speech, idiom, phrasal verb ও বাক্য পরিবর্তন",
+          "বাংলা থেকে ইংরেজি অনুবাদ এবং সাম্প্রতিক বিষয়ে সংক্ষিপ্ত বিশ্লেষণ"
+        ],
+        "lesson": "বাক্যের ক্রিয়া বেছে নিতে মূল কর্তাটি খুঁজুন। কর্তার পরের বাক্যাংশে বহুবচন থাকলেও মূল কর্তা একবচন হলে ক্রিয়া তার সঙ্গে মিলবে।",
+        "example": "The list of documents is on the desk. এখানে কর্তা list, তাই is বসেছে।",
+        "sources": [
+          [
+            "British Council · B1–B2 Grammar",
+            "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar",
+            "Conditionals, passives ও reported speech"
+          ],
+          [
+            "British Council · B2 Writing",
+            "https://learnenglish.britishcouncil.org/skills/writing/b2-writing",
+            "বিপরীত যুক্তি ও প্রমাণসহ essay লেখা"
+          ]
+        ]
+      },
+      {
+        "id": "math",
+        "group": "math",
+        "title": "এসএসসি পর্যায়ের গণিত",
+        "read": [
+          "শতকরা, লাভ–ক্ষতি, ছাড় ও সুদ",
+          "অনুপাত, গড়, মিশ্রণ, কাজ–সময় ও গতি–দূরত্ব",
+          "সমীকরণ, ধারা, ক্ষেত্রফল ও ত্রিভুজ"
+        ],
+        "lesson": "শতকরা পরিবর্তনে কোন দামের ওপর হার বসছে, তা আগে ঠিক করুন। পরপর দুটি পরিবর্তনে দ্বিতীয় হারটি নতুন দামের ওপর বসে।",
+        "example": "১,০০০ টাকা ২০% বাড়লে ১,২০০ টাকা। এরপর ২০% কমলে ৯৬০ টাকা।",
+        "sources": [
+          [
+            "Khan Academy · Arithmetic",
+            "https://www.khanacademy.org/math/arithmetic",
+            "ভগ্নাংশ, দশমিক ও শতকরা"
+          ],
+          [
+            "Khan Academy · Pre-algebra",
+            "https://www.khanacademy.org/math/pre-algebra",
+            "অনুপাত, সমীকরণ ও জ্যামিতির মৌলিক হিসাব"
+          ]
+        ]
+      },
+      {
+        "id": "banking",
+        "group": "banking",
+        "title": "আর্থিক ও ব্যাংকিং জ্ঞান",
+        "read": [
+          "বাংলাদেশ ব্যাংকের কাজ, বাণিজ্যিক ব্যাংক, আমানত ও ঋণ",
+          "মূল্যস্ফীতি, মুদ্রানীতি, বৈদেশিক মুদ্রা ও রেমিট্যান্স",
+          "আন্তঃব্যাংক লেনদেন ও নিষ্পত্তি"
+        ],
+        "lesson": "মুদ্রানীতি হলো সুদ ও ঋণ পরিস্থিতিকে প্রভাবিত করতে কেন্দ্রীয় ব্যাংকের নেওয়া ব্যবস্থা। মূল্যস্ফীতি বেশি হলে নীতি সুদহার বাড়িয়ে ঋণের চাহিদা কমানোর চেষ্টা করা হতে পারে।",
+        "example": "আয় একই রেখে মাসের বাজার খরচ ৫,০০০ থেকে ৫,৫০০ টাকা হলে পরিবারের ক্রয়ক্ষমতা কমে।",
+        "sources": [
+          [
+            "বাংলাদেশ ব্যাংক · কেন্দ্রীয় ব্যাংকের ভূমিকা",
+            "https://www.bb.org.bd/en/index.php/financialsystems/regulator",
+            "মুদ্রানীতির উদ্দেশ্য ও তদারকি"
+          ],
+          [
+            "বাংলাদেশ ব্যাংক · পেমেন্ট সিস্টেম",
+            "https://www.bb.org.bd/en/index.php/financialactivity/paysystems",
+            "আন্তঃব্যাংক অর্থ স্থানান্তর ও নিষ্পত্তি"
+          ]
+        ]
+      },
+      {
+        "id": "reasoning",
+        "group": "reasoning",
+        "title": "বিশ্লেষণী যুক্তি ও উপাত্ত",
+        "read": [
+          "সংখ্যা ও অক্ষরের ধারা, অবস্থান ও ক্রম",
+          "শর্ত থেকে নিশ্চিত সিদ্ধান্ত, বিপরীত উদাহরণ ও যুক্তির দুর্বলতা",
+          "সারণি ও উপাত্ত থেকে তুলনা, সম্ভাবনা ও সিদ্ধান্ত"
+        ],
+        "lesson": "প্রদত্ত শর্তে কোন সিদ্ধান্তটি সব সম্ভাব্য অবস্থায় সত্য, তা দেখুন। একটি পাল্টা উদাহরণ পেলেই বোঝা যায় সিদ্ধান্তটি নিশ্চিত নয়।",
+        "example": "সব প্রশিক্ষণার্থী কর্মী। এ তথ্য থেকে কোনো একজন কর্মী অবশ্যই প্রশিক্ষণার্থী, এমন সিদ্ধান্ত আসে না।",
+        "sources": [
+          [
+            "Khan Academy · সারণি থেকে সম্ভাবনা",
+            "https://www.khanacademy.org/test-prep/v2-sat-math/x0fcc98a58ba3bea7%3Aproblem-solving-and-data-analysis-easier/x0fcc98a58ba3bea7%3Aprobability-and-relative-frequency-easier/a/v2-sat-lesson-probability-and-relative-frequency",
+            "সারি ও কলাম থেকে প্রয়োজনীয় সংখ্যা বাছাই"
+          ]
+        ]
+      },
+      {
+        "id": "ict",
+        "group": "ict",
+        "title": "কম্পিউটার, স্প্রেডশিট ও ইন্টারনেট",
+        "read": [
+          "হার্ডওয়্যার, অপারেটিং সিস্টেম, মেমোরি ও ফাইল",
+          "স্প্রেডশিটে সেল, সূত্র, সাজানো ও ছাঁকনি",
+          "ইন্টারনেট, ই-মেইল, ব্যাকআপ ও অ্যাকাউন্ট সুরক্ষা"
+        ],
+        "lesson": "স্প্রেডশিটে একটি সূত্র কপি করলে সাধারণ সেল ঠিকানা নতুন অবস্থান অনুযায়ী বদলায়। সারি বা কলামের সামনে ডলার চিহ্ন বসিয়ে সেটি স্থির রাখা যায়।",
+        "example": "A2*B2 এক সারি নিচে কপি করলে A3*B3 হয়। A2*$B$2 কপি করলে A3*$B$2 হয়।",
+        "sources": [
+          [
+            "LearnFree · Computer Basics",
+            "https://edu.gcfglobal.org/en/computerbasics/",
+            "কম্পিউটারের অংশ, অপারেটিং সিস্টেম ও ইন্টারনেট"
+          ],
+          [
+            "LearnFree · Excel Formulas",
+            "https://edu.gcfglobal.org/en/excelformulas/",
+            "সাধারণ সূত্র ও পরিবর্তনশীল বা স্থির সেল ঠিকানা"
+          ]
+        ]
+      },
+      {
+        "id": "gk",
+        "group": "gk",
+        "title": "সাধারণ জ্ঞান · লিখিত",
+        "read": [
+          "বাংলাদেশের সংবিধান, রাষ্ট্র পরিচালনা ও ইতিহাস",
+          "জাতিসংঘ ও আন্তর্জাতিক অর্থনৈতিক প্রতিষ্ঠান",
+          "বাংলাদেশ ও বিশ্বের সাম্প্রতিক অর্থনৈতিক ঘটনাপ্রবাহ"
+        ],
+        "lesson": "সংক্ষিপ্ত উত্তরে প্রথম বাক্যে নির্দিষ্ট তথ্য দিন। ব্যাখ্যা চাইলে দ্বিতীয় বাক্যে প্রতিষ্ঠানটির কাজ বা ঘটনার প্রভাব লিখুন।",
+        "example": "জাতিসংঘের প্রতিষ্ঠা ১৯৪৫ সালে। এর একটি প্রধান উদ্দেশ্য আন্তর্জাতিক শান্তি ও নিরাপত্তা বজায় রাখা।",
+        "sources": [
+          [
+            "বাংলাদেশ কোড · সংবিধান",
+            "https://bdlaws.minlaw.gov.bd/act-367.html",
+            "প্রস্তাবনা, রাষ্ট্র পরিচালনার মূলনীতি ও মৌলিক অধিকার"
+          ],
+          [
+            "জাতিসংঘ · About Us",
+            "https://www.un.org/en/about-us",
+            "প্রতিষ্ঠা, উদ্দেশ্য ও প্রধান অঙ্গসংস্থা"
+          ]
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "id": "AD-M001",
+        "topic": "bangla",
+        "prompt": "কোন বানানটি শুদ্ধ?",
+        "sources": [],
+        "explanation": "মৃত্যুপথযাত্রী অর্থে প্রমিত বানান ‘মুমূর্ষু’।",
+        "type": "mcq",
+        "options": [
+          "মুমূর্ষূ",
+          "মুমূর্ষু",
+          "মুমুর্ষু",
+          "মুমুর্ষূ"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M002",
+        "topic": "bangla",
+        "prompt": "‘অনধিকার’ শব্দে উপসর্গ কোনটি?",
+        "sources": [],
+        "explanation": "‘অধিকার’ শব্দের আগে ‘অন্’ যুক্ত হয়ে অভাব বা নিষেধ বোঝাচ্ছে।",
+        "type": "mcq",
+        "options": [
+          "অন্",
+          "কার",
+          "অধি",
+          "অধিকার"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M003",
+        "topic": "bangla",
+        "prompt": "‘দেবালয়’ শব্দের সন্ধি বিচ্ছেদ কোনটি?",
+        "sources": [],
+        "explanation": "দেব শব্দের শেষের অ এবং আলয়ের প্রথম আ মিলে আ হয়েছে।",
+        "type": "mcq",
+        "options": [
+          "দেবা + লয়",
+          "দেবী + আলয়",
+          "দেব + আলয়",
+          "দেব + লয়"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M004",
+        "topic": "bangla",
+        "prompt": "‘মা-বাবা’ কোন সমাস?",
+        "sources": [],
+        "explanation": "‘মা ও বাবা’ অর্থে দুই পদই সমানভাবে প্রধান।",
+        "type": "mcq",
+        "options": [
+          "অব্যয়ীভাব",
+          "বহুব্রীহি",
+          "দ্বন্দ্ব",
+          "দ্বিগু"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M005",
+        "topic": "bangla",
+        "prompt": "‘সে কলম দিয়ে লিখল’ বাক্যে ‘কলম দিয়ে’ কোন কারক?",
+        "sources": [],
+        "explanation": "লেখার উপকরণ কলম। যে উপকরণে কাজ হয়, সেটি করণ কারক।",
+        "type": "mcq",
+        "options": [
+          "অপাদান",
+          "কর্ম",
+          "করণ",
+          "অধিকরণ"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M006",
+        "topic": "bangla",
+        "prompt": "‘আকাশকুসুম’ বাগধারার অর্থ কী?",
+        "sources": [],
+        "explanation": "আকাশে ফুল ফোটার মতো অসম্ভব কল্পনা বোঝায়।",
+        "type": "mcq",
+        "options": [
+          "আকস্মিক সুখবর",
+          "সহজ সমাধান",
+          "অলীক কল্পনা",
+          "নিশ্চিত প্রাপ্তি"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M007",
+        "topic": "bangla",
+        "prompt": "‘যিনি অল্প কথা বলেন’ এক কথায় কী?",
+        "sources": [],
+        "explanation": "মিত অর্থ পরিমিত। মিতভাষী ব্যক্তি কম কথা বলেন।",
+        "type": "mcq",
+        "options": [
+          "বাচাল",
+          "মিতভাষী",
+          "বাকপটু",
+          "সুবক্তা"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M008",
+        "topic": "bangla",
+        "prompt": "‘কৃতজ্ঞ’ শব্দের বিপরীত কোনটি?",
+        "sources": [],
+        "explanation": "‘অকৃতজ্ঞ’ বিশেষণটি উপকারের স্বীকৃতি দেন না এমন ব্যক্তিকে বোঝায়।",
+        "type": "mcq",
+        "options": [
+          "উদাসীন",
+          "অকৃতজ্ঞ",
+          "অজ্ঞ",
+          "কৃতঘ্নতা"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M009",
+        "topic": "bangla",
+        "prompt": "কোন বাক্যটি প্রমিত?",
+        "sources": [],
+        "explanation": "‘সবাই’ তৃতীয় পুরুষ। সম্মানসূচক ক্রিয়া ‘ছিলেন’ তার সঙ্গে মেলে।",
+        "type": "mcq",
+        "options": [
+          "সভায় সবাই উপস্থিত ছিলেন।",
+          "সভায় সবাই উপস্থিত ছিলাম।",
+          "সভায় সকলেই উপস্থিত ছিলাম।",
+          "সভায় সবাই উপস্থিত ছিলেনরা।"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M010",
+        "topic": "bangla",
+        "prompt": "‘অবদান’ ও ‘অবধান’ শব্দের অর্থ যথাক্রমে কী?",
+        "sources": [],
+        "explanation": "কেউ কাজে অবদান রাখেন। কোনো বিষয়ে অবধান করার অর্থ মনোযোগ দেওয়া।",
+        "type": "mcq",
+        "options": [
+          "দান বা ভূমিকা এবং মনোযোগ",
+          "মূল্য ও সময়",
+          "মনোযোগ এবং দান বা ভূমিকা",
+          "প্রমাণ ও অনুমতি"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M011",
+        "topic": "bangla",
+        "prompt": "‘হাতের পাঁচ’ বাগধারার অর্থ কী?",
+        "sources": [],
+        "explanation": "প্রয়োজনে কাজে লাগানোর মতো শেষ অবলম্বনকে ‘হাতের পাঁচ’ বলা হয়।",
+        "type": "mcq",
+        "options": [
+          "শেষ সম্বল",
+          "বিপুল লাভ",
+          "সহায়তার হাত",
+          "হিসাবের ভুল"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M012",
+        "topic": "bangla",
+        "prompt": "‘গ্রন্থাগার’ শব্দে ‘আগার’ কী বোঝায়?",
+        "sources": [],
+        "explanation": "গ্রন্থ ও আগার মিলে বই রাখার স্থান বোঝাচ্ছে।",
+        "type": "mcq",
+        "options": [
+          "লেখক",
+          "গণনা",
+          "বহনকারী",
+          "রাখার স্থান"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "AD-M013",
+        "topic": "bangla",
+        "prompt": "‘পদ্মপাতা’ শব্দটির যথাযথ ব্যাসবাক্য কোনটি?",
+        "sources": [],
+        "explanation": "ব্যাসবাক্য সমাসবদ্ধ শব্দের অর্থ খুলে বলে। এখানে পাতাটি পদ্মের।",
+        "type": "mcq",
+        "options": [
+          "পদ্মের পাতা",
+          "পাতার পদ্ম",
+          "পদ্ম ও পাতা",
+          "পদ্মের মতো পাতা"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M014",
+        "topic": "bangla",
+        "prompt": "‘ঘরে আলো জ্বলছে’ বাক্যে ‘ঘরে’ কোন কারক?",
+        "sources": [],
+        "explanation": "আলো জ্বলার স্থান ঘর, তাই অধিকরণ কারক।",
+        "type": "mcq",
+        "options": [
+          "অধিকরণ",
+          "করণ",
+          "কর্তৃ",
+          "কর্ম"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M015",
+        "topic": "bangla",
+        "prompt": "‘লিখিত’ শব্দের বিপরীত অর্থ কোনটিতে?",
+        "sources": [],
+        "explanation": "‘অলিখিত’ এমন কিছু বোঝায় যা লিখে রাখা হয়নি।",
+        "type": "mcq",
+        "options": [
+          "অলিখিত",
+          "লিপিবদ্ধ",
+          "লিখন",
+          "লেখ্য"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M016",
+        "topic": "bangla",
+        "prompt": "‘অরণ্যে রোদন’ বলতে কী বোঝায়?",
+        "sources": [],
+        "explanation": "লোকালয় থেকে দূরে কান্নার মতো, আবেদনটি শোনার কেউ নেই।",
+        "type": "mcq",
+        "options": [
+          "পুরোনো ঘটনা স্মরণ",
+          "এমন আবেদন যা কেউ শোনে না",
+          "আনন্দ প্রকাশ",
+          "হঠাৎ বিপদ"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M017",
+        "topic": "bangla",
+        "prompt": "কোন বানানটি শুদ্ধ?",
+        "sources": [],
+        "explanation": "‘স্বায়ত্ত’ ও ‘শাসন’ মিলে ‘স্বায়ত্তশাসন’।",
+        "type": "mcq",
+        "options": [
+          "সায়ত্তশাসন",
+          "স্বায়ত্বশাসন",
+          "স্বায়ত্তশাসন",
+          "স্বায়ত্ত্বশাসন"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M018",
+        "topic": "bangla",
+        "prompt": "‘গমন’ শব্দের বিপরীতার্থক শব্দ কোনটি?",
+        "sources": [],
+        "explanation": "গমন অর্থ যাওয়া, আগমন অর্থ আসা।",
+        "type": "mcq",
+        "options": [
+          "প্রস্থান",
+          "নির্গমন",
+          "যাত্রা",
+          "আগমন"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "AD-M019",
+        "topic": "bangla",
+        "prompt": "‘তিনি ঢাকা থেকে এলেন’ বাক্যে ‘ঢাকা থেকে’ কোন কারক?",
+        "sources": [],
+        "explanation": "যেখান থেকে আগমন বা বিচ্ছেদ, সেটি অপাদান কারক।",
+        "type": "mcq",
+        "options": [
+          "কর্ম",
+          "করণ",
+          "অপাদান",
+          "অধিকরণ"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M020",
+        "topic": "bangla",
+        "prompt": "‘যা আগে কখনো ঘটেনি’ এক কথায় কী?",
+        "sources": [],
+        "explanation": "‘অভূতপূর্ব’ অর্থ আগে ঘটেনি বা দেখা যায়নি এমন।",
+        "type": "mcq",
+        "options": [
+          "অব্যক্ত",
+          "অনভিপ্রেত",
+          "অভূতপূর্ব",
+          "অনিবার্য"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M021",
+        "topic": "bangla",
+        "prompt": "‘যত গর্জে তত বর্ষে না’ প্রবাদটির নিহিতার্থ কোনটি?",
+        "sources": [],
+        "explanation": "গর্জনের তুলনায় বৃষ্টি কম হওয়ার উদাহরণে কথার তুলনায় কাজ কম বোঝানো হয়েছে।",
+        "type": "mcq",
+        "options": [
+          "সময়মতো কাজ করা",
+          "কঠোর পরিশ্রমে সাফল্য",
+          "বিপদে ধৈর্য রাখা",
+          "কথার তুলনায় কাজ কম"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "AD-M022",
+        "topic": "english",
+        "prompt": "Complete the sentence. The list of overdue payments ___ on the desk.",
+        "sources": [],
+        "explanation": "বাক্যের মূল কর্তা list একবচন, তাই is বসে।",
+        "type": "mcq",
+        "options": [
+          "are",
+          "is",
+          "have been",
+          "were"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M023",
+        "topic": "english",
+        "prompt": "Which sentence reports ‘I am busy’ correctly when reporting it later?",
+        "sources": [],
+        "explanation": "বক্তা she এবং said অতীতকাল। তাই am বদলে was হয়েছে।",
+        "type": "mcq",
+        "options": [
+          "She said that I was busy.",
+          "She said that she had busy.",
+          "She said that she was busy.",
+          "She told that she is busy."
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M024",
+        "topic": "english",
+        "prompt": "Complete the sentence. If I had checked the figures, I ___ the error.",
+        "sources": [],
+        "explanation": "অতীতে ঘটেনি এমন শর্তের ফল বোঝাতে would have + past participle বসে।",
+        "type": "mcq",
+        "options": [
+          "would notice",
+          "had noticed",
+          "will notice",
+          "would have noticed"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "AD-M025",
+        "topic": "english",
+        "prompt": "Which is the passive form of ‘The team approved the request’?",
+        "sources": [],
+        "explanation": "Request কাজটির প্রাপক, তাই তাকে আগে বসিয়ে অতীতকালের was approved ব্যবহার করা হয়েছে।",
+        "type": "mcq",
+        "options": [
+          "The team was approved by the request.",
+          "The request was approved by the team.",
+          "The request approved the team.",
+          "The request is approved by the team yesterday."
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M026",
+        "topic": "english",
+        "prompt": "Choose the correct preposition. She is responsible ___ verifying the entries.",
+        "sources": [],
+        "explanation": "কোনো কাজের দায়িত্ব বোঝাতে responsible for ব্যবহৃত হয়।",
+        "type": "mcq",
+        "options": [
+          "into",
+          "of",
+          "at",
+          "for"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "AD-M027",
+        "topic": "english",
+        "prompt": "Which word is closest in meaning to ‘prudent’?",
+        "sources": [],
+        "explanation": "Prudent বোঝায় সিদ্ধান্ত নেওয়ার আগে ঝুঁকি বিবেচনা করেন এমন ব্যক্তি।",
+        "type": "mcq",
+        "options": [
+          "rigid",
+          "cautious",
+          "careless",
+          "swift"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M028",
+        "topic": "english",
+        "prompt": "Which word is opposite in meaning to ‘scarce’?",
+        "sources": [],
+        "explanation": "Scarce মানে অপ্রতুল। Plentiful মানে প্রচুর।",
+        "type": "mcq",
+        "options": [
+          "plentiful",
+          "limited",
+          "rare",
+          "costly"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M029",
+        "topic": "english",
+        "prompt": "What does ‘rule out’ mean in ‘We cannot rule out a data-entry error’?",
+        "sources": [],
+        "explanation": "Rule out অর্থ কোনো কিছুকে সম্ভাবনার তালিকা থেকে বাদ দেওয়া।",
+        "type": "mcq",
+        "options": [
+          "eliminate as a possibility",
+          "write down",
+          "investigate thoroughly",
+          "make a rule"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M030",
+        "topic": "english",
+        "prompt": "Complete the sentence. She has worked here ___ 2021.",
+        "sources": [],
+        "explanation": "নির্দিষ্ট শুরুর সময় 2021 থাকায় since বসেছে।",
+        "type": "mcq",
+        "options": [
+          "since",
+          "by",
+          "for",
+          "across"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M031",
+        "topic": "english",
+        "prompt": "Choose the correct article. It took ___ hour to check the file.",
+        "sources": [],
+        "explanation": "Hour-এর h উচ্চারিত হয় না। শব্দের শুরুতে স্বরধ্বনি থাকায় an বসে।",
+        "type": "mcq",
+        "options": [
+          "an",
+          "a",
+          "many",
+          "the most"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M032",
+        "topic": "english",
+        "prompt": "Which expression contains a non-finite verb in ‘She plans to review the file’?",
+        "sources": [],
+        "explanation": "‘To review’ হলো infinitive। এর রূপ কর্তা বা কালের সঙ্গে বদলায় না।",
+        "type": "mcq",
+        "options": [
+          "to review",
+          "plans",
+          "the file",
+          "she plans"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M033",
+        "topic": "english",
+        "prompt": "Choose the correct word. The report contains ___ errors than the previous one.",
+        "sources": [],
+        "explanation": "Errors গুনে বলা যায় এবং বহুবচন। তুলনায় fewer বসে।",
+        "type": "mcq",
+        "options": [
+          "much",
+          "little",
+          "less",
+          "fewer"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "AD-M034",
+        "topic": "english",
+        "prompt": "Which is a dependent clause?",
+        "sources": [],
+        "explanation": "Because-যুক্ত অংশটিতে কর্তা ও ক্রিয়া আছে এবং পূর্ণ বাক্য হতে মূল অংশ লাগে।",
+        "type": "mcq",
+        "options": [
+          "the system was offline",
+          "the broken system",
+          "because the system was offline",
+          "during the outage"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M035",
+        "topic": "english",
+        "prompt": "Complete the sentence. By the time we arrived, the meeting ___.",
+        "sources": [],
+        "explanation": "আমরা পৌঁছানোর আগেই সভা শেষ হয়েছিল। আগের ঘটনাটিতে past perfect বসে।",
+        "type": "mcq",
+        "options": [
+          "had ended",
+          "will end",
+          "would end tomorrow",
+          "has ended tomorrow"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M036",
+        "topic": "english",
+        "prompt": "What does ‘on the same page’ mean in a team meeting?",
+        "sources": [],
+        "explanation": "কথার অর্থ হলো সবার বোঝাপড়া বা অবস্থান এক হওয়া।",
+        "type": "mcq",
+        "options": [
+          "in agreement about what is being discussed",
+          "in the same room",
+          "changing the subject",
+          "reading a shared document"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M037",
+        "topic": "english",
+        "prompt": "Choose the correct verb. One of the applications ___ missing.",
+        "sources": [],
+        "explanation": "One মূল কর্তা। তাই একবচন is বসে।",
+        "type": "mcq",
+        "options": [
+          "were",
+          "have been",
+          "is",
+          "are"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M038",
+        "topic": "english",
+        "prompt": "Complete the sentence. Despite ___ tired, he checked the last file.",
+        "sources": [],
+        "explanation": "Despite-এর পরে বিশেষ্য বা -ing রূপ ব্যবহার করা যায়। এখানে being বসে।",
+        "type": "mcq",
+        "options": [
+          "being",
+          "is",
+          "be",
+          "was"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M039",
+        "topic": "english",
+        "prompt": "Choose the word that best completes the sentence. The auditor found a ___ between the recorded amount and the receipt.",
+        "sources": [],
+        "explanation": "Discrepancy মানে দুটি হিসাব বা তথ্যের মধ্যে অমিল।",
+        "type": "mcq",
+        "options": [
+          "discount",
+          "deposit",
+          "duration",
+          "discrepancy"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "AD-M040",
+        "topic": "english",
+        "prompt": "Choose the sentence with correct parallel structure.",
+        "sources": [],
+        "explanation": "একই তালিকার তিনটি কাজই -ing রূপে লেখা হয়েছে।",
+        "type": "mcq",
+        "options": [
+          "Her tasks include checking forms, updating records, and answering calls.",
+          "Her tasks include to check forms, updating records, and answer calls.",
+          "Her tasks include check forms, updating records, and to answer calls.",
+          "Her tasks include checking forms, to update records, and answering calls."
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M041",
+        "topic": "english",
+        "prompt": "Complete the sentence. The manager asked ___ the report was ready.",
+        "sources": [],
+        "explanation": "হ্যাঁ বা না উত্তর হয় এমন প্রশ্ন পরোক্ষভাবে জানাতে whether বসে।",
+        "type": "mcq",
+        "options": [
+          "whether",
+          "whose",
+          "which of",
+          "whom"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M042",
+        "topic": "english",
+        "prompt": "What does ‘carry out’ mean in ‘The team will carry out an audit’?",
+        "sources": [],
+        "explanation": "Carry out an audit অর্থ নিরীক্ষা সম্পন্ন করা।",
+        "type": "mcq",
+        "options": [
+          "postpone",
+          "perform",
+          "withdraw",
+          "record the date of"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M043",
+        "topic": "math",
+        "prompt": "৮,০০০ টাকার ওপর বার্ষিক ৭.৫% হারে দুই বছরে সরল সুদ কত?",
+        "sources": [],
+        "explanation": "৮,০০০ × ০.০৭৫ × ২ = ১,২০০ টাকা।",
+        "type": "mcq",
+        "options": [
+          "৬০০ টাকা",
+          "১,৫০০ টাকা",
+          "১,২০০ টাকা",
+          "১,২৪৫ টাকা"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M044",
+        "topic": "math",
+        "prompt": "১০,০০০ টাকায় বার্ষিক ১০% হারে দুই বছরে চক্রবৃদ্ধি সুদ কত?",
+        "sources": [],
+        "explanation": "দুই বছর পর মোট ১০,০০০ × ১.১² = ১২,১০০। আসল বাদে ২,১০০।",
+        "type": "mcq",
+        "options": [
+          "২,২০০ টাকা",
+          "২,০০০ টাকা",
+          "১,১০০ টাকা",
+          "২,১০০ টাকা"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "AD-M045",
+        "topic": "math",
+        "prompt": "১,৬০০ টাকার পণ্যে ১৫% ছাড়ের পরে ছাড়কৃত দামে ৫% কর যোগ হলে মোট কত?",
+        "sources": [],
+        "explanation": "ছাড়ে মূল্য ১,৩৬০ টাকা। তার ৫% বা ৬৮ টাকা যোগ করলে ১,৪২৮।",
+        "type": "mcq",
+        "options": [
+          "১,৪২৮ টাকা",
+          "১,৪৮০ টাকা",
+          "১,৩৬০ টাকা",
+          "১,৪৪০ টাকা"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M046",
+        "topic": "math",
+        "prompt": "৬০০ টাকায় কেনা একটি পণ্য ৬৯০ টাকায় বিক্রিতে লাভ কত শতাংশ?",
+        "sources": [],
+        "explanation": "লাভ ৯০ টাকা। ক্রয়মূল্যের তুলনায় ৯০ ÷ ৬০০ × ১০০ = ১৫%।",
+        "type": "mcq",
+        "options": [
+          "২০%",
+          "১৩%",
+          "১৫%",
+          "১২%"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M047",
+        "topic": "math",
+        "prompt": "দুটি শাখার জমার অনুপাত ৫:৭ এবং মোট জমা ৩৬ লাখ টাকা। বড় শাখার জমা কত?",
+        "sources": [],
+        "explanation": "মোট ১২ ভাগের ৭ ভাগ। ৩৬ ÷ ১২ × ৭ = ২১ লাখ।",
+        "type": "mcq",
+        "options": [
+          "১৮ লাখ",
+          "২১ লাখ",
+          "১৫ লাখ",
+          "২৪ লাখ"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M048",
+        "topic": "math",
+        "prompt": "পাঁচ সংখ্যার গড় ১৮। আরেকটি সংখ্যা ৩০ যোগ করলে নতুন গড় কত?",
+        "sources": [],
+        "explanation": "প্রথম যোগফল ৯০। নতুন গড় (৯০ + ৩০) ÷ ৬ = ২০।",
+        "type": "mcq",
+        "options": [
+          "১৮",
+          "২২",
+          "২০",
+          "২৪"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M049",
+        "topic": "math",
+        "prompt": "৩ লিটার ২০% লবণের দ্রবণের সঙ্গে ২ লিটার ১০% দ্রবণ মেশালে, আয়তন যোগ হয় ধরে নতুন ঘনত্ব কত?",
+        "sources": [],
+        "explanation": "মিশ্রণের ঘনত্ব (৩ × ২০% + ২ × ১০%) ÷ ৫ = ১৬%।",
+        "type": "mcq",
+        "options": [
+          "১৪%",
+          "১৫%",
+          "১৮%",
+          "১৬%"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "AD-M050",
+        "topic": "math",
+        "prompt": "রুবি একটি কাজ ৬ ঘণ্টায় এবং ইমরান ১২ ঘণ্টায় করেন। একসঙ্গে কাজটি করতে কত সময় লাগবে?",
+        "sources": [],
+        "explanation": "প্রতি ঘণ্টায় তাঁরা পুরো কাজের ১/৬ + ১/১২ = ১/৪ অংশ করেন।",
+        "type": "mcq",
+        "options": [
+          "৬ ঘণ্টা",
+          "৪ ঘণ্টা",
+          "৩ ঘণ্টা",
+          "৯ ঘণ্টা"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M051",
+        "topic": "math",
+        "prompt": "সমান দূরত্বে যাওয়ার গতি ৩০ ও ফেরার গতি ৬০ কিমি/ঘণ্টা। পুরো যাত্রার গড় গতি কত?",
+        "sources": [],
+        "explanation": "প্রতিদিকে ৬০ কিমি ধরলে মোট দূরত্ব ১২০ এবং সময় ৩ ঘণ্টা।",
+        "type": "mcq",
+        "options": [
+          "৩৫ কিমি/ঘণ্টা",
+          "৫০ কিমি/ঘণ্টা",
+          "৪৫ কিমি/ঘণ্টা",
+          "৪০ কিমি/ঘণ্টা"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "AD-M052",
+        "topic": "math",
+        "prompt": "3x − 7 = 2x + 8 হলে x কত?",
+        "sources": [],
+        "explanation": "দুই দিক থেকে 2x বাদ দিয়ে 7 যোগ করলে x = 15।",
+        "type": "mcq",
+        "options": [
+          "8",
+          "15",
+          "1",
+          "−15"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M053",
+        "topic": "math",
+        "prompt": "x + y = 16 ও x − y = 4 হলে y কত?",
+        "sources": [],
+        "explanation": "দুই সমীকরণ যোগ করে x = 10। তাই y = 16 − 10 = 6।",
+        "type": "mcq",
+        "options": [
+          "6",
+          "12",
+          "10",
+          "8"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M054",
+        "topic": "math",
+        "prompt": "একটি আয়তক্ষেত্রের পরিসীমা ৩৬ মিটার ও দৈর্ঘ্য ১১ মিটার। ক্ষেত্রফল কত?",
+        "sources": [],
+        "explanation": "দৈর্ঘ্য ও প্রস্থের যোগফল ১৮। প্রস্থ ৭ এবং ক্ষেত্রফল ১১ × ৭।",
+        "type": "mcq",
+        "options": [
+          "৭৭ বর্গমিটার",
+          "৬৬ বর্গমিটার",
+          "১২১ বর্গমিটার",
+          "৮৮ বর্গমিটার"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M055",
+        "topic": "math",
+        "prompt": "সমকোণী ত্রিভুজের অতিভুজ ১৩ সেমি এবং একটি লম্ব বাহু ৫ সেমি। ক্ষেত্রফল কত?",
+        "sources": [],
+        "explanation": "অপর লম্ব বাহু √(১৩² − ৫²) = ১২। ক্ষেত্রফল ৫ × ১২ ÷ ২।",
+        "type": "mcq",
+        "options": [
+          "৬০ বর্গসেমি",
+          "৩২.৫ বর্গসেমি",
+          "২৫ বর্গসেমি",
+          "৩০ বর্গসেমি"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "AD-M056",
+        "topic": "math",
+        "prompt": "একটি বৃত্তের ব্যাস ১৪ সেমি। π = ২২/৭ ধরলে ক্ষেত্রফল কত?",
+        "sources": [],
+        "explanation": "ব্যাসার্ধ ৭। ক্ষেত্রফল π × ৭² = ১৫৪।",
+        "type": "mcq",
+        "options": [
+          "৩০৮ বর্গসেমি",
+          "৬১৬ বর্গসেমি",
+          "১৫৪ বর্গসেমি",
+          "৪৪ বর্গসেমি"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M057",
+        "topic": "math",
+        "prompt": "৫, ৯, ১৩, … সমান্তর ধারার ১২তম পদ কত?",
+        "sources": [],
+        "explanation": "প্রতি ধাপে ৪ বাড়ে। প্রথম পদ থেকে ১২তম পদে ১১টি ধাপ।",
+        "type": "mcq",
+        "options": [
+          "৪৮",
+          "৫৩",
+          "৪৯",
+          "৪৫"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M058",
+        "topic": "math",
+        "prompt": "২৪ ও ৩৬-এর লঘিষ্ঠ সাধারণ গুণিতক কত?",
+        "sources": [],
+        "explanation": "মৌলিক গুণনীয়কের সর্বোচ্চ ঘাত নিয়ে ২³ × ৩² = ৭২।",
+        "type": "mcq",
+        "options": [
+          "১০৮",
+          "৭২",
+          "১২",
+          "১৪৪"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M059",
+        "topic": "math",
+        "prompt": "একটি শাখায় আমানত ৮০ লাখ থেকে ৯২ লাখ হলো। বৃদ্ধির হার কত?",
+        "sources": [],
+        "explanation": "বৃদ্ধির হার ১২ ÷ ৮০ × ১০০ = ১৫%।",
+        "type": "mcq",
+        "options": [
+          "১৫%",
+          "২০%",
+          "১৩%",
+          "১২%"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M060",
+        "topic": "math",
+        "prompt": "একটি কল ৪ ঘণ্টায় ট্যাংক ভরে, অন্যটি পূর্ণ ট্যাংক ৬ ঘণ্টায় খালি করে। একসঙ্গে খুললে খালি ট্যাংক কত সময়ে ভরবে?",
+        "sources": [],
+        "explanation": "প্রতি ঘণ্টায় ট্যাংকের ১/৪ − ১/৬ = ১/১২ অংশ ভরে।",
+        "type": "mcq",
+        "options": [
+          "২৪ ঘণ্টা",
+          "১২ ঘণ্টা",
+          "৫ ঘণ্টা",
+          "১০ ঘণ্টা"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M061",
+        "topic": "math",
+        "prompt": "একটি আয়তক্ষেত্রের দৈর্ঘ্য ২০% বাড়িয়ে প্রস্থ ১০% কমালে ক্ষেত্রফল কীভাবে বদলাবে?",
+        "sources": [],
+        "explanation": "নতুন ক্ষেত্রফল পুরোনোর ১.২০ × ০.৯০ = ১.০৮ গুণ।",
+        "type": "mcq",
+        "options": [
+          "৮% কমবে",
+          "৮% বাড়বে",
+          "১০% বাড়বে",
+          "২% কমবে"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M062",
+        "topic": "math",
+        "prompt": "৯০ লিটার মিশ্রণে দুধ ও পানির অনুপাত ৭:২। কত লিটার পানি যোগ করলে অনুপাত ৭:৫ হবে?",
+        "sources": [],
+        "explanation": "দুধ ৭০ ও পানি ২০ লিটার। নতুন অনুপাতে পানি ৫০ লিটার দরকার।",
+        "type": "mcq",
+        "options": [
+          "২৫ লিটার",
+          "৩০ লিটার",
+          "২০ লিটার",
+          "৫০ লিটার"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M063",
+        "topic": "math",
+        "prompt": "দুটি সংখ্যার গড় ২৪ এবং পার্থক্য ৮। বড় সংখ্যাটি কত?",
+        "sources": [],
+        "explanation": "বড় সংখ্যাটি গড় থেকে পার্থক্যের অর্ধেক বা ৪ বেশি।",
+        "type": "mcq",
+        "options": [
+          "২৬",
+          "৩২",
+          "২০",
+          "২৮"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "AD-M064",
+        "topic": "banking",
+        "prompt": "বাংলাদেশে মুদ্রানীতি প্রণয়ন ও বাস্তবায়নের প্রধান দায়িত্ব কোন প্রতিষ্ঠানের?",
+        "sources": [],
+        "explanation": "কেন্দ্রীয় ব্যাংক হিসেবে বাংলাদেশ ব্যাংক মুদ্রানীতির দায়িত্ব পালন করে।",
+        "type": "mcq",
+        "options": [
+          "বাংলাদেশ ব্যাংক",
+          "বাংলাদেশ সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশন",
+          "বাংলাদেশ পরিসংখ্যান ব্যুরো",
+          "জাতীয় রাজস্ব বোর্ড"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M065",
+        "topic": "banking",
+        "prompt": "মূল্যস্ফীতির সবচেয়ে কাছের সংজ্ঞা কোনটি?",
+        "sources": [],
+        "explanation": "মূল্যস্ফীতি সামগ্রিক মূল্যস্তরকে বোঝায়।",
+        "type": "mcq",
+        "options": [
+          "সময়ের সঙ্গে পণ্য ও সেবার সাধারণ মূল্যস্তরের বৃদ্ধি",
+          "একটি নির্দিষ্ট পণ্যের মূল্য বৃদ্ধি",
+          "মোট রপ্তানি কমে যাওয়া",
+          "জাতীয় আয় কমে যাওয়া"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M066",
+        "topic": "banking",
+        "prompt": "নীতি সুদহার বাড়লে অন্য শর্ত একই থাকলে ঋণগ্রহীতার ওপর সাধারণত কী চাপ পড়ে?",
+        "sources": [],
+        "explanation": "নীতি সুদহার বাড়লে অর্থায়নের খরচের মাধ্যমে ঋণের হার বাড়ার চাপ তৈরি হয়।",
+        "type": "mcq",
+        "options": [
+          "ঋণের মেয়াদ বাধ্যতামূলকভাবে দ্বিগুণ",
+          "সব ঋণের মূলধন মওকুফ",
+          "নতুন ঋণের ব্যয় কমার চাপ",
+          "নতুন ঋণের ব্যয় বাড়ার চাপ"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "AD-M067",
+        "topic": "banking",
+        "prompt": "প্রবাসী কর্মীর বিদেশে উপার্জিত অর্থ দেশে পাঠানোকে কী বলে?",
+        "sources": [],
+        "explanation": "প্রবাসীরা নিজ দেশে অর্থ পাঠালে তা প্রবাসী আয় হিসেবে পরিচিত।",
+        "type": "mcq",
+        "options": [
+          "শুল্ক",
+          "প্রবাসী আয় বা রেমিট্যান্স",
+          "প্রত্যক্ষ কর",
+          "মূলধনী ক্ষতি"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M068",
+        "topic": "banking",
+        "prompt": "ব্যাংকের হিসাবের দৃষ্টিতে গ্রাহকের আমানত সাধারণত কী?",
+        "sources": [],
+        "explanation": "আমানতের শর্ত অনুযায়ী গ্রাহককে টাকা ফেরত দেওয়ার দায় ব্যাংকের থাকে।",
+        "type": "mcq",
+        "options": [
+          "সুদ আয়",
+          "স্থায়ী সম্পদ",
+          "শেয়ার মূলধন",
+          "দায়"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "AD-M069",
+        "topic": "banking",
+        "prompt": "ব্যাংকের দেওয়া ঋণের বকেয়া আসল সাধারণত কী হিসেবে দেখানো হয়?",
+        "sources": [],
+        "explanation": "ঋণগ্রহীতার কাছ থেকে টাকা ফেরত পাওয়ার দাবি ব্যাংকের সম্পদ।",
+        "type": "mcq",
+        "options": [
+          "আমানত দায়",
+          "পরিচালন ব্যয়",
+          "শেয়ার মূলধন",
+          "সম্পদ"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "AD-M070",
+        "topic": "banking",
+        "prompt": "ব্যাংকিংয়ে তারল্য বলতে মূলত কী বোঝায়?",
+        "sources": [],
+        "explanation": "পর্যাপ্ত নগদ বা দ্রুত নগদ করা যায় এমন সম্পদ থাকলে তাৎক্ষণিক দায় মেটানো যায়।",
+        "type": "mcq",
+        "options": [
+          "দীর্ঘমেয়াদি ঋণের মেয়াদ",
+          "সময়মতো নগদ পরিশোধের সামর্থ্য",
+          "বার্ষিক মুনাফার হার",
+          "মোট কর্মীর সংখ্যা"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M071",
+        "topic": "banking",
+        "prompt": "KYC-এর মূল উদ্দেশ্য কী?",
+        "sources": [],
+        "explanation": "Know Your Customer প্রক্রিয়ায় গ্রাহকের পরিচয় ও প্রাসঙ্গিক তথ্য যাচাই করা হয়।",
+        "type": "mcq",
+        "options": [
+          "নগদ নোট মুদ্রণ",
+          "আমানতের সুদ নির্ধারণ",
+          "শাখার ভাড়া নির্ধারণ",
+          "গ্রাহকের পরিচয় জেনে যাচাই করা"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "AD-M072",
+        "topic": "banking",
+        "prompt": "RTGS ব্যবস্থায় সাধারণত লেনদেন কীভাবে নিষ্পত্তি হয়?",
+        "sources": [],
+        "explanation": "Real-Time Gross Settlement-এ প্রতিটি স্থানান্তর তার সম্পূর্ণ পরিমাণে আলাদা করে নিষ্পত্তি হয়।",
+        "type": "mcq",
+        "options": [
+          "কেবল কাগজের চেক বদল করে",
+          "প্রতিটি লেনদেন আলাদা করে বাস্তব সময়ে",
+          "দিনের শেষে শুধু নিট পার্থক্য দিয়ে",
+          "মাসের শেষে একত্র করে"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M073",
+        "topic": "banking",
+        "prompt": "ঋণের বিপরীতে বন্ধক রাখার প্রধান উদ্দেশ্য কী?",
+        "sources": [],
+        "explanation": "ঋণ পরিশোধ না হলে চুক্তি ও আইন অনুযায়ী বন্ধকী সম্পদ থেকে পাওনা আদায়ের সুযোগ থাকে।",
+        "type": "mcq",
+        "options": [
+          "আমানতের মেয়াদ বাড়ানো",
+          "ঋণের কিস্তি স্বয়ংক্রিয়ভাবে পরিশোধ করা",
+          "কেন্দ্রীয় ব্যাংকের নীতি হার বদলানো",
+          "খেলাপ হলে ঋণ আদায়ে নিরাপত্তা দেওয়া"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "AD-M074",
+        "topic": "banking",
+        "prompt": "১ মার্কিন ডলারের দাম ১১০ টাকা থেকে ১২০ টাকা হলো। ডলারের বিপরীতে টাকার কী পরিবর্তন হয়েছে?",
+        "sources": [],
+        "explanation": "এক ডলার কিনতে বেশি টাকা লাগছে, তাই ডলারের তুলনায় টাকার মূল্য কমেছে।",
+        "type": "mcq",
+        "options": [
+          "টাকার মূল্য একই থেকেছে",
+          "টাকার মূল্য বেড়েছে",
+          "টাকার অবমূল্যায়ন হয়েছে",
+          "দুই মুদ্রার মান সমান হয়েছে"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M075",
+        "topic": "reasoning",
+        "prompt": "ধারার পরের সংখ্যা কত? ২, ৫, ১০, ১৭, ২৬, …",
+        "sources": [],
+        "explanation": "পার্থক্য ৩, ৫, ৭ ও ৯। পরের পার্থক্য ১১।",
+        "type": "mcq",
+        "options": [
+          "৩৫",
+          "৩৭",
+          "৩৯",
+          "৪১"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M076",
+        "topic": "reasoning",
+        "prompt": "ধারার পরের জোড়া কোনটি? AZ, BY, CX, DW, …",
+        "sources": [],
+        "explanation": "প্রথম অক্ষর এগোয়, দ্বিতীয়টি পিছোয়।",
+        "type": "mcq",
+        "options": [
+          "EV",
+          "EU",
+          "EX",
+          "FV"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M077",
+        "topic": "reasoning",
+        "prompt": "সব ক্যাশিয়ার কর্মী এবং কোনো কর্মী বহিরাগত নন। কোন সিদ্ধান্তটি নিশ্চিত?",
+        "sources": [],
+        "explanation": "ক্যাশিয়াররা কর্মীদের অন্তর্ভুক্ত। কর্মী ও বহিরাগত দলের কোনো মিল নেই।",
+        "type": "mcq",
+        "options": [
+          "কিছু ক্যাশিয়ার বহিরাগত।",
+          "কোনো ক্যাশিয়ার বহিরাগত নন।",
+          "সব বহিরাগত কর্মী।",
+          "সব কর্মী ক্যাশিয়ার।"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M078",
+        "topic": "reasoning",
+        "prompt": "ফাইল জমা পড়লে রসিদ তৈরি হয়। একটি ফাইলের রসিদ তৈরি হয়নি। প্রদত্ত নিয়ম মেনে কোনটি নিশ্চিত?",
+        "sources": [],
+        "explanation": "জমা হলে রসিদ হতো। রসিদ না থাকায় নিয়ম অনুযায়ী জমা হয়নি।",
+        "type": "mcq",
+        "options": [
+          "ফাইলটি অবশ্যই হারিয়েছে।",
+          "ফাইলটি জমা পড়েনি।",
+          "ফাইলটি জমা পড়েছে।",
+          "ফাইলটি অনুমোদিত।"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M079",
+        "topic": "reasoning",
+        "prompt": "রিমার পর করিম, করিমের পর তুলি, আর তুলির পর জসিম বসেছেন। এই চারজনের মধ্যে তৃতীয় কে?",
+        "sources": [],
+        "explanation": "শর্তে ক্রম রিমা, করিম, তুলি, জসিম।",
+        "type": "mcq",
+        "options": [
+          "রিমা",
+          "করিম",
+          "তুলি",
+          "জসিম"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M080",
+        "topic": "reasoning",
+        "prompt": "১৮ জনের লাইনে সাবা সামনে থেকে সপ্তম। পেছন থেকে তাঁর অবস্থান কততম?",
+        "sources": [],
+        "explanation": "অবস্থান ১৮ − ৭ + ১ = ১২। সাবাকে উভয় দিকের গণনায় ধরা হয়।",
+        "type": "mcq",
+        "options": [
+          "১৩তম",
+          "১০ম",
+          "১২তম",
+          "১১তম"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M081",
+        "topic": "reasoning",
+        "prompt": "উত্তর দিকে ৪ কিমি, পূর্ব দিকে ৩ কিমি, তারপর দক্ষিণ দিকে ৪ কিমি গেলে শুরুর জায়গা থেকে কোন দিকে থাকবেন?",
+        "sources": [],
+        "explanation": "উত্তর ও দক্ষিণের পথ সমান। শুধু ৩ কিমি পূর্ব দিকে সরেছেন।",
+        "type": "mcq",
+        "options": [
+          "পশ্চিম",
+          "দক্ষিণ",
+          "পূর্ব",
+          "উত্তর"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M082",
+        "topic": "reasoning",
+        "prompt": "আজ মঙ্গলবার হলে ১৭ দিন পর কী বার?",
+        "sources": [],
+        "explanation": "১৭ দিনের মধ্যে দুই পূর্ণ সপ্তাহ বাদে থাকে ৩ দিন।",
+        "type": "mcq",
+        "options": [
+          "শনিবার",
+          "বৃহস্পতিবার",
+          "শুক্রবার",
+          "রবিবার"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M083",
+        "topic": "reasoning",
+        "prompt": "৪০ জনের মধ্যে ২৪ জন বাংলা ও ১৮ জন ইংরেজি অনুশীলন করেন। দুই বিষয়ই করেন ১০ জন। অন্তত একটি করেন কতজন?",
+        "sources": [],
+        "explanation": "দুই দলের যোগফলে একই ১০ জন দুবার এসেছে। ২৪ + ১৮ − ১০ = ৩২।",
+        "type": "mcq",
+        "options": [
+          "৩২ জন",
+          "২২ জন",
+          "৩০ জন",
+          "৪২ জন"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M084",
+        "topic": "reasoning",
+        "prompt": "টেবিলে তিনটি শাখার লক্ষ্যমাত্রা ও অর্জন যথাক্রমে ক ৮০ ও ৭২, খ ৫০ ও ৪৮, গ ১০০ ও ৯১। লক্ষ্যমাত্রার সবচেয়ে বেশি শতাংশ অর্জন করেছে কে?",
+        "sources": [],
+        "explanation": "ক ৯০%, খ ৯৬% এবং গ ৯১% অর্জন করেছে।",
+        "type": "mcq",
+        "options": [
+          "খ",
+          "ক ও গ সমান",
+          "গ",
+          "ক"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M085",
+        "topic": "reasoning",
+        "prompt": "শাখা ক-এর এপ্রিল ও মে মাসে আবেদন ৪০ ও ৬০। শাখা খ-এর ৮০ ও ১০০। কোনটির শতকরা বৃদ্ধি বেশি?",
+        "sources": [],
+        "explanation": "উভয় শাখায় ২০টি বাড়লেও শুরুর সংখ্যা ভিন্ন। ক-তে ৫০%, খ-তে ২৫%।",
+        "type": "mcq",
+        "options": [
+          "দুই শাখায় সমান",
+          "খ",
+          "ক",
+          "হিসাব করা যায় না"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M086",
+        "topic": "reasoning",
+        "prompt": "বাক্সে ৩টি লাল, ৫টি নীল ও ২টি সাদা বল আছে। এলোমেলো একটি বল তুললে নীল না হওয়ার সম্ভাবনা কত?",
+        "sources": [],
+        "explanation": "নীল ছাড়া ৫টি বল আছে, মোট ১০টি। সম্ভাবনা ৫/১০।",
+        "type": "mcq",
+        "options": [
+          "৩/১০",
+          "৩/৫",
+          "১/২",
+          "১/৫"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M087",
+        "topic": "reasoning",
+        "prompt": "তিন দিনে যথাক্রমে ২৪, ৩০ ও ২৭টি হিসাব খোলা হয়েছে। দৈনিক গড় ২৮ করতে চতুর্থ দিনে কয়টি দরকার?",
+        "sources": [],
+        "explanation": "লক্ষ্য মোট ৪ × ২৮ = ১১২। প্রথম তিন দিনে ৮১টি হয়েছে।",
+        "type": "mcq",
+        "options": [
+          "৩১টি",
+          "৩৩টি",
+          "২৮টি",
+          "২৯টি"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M088",
+        "topic": "reasoning",
+        "prompt": "ঠিক একটি দিন বেছে নিতে হবে। নিলয় সোমবার বা বুধবার পারেন। রূপা বুধবার বা বৃহস্পতিবার পারেন। দুজনের জন্য কোন দিনটি সম্ভব?",
+        "sources": [],
+        "explanation": "দুটি তালিকায় শুধু বুধবার আছে।",
+        "type": "mcq",
+        "options": [
+          "বৃহস্পতিবার",
+          "মঙ্গলবার",
+          "সোমবার",
+          "বুধবার"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "AD-M089",
+        "topic": "reasoning",
+        "prompt": "ক খ-এর চেয়ে লম্বা। গ ক-এর চেয়ে লম্বা। ঘ খ-এর চেয়ে খাটো। সবচেয়ে লম্বা কে?",
+        "sources": [],
+        "explanation": "উচ্চতার ক্রম গ, ক, খ, ঘ।",
+        "type": "mcq",
+        "options": [
+          "খ",
+          "ঘ",
+          "ক",
+          "গ"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "AD-M090",
+        "topic": "reasoning",
+        "prompt": "প্রতিটি ইংরেজি অক্ষরকে বর্ণমালার পরের অক্ষরে বদলে BANK থেকে CBOL হয়। CASH কী হবে?",
+        "sources": [],
+        "explanation": "C, A, S ও H-এর পরের অক্ষর যথাক্রমে D, B, T ও I।",
+        "type": "mcq",
+        "options": [
+          "DBTI",
+          "ECTI",
+          "DBTH",
+          "CBRG"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M091",
+        "topic": "reasoning",
+        "prompt": "৫০টি আবেদনের মধ্যে ৩৫টি সম্পূর্ণ। সম্পূর্ণগুলোর ২৮টি অনুমোদিত। সম্পূর্ণ আবেদনগুলোর মধ্যে অনুমোদনের হার কত?",
+        "sources": [],
+        "explanation": "শুধু সম্পূর্ণ আবেদন বিবেচনায় হর ৩৫। ২৮ ÷ ৩৫ = ৮০%।",
+        "type": "mcq",
+        "options": [
+          "৮০%",
+          "৭৫%",
+          "৭০%",
+          "৫৬%"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M092",
+        "topic": "reasoning",
+        "prompt": "একটি শাখা সকাল ৯টায় খোলে। এরপর প্রতি ২৫ মিনিটে একটি টোকেন ব্যাচ ছাড়ে, প্রথম ব্যাচ ৯টা ২৫-এ। চতুর্থ ব্যাচ কখন?",
+        "sources": [],
+        "explanation": "৯টার পর ৪ × ২৫ = ১০০ মিনিট যোগ করতে হবে।",
+        "type": "mcq",
+        "options": [
+          "১০টা ১৫",
+          "১০টা ৫০",
+          "১১টা",
+          "১০টা ৪০"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "AD-M093",
+        "topic": "reasoning",
+        "prompt": "সকালে প্রশিক্ষণ হলে হল খোলা থাকে। মঙ্গলবার হল খোলা ছিল। কোনটি নিশ্চিত?",
+        "sources": [],
+        "explanation": "হল অন্য কারণেও খোলা থাকতে পারে, তাই প্রশিক্ষণ সম্পর্কে নিশ্চিত হওয়া যায় না।",
+        "type": "mcq",
+        "options": [
+          "প্রশিক্ষণ হয়নি।",
+          "হল খোলা ছিল।",
+          "প্রশিক্ষণ বিকেলে হয়েছিল।",
+          "সকালে প্রশিক্ষণ হয়েছিল।"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M094",
+        "topic": "reasoning",
+        "prompt": "১২, ১৮, ২৭, ?, ৫৪ ধারায় ব্যবধান প্রতিবার ৩ করে বাড়লে অনুপস্থিত পদ কত?",
+        "sources": [],
+        "explanation": "প্রথম দুই ব্যবধান ৬ ও ৯। এরপর ১২ ও ১৫ যোগ করলে ৩৯ ও ৫৪ পাওয়া যায়।",
+        "type": "mcq",
+        "options": [
+          "৪২",
+          "৩৬",
+          "৪০",
+          "৩৯"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "AD-M095",
+        "topic": "reasoning",
+        "prompt": "কেবল অনুমোদিত কর্মীরা ভল্টে প্রবেশ করতে পারেন। রায়হান ভল্টে প্রবেশ করেছেন। নিয়ম মানা হয়েছে ধরে কী বলা যায়?",
+        "sources": [],
+        "explanation": "অনুমোদন প্রবেশের প্রয়োজনীয় শর্ত। প্রবেশের তথ্য থেকে শর্ত পূরণ হয়েছে বোঝা যায়।",
+        "type": "mcq",
+        "options": [
+          "রায়হান অনুমোদন দিয়েছেন।",
+          "রায়হান অনুমোদিত কর্মী।",
+          "রায়হান ভল্টের একমাত্র ব্যবহারকারী।",
+          "অনুমোদিত সবাই ভল্টে প্রবেশ করেছেন।"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M096",
+        "topic": "ict",
+        "prompt": "বিদ্যুৎ চলে গেলে সাধারণত কোন মেমোরির বর্তমান ডেটা হারায়?",
+        "sources": [],
+        "explanation": "RAM অস্থায়ী মেমোরি এবং ডেটা ধরে রাখতে বিদ্যুৎ লাগে।",
+        "type": "mcq",
+        "options": [
+          "SSD",
+          "হার্ডডিস্ক",
+          "RAM",
+          "ইউএসবি ফ্ল্যাশ ড্রাইভ"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M097",
+        "topic": "ict",
+        "prompt": "কোনটি অপারেটিং সিস্টেমের উদাহরণ?",
+        "sources": [],
+        "explanation": "Ubuntu কম্পিউটারের হার্ডওয়্যার ও সফটওয়্যারের কার্যক্রম পরিচালনা করে।",
+        "type": "mcq",
+        "options": [
+          "Firefox",
+          "Excel",
+          "Ubuntu",
+          "PDF"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M098",
+        "topic": "ict",
+        "prompt": "স্প্রেডশিটে B2 থেকে B6 পর্যন্ত সংখ্যার যোগফলের সূত্র কোনটি?",
+        "sources": [],
+        "explanation": "কোলন দিয়ে B2 থেকে B6 পর্যন্ত ধারাবাহিক সেল বোঝানো হয়েছে।",
+        "type": "mcq",
+        "options": [
+          "=SUM(B2:B6)",
+          "=AVERAGE(B2:B6)",
+          "=SUM(B2,B6)",
+          "=COUNT(B2:B6)"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M099",
+        "topic": "ict",
+        "prompt": "স্প্রেডশিটে সূত্র কপি করলেও সারি ও কলাম দুটিই স্থির রাখতে কোন ঠিকানা লিখবেন?",
+        "sources": [],
+        "explanation": "ডলার চিহ্ন C কলাম ও ৩ নম্বর সারি দুটিই স্থির করে।",
+        "type": "mcq",
+        "options": [
+          "C$3",
+          "$C$3",
+          "C3",
+          "$C3"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M100",
+        "topic": "ict",
+        "prompt": "টেবিলে শুধু ‘অনুমোদিত’ সারিগুলো সাময়িকভাবে দেখতে কোন সুবিধা ব্যবহার করবেন?",
+        "sources": [],
+        "explanation": "Filter শর্ত না মেলা সারিগুলো সাময়িকভাবে আড়াল করে।",
+        "type": "mcq",
+        "options": [
+          "Wrap Text",
+          "Sort",
+          "Filter",
+          "Merge"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M101",
+        "topic": "ict",
+        "prompt": "ই-মেইলে একাধিক প্রাপকের ঠিকানা একে অপরের কাছ থেকে লুকাতে কোন ঘর ব্যবহার করবেন?",
+        "sources": [],
+        "explanation": "Bcc তালিকায় থাকা ঠিকানা অন্য প্রাপকরা সাধারণত দেখতে পান না।",
+        "type": "mcq",
+        "options": [
+          "Reply-To",
+          "Bcc",
+          "Subject",
+          "Cc"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-M102",
+        "topic": "ict",
+        "prompt": "ওয়েবসাইটের নাম থেকে সংশ্লিষ্ট আইপি ঠিকানা খুঁজতে কোন ব্যবস্থা ব্যবহৃত হয়?",
+        "sources": [],
+        "explanation": "Domain Name System ওয়েবসাইটের নামের সঙ্গে সংশ্লিষ্ট নেটওয়ার্ক ঠিকানা খুঁজতে সাহায্য করে।",
+        "type": "mcq",
+        "options": [
+          "USB",
+          "SMTP",
+          "DNS",
+          "HDMI"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M103",
+        "topic": "ict",
+        "prompt": "মূল কপি নষ্ট হলে ফাইল ফিরিয়ে আনার জন্য আগে থেকে কী রাখা হয়?",
+        "sources": [],
+        "explanation": "ব্যাকআপ হলো তথ্যের আলাদা কপি, যেখান থেকে মূল তথ্য ফেরানো যায়।",
+        "type": "mcq",
+        "options": [
+          "ফাইলের শর্টকাট",
+          "উইন্ডোর স্ক্রিনশট",
+          "শুধু নতুন ফাইলের নাম",
+          "আলাদা ব্যাকআপ"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "AD-M104",
+        "topic": "ict",
+        "prompt": "অচেনা ই-মেইলে ব্যাংক পরিচয়ে পাসওয়ার্ড চেয়ে লিংক এলে কী করবেন?",
+        "sources": [],
+        "explanation": "পরিচিত ঠিকানা বা নম্বরে স্বাধীনভাবে যাচাই করলে ভুয়া লিংকে তথ্য দেওয়ার ঝুঁকি কমে।",
+        "type": "mcq",
+        "options": [
+          "ব্রাউজারে নিজে ব্যাংকের পরিচিত ঠিকানা খুলে বা ব্যাংকের পরিচিত নম্বরে যাচাই করবেন",
+          "লিংক খুলে পাসওয়ার্ড দিয়ে যাচাই করবেন",
+          "ই-মেইলে পাসওয়ার্ড পাঠাবেন",
+          "ই-মেইলটি অন্য গ্রাহকদের পাঠাবেন"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AD-M105",
+        "topic": "ict",
+        "prompt": "সাধারণভাবে CSV ফাইলে কী রাখা হয়?",
+        "sources": [],
+        "explanation": "CSV সারি ও ক্ষেত্রের টেক্সট সংরক্ষণ করে। অনেক ক্ষেত্রে কমা দিয়ে ক্ষেত্র আলাদা করা হয়।",
+        "type": "mcq",
+        "options": [
+          "ছবির পিক্সেল",
+          "অডিও নমুনা",
+          "বিভাজক দিয়ে আলাদা করা সারি ও কলামের টেক্সট",
+          "কম্পিউটার চালুর ফার্মওয়্যার"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AD-M106",
+        "topic": "ict",
+        "prompt": "অ্যাকাউন্টে অতিরিক্ত যাচাইয়ের উদাহরণ কোনটি?",
+        "sources": [],
+        "explanation": "নিবন্ধিত ফোনের কোড পাসওয়ার্ডের বাইরে আরেকটি যাচাইয়ের উপাদান।",
+        "type": "mcq",
+        "options": [
+          "পাসওয়ার্ডের পাশে ব্যবহারকারীর নাম লেখা",
+          "পাসওয়ার্ডের পাশাপাশি নিবন্ধিত ফোনের অ্যাপে তৈরি একবারের কোড",
+          "দুটি ট্যাবে লগইন করা",
+          "একই পাসওয়ার্ড দুবার টাইপ করা"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AD-W001",
+        "topic": "bangla",
+        "prompt": "ডিজিটাল আর্থিক সেবায় গ্রাহক সুরক্ষা নিয়ে ১৫০ শব্দের বিশ্লেষণ লিখুন।",
+        "sources": [],
+        "explanation": "প্রথম অনুচ্ছেদে ডিজিটাল সেবায় সময় ও খরচ কমার সুযোগ দেখান। এরপর ভুয়া ফোনকল, ভুল নম্বরে টাকা পাঠানো এবং অভিযোগ নিষ্পত্তির উদাহরণ দিন। উপসংহারে সহজ অভিযোগ পদ্ধতি, সতর্কবার্তা ও আর্থিক শিক্ষার ভূমিকা লিখুন।",
+        "type": "written"
+      },
+      {
+        "id": "AD-W002",
+        "topic": "bangla",
+        "prompt": "বাক্য দুটি প্রমিত করুন। (ক) সভায় সকল সদস্যগুলো উপস্থিত ছিলেন। (খ) তিনি আমার থেকে বয়সে বড়তর।",
+        "sources": [],
+        "explanation": "(ক) সভায় সব সদস্য উপস্থিত ছিলেন। ‘সব’ দিয়েই বহুত্ব বোঝানো হয়েছে। (খ) তিনি আমার চেয়ে বয়সে বড়। ‘চেয়ে’ তুলনা বোঝাচ্ছে।",
+        "type": "written"
+      },
+      {
+        "id": "AD-W003",
+        "topic": "english",
+        "prompt": "Translate into English. সময়মতো ঋণ পরিশোধ করলে গ্রাহকের ঋণ ইতিহাস ভালো থাকে। ব্যাংকের উচিত গ্রাহককে কিস্তির তারিখ আগে জানানো।",
+        "sources": [],
+        "explanation": "Repaying loans on time helps customers maintain a good credit history. Banks should inform customers of their installment due dates in advance.",
+        "type": "written"
+      },
+      {
+        "id": "AD-W004",
+        "topic": "english",
+        "prompt": "In about 150 words, explain how digital payments can help small businesses. Include one challenge.",
+        "sources": [],
+        "explanation": "Start with lower cash-handling costs or faster settlement. Explain how payment records help a shop track sales. Discuss a challenge such as transaction fees or unreliable connectivity, then give one practical response.",
+        "type": "written"
+      },
+      {
+        "id": "AD-W005",
+        "topic": "english",
+        "prompt": "Rewrite in the passive. ‘The bank will notify the applicants by Monday.’ Then correct the error in ‘Each of the files have a reference number.’",
+        "sources": [],
+        "explanation": "The applicants will be notified by the bank by Monday. Each of the files has a reference number. The subject each is singular.",
+        "type": "written"
+      },
+      {
+        "id": "AD-W006",
+        "topic": "math",
+        "prompt": "৫০,০০০ টাকার ৬০% বার্ষিক ৮% এবং বাকি অংশ ৬% সরল সুদে রাখা হলো। ১৮ মাসে মোট সুদ এবং কার্যকর বার্ষিক হার বের করুন।",
+        "sources": [],
+        "explanation": "৩০,০০০ × ০.০৮ × ১.৫ = ৩,৬০০। ২০,০০০ × ০.০৬ × ১.৫ = ১,৮০০। মোট সুদ ৫,৪০০ টাকা। এক বছরের সুদ ৩,৬০০ টাকা, যা ৫০,০০০ টাকার ৭.২%।",
+        "type": "written"
+      },
+      {
+        "id": "AD-W007",
+        "topic": "reasoning",
+        "prompt": "জানুয়ারিতে শাখা ক-তে ১০০টির মধ্যে ৭০টি এবং শাখা খ-তে ৬০টির মধ্যে ৪৮টি আবেদন অনুমোদিত। কোন শাখার অনুমোদন হার বেশি? দুই শাখার অনুমোদনের হারের সরল গড় করলে কি সম্মিলিত হার পাওয়া যাবে?",
+        "sources": [],
+        "explanation": "ক-এর হার ৭০% এবং খ-এর ৮০%। তাই খ-এর হার বেশি। সম্মিলিত হার (৭০ + ৪৮) ÷ (১০০ + ৬০) = ৭৩.৭৫%। প্রতিটি শাখার আবেদনসংখ্যা আলাদা, তাই সমান ওজন দিয়ে গড় করলে সম্মিলিত হার পাওয়া যায় না।",
+        "type": "written"
+      },
+      {
+        "id": "AD-W008",
+        "topic": "reasoning",
+        "prompt": "একটি শাখায় কাগজের ফর্ম বন্ধ করে শুধু অনলাইন আবেদন চালুর প্রস্তাব দেওয়া হয়েছে। পক্ষে ও বিপক্ষে যুক্তি দিয়ে সিদ্ধান্ত লিখুন।",
+        "sources": [],
+        "explanation": "পক্ষে দ্রুত যাচাই, সহজে আবেদন খুঁজে পাওয়া ও কম কাগজের খরচ দেখান। বিপক্ষে ইন্টারনেট বা ডিজিটাল দক্ষতায় সীমাবদ্ধতা লিখুন। উদাহরণ হিসেবে সহায়তা ডেস্ক বা কিছুদিন দুই পদ্ধতি চালু রেখে আবেদন সম্পন্নের হার মাপার প্রস্তাব দিন।",
+        "type": "written"
+      },
+      {
+        "id": "AD-W009",
+        "topic": "banking",
+        "prompt": "কেন্দ্রীয় ব্যাংক ও বাণিজ্যিক ব্যাংকের দুটি করে কাজ লিখুন। মুদ্রানীতির সুদহার কীভাবে ঋণগ্রহীতাকে প্রভাবিত করতে পারে?",
+        "sources": [],
+        "explanation": "কেন্দ্রীয় ব্যাংক মুদ্রানীতি বাস্তবায়ন ও ব্যাংক তদারকি করে। বাণিজ্যিক ব্যাংক আমানত গ্রহণ ও ঋণ দেয়। নীতি সুদহার বাড়লে ব্যাংকের অর্থায়নের ব্যয় বাড়তে পারে এবং নতুন ঋণের সুদেও তার প্রভাব পড়তে পারে।",
+        "type": "written"
+      },
+      {
+        "id": "AD-W010",
+        "topic": "gk",
+        "prompt": "বাংলাদেশের সংবিধানের প্রস্তাবনায় উল্লিখিত চার রাষ্ট্রীয় আদর্শ লিখুন। জাতিসংঘ প্রতিষ্ঠার সাল এবং একটি প্রধান উদ্দেশ্য লিখুন।",
+        "sources": [],
+        "explanation": "জাতীয়তাবাদ, সমাজতন্ত্র, গণতন্ত্র ও ধর্মনিরপেক্ষতা। জাতিসংঘ প্রতিষ্ঠিত হয় ১৯৪৫ সালে। আন্তর্জাতিক শান্তি ও নিরাপত্তা রক্ষা এর একটি প্রধান উদ্দেশ্য।",
+        "type": "written"
+      }
+    ]
   }
 ];
 window.GOVT_EXAM_GUIDES = [
@@ -4504,14 +6410,53 @@ window.GOVT_EXAM_GUIDES = [
             "মৌলিক আইসিটি",
             10
           ]
-        ]
+        ],
+        "penalty": 0.25
       },
       {
         "name": "লিখিত",
         "marks": 200,
         "minutes": 120,
         "date": "৭ আগস্ট ২০২৬",
-        "note": "বাংলা ও ইংরেজিতে নির্দিষ্ট বিষয়ে বিশ্লেষণধর্মী লেখা, গণিত, অনুবাদ, ভাষার প্রয়োগ, সাধারণ জ্ঞান, যুক্তি ও ব্যাংকিং।"
+        "note": "বাংলা ও ইংরেজিতে সাম্প্রতিক বাংলাদেশ বা আন্তর্জাতিক বিষয় নিয়ে লিখতে হয়। ব্যাকরণ ও ভাষার দক্ষতায় বানান, বাক্যশুদ্ধি, কারক, সমাস, কর্তা–ক্রিয়ার মিল ও বাক্য পরিবর্তন অনুশীলন করুন।",
+        "subjects": [
+          [
+            "সাম্প্রতিক বিষয়ে ইংরেজিতে বিশ্লেষণধর্মী লেখা",
+            30
+          ],
+          [
+            "সাম্প্রতিক বিষয়ে বাংলায় বিশ্লেষণধর্মী লেখা",
+            30
+          ],
+          [
+            "সাধারণ জ্ঞান",
+            10
+          ],
+          [
+            "গণিত (এসএসসি পর্যায়)",
+            30
+          ],
+          [
+            "বাংলা থেকে ইংরেজি অনুবাদ",
+            20
+          ],
+          [
+            "বিশ্লেষণী যুক্তি, সমালোচনামূলক চিন্তা ও যুক্তিভিত্তিক লেখা",
+            40
+          ],
+          [
+            "বাংলা ব্যাকরণ",
+            10
+          ],
+          [
+            "ইংরেজি ভাষার দক্ষতা",
+            20
+          ],
+          [
+            "আর্থিক ও ব্যাংকিং জ্ঞান",
+            10
+          ]
+        ]
       },
       {
         "name": "মৌখিক",
@@ -4528,7 +6473,7 @@ window.GOVT_EXAM_GUIDES = [
       [
         "ব্যাংকিং ও লিখিত বিশ্লেষণ",
         "মূল্যস্ফীতি, মুদ্রানীতি ও রেমিট্যান্স। একটি তথ্য, যুক্তি ও সিদ্ধান্ত দিয়ে বাংলা এবং ইংরেজিতে অনুচ্ছেদ লিখুন।",
-        "https://www.bb.org.bd/"
+        "https://www.bb.org.bd/en/index.php/financialsystems/regulator"
       ]
     ],
     "example": [
@@ -4538,6 +6483,14 @@ window.GOVT_EXAM_GUIDES = [
     ],
     "sources": [
       [
+        "বাংলাদেশ ব্যাংক · সিলেবাস বিজ্ঞপ্তি ৩৮/২০২৬",
+        "https://erecruitment.bb.org.bd/career/20260504_bb_38.pdf"
+      ],
+      [
+        "সিলেবাস বিজ্ঞপ্তির প্রকাশিত বিবরণ · Jobs Test bd",
+        "https://jobstestbd.com/bb-ad-exam-syllabus-2026/"
+      ],
+      [
         "বাংলাদেশ ব্যাংকের নিয়োগ পোর্টাল",
         "https://erecruitment.bb.org.bd/"
       ],
@@ -4546,17 +6499,54 @@ window.GOVT_EXAM_GUIDES = [
         "https://biddabari.com/daily-content-download-pdf/eyJpdiI6IitqdUVqdDhxMEp3UGxjRmlQckJWckE9PSIsInZhbHVlIjoiidmM0RmhPMFFEZFl3UURQSDF1eG40dz09IiwibWFjIjoiZDEzMzdhNzcxZDRkOGQwMzMyY2JmYjI5Zjc2NTI2NWEwN2I5MGRmNzZlYzY4ZDQzNDA2ZTk3NzYyNmY0ZGY4OSIsInRhZyI6IiJ9#page=1"
       ],
       [
-        "বিষয়ভিত্তিক মানবণ্টনের প্রকাশিত বিবরণ",
-        "https://www.chakrichay.com/jobs/bangladesh-bank-assistant-porichalok-ad-exam-silebas-o-nomor-bonton-2026-ad-ict-69-post-o-ad-general-108-post-mcq-exam-11-december"
-      ],
-      [
-        "লিখিত প্রশ্নের প্রকাশিত কপি",
-        "https://w3exam.com/bn/exam/bb-assistant-director-written-2026-08-07"
-      ],
-      [
         "মৌখিক পরীক্ষার নোটিশের বিবরণ",
         "https://web.livemcq.com/blog/bangladesh-bank-assistant-director-viva-schedule-2026"
       ]
+    ],
+    "practiceCategory": "bank-ad-general",
+    "pastPapers": [
+      {
+        "date": "১৭ জুলাই ২০২৬",
+        "type": "প্রিলিমিনারি",
+        "url": "https://www.chakribangla.com/bank-job-question-solution/bangladesh-bank/bangladesh-bank-ad-2026.html",
+        "sample": [
+          "সমকোণী ত্রিভুজের সমকোণ-সংলগ্ন বাহু ৯ ও ১২ একক। তিন বাহুকে স্পর্শ করা ভেতরের বৃত্তটির ব্যাসার্ধ কত?",
+          "৩ একক। অতিভুজ ১৫, ক্ষেত্রফল ৫৪ ও অর্ধপরিসীমা ১৮। ক্ষেত্রফলকে অর্ধপরিসীমা দিয়ে ভাগ করলে ব্যাসার্ধ পাওয়া যায়।"
+        ]
+      },
+      {
+        "date": "৭ আগস্ট ২০২৬",
+        "type": "লিখিত",
+        "url": "https://w3exam.com/bn/exam/bb-assistant-director-written-2026-08-07"
+      },
+      {
+        "date": "২০ অক্টোবর ২০২৩",
+        "type": "প্রিলিমিনারি",
+        "url": "https://jobstestbd.com/bb-ad-question-solution-2023/"
+      },
+      {
+        "date": "১৭ নভেম্বর ২০২৩",
+        "type": "লিখিত",
+        "url": "https://w3exam.com/bn/exam/bb-assistant-director-written-2023-11-17",
+        "sample": [
+          "একটি গয়নায় ১২ গ্রাম সোনা ও তামার মিশ্রণে অনুপাত ২:১। আরেকটি ১৮ গ্রামের গয়নায় অনুপাত ৫:১। দুটি গলিয়ে এক করলে নতুন অনুপাত কত?",
+          "প্রথমটিতে সোনা ৮ ও তামা ৪ গ্রাম। দ্বিতীয়টিতে সোনা ১৫ ও তামা ৩ গ্রাম। তাই মিলিত অনুপাত ২৩:৭।"
+        ]
+      },
+      {
+        "date": "২৮ অক্টোবর ২০২২",
+        "type": "প্রিলিমিনারি",
+        "url": "https://jobstestbd.com/bb-ad-exam-question-solution-2022/",
+        "sample": [
+          "দশটি সংখ্যার গড় ৪০.২ পাওয়া গেল। একটি সংখ্যায় ১৮ বেশি ধরা হয়েছে, আর ৩৩-এর জায়গায় নেওয়া হয়েছে ১৩। ঠিক গড় কত?",
+          "ভুল যোগফল ৪০২। প্রথম ভুলের জন্য ১৮ বাদ এবং দ্বিতীয়টির জন্য ২০ যোগ করলে যোগফল ৪০৪। ঠিক গড় ৪০.৪।"
+        ]
+      },
+      {
+        "date": "১৮ নভেম্বর ২০২২",
+        "type": "লিখিত",
+        "url": "https://campustimesbd.com/archives/4570"
+      }
     ]
   },
   {

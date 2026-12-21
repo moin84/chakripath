@@ -103,7 +103,13 @@ def load_category(category):
         require(all(topic[key] for key in ("read", "lesson", "example", "sources")), topic["id"])
         for _, url, _ in topic["sources"]:
             require(urlsplit(url).scheme == "https", f"Invalid source: {url}")
-    questions = read_markdown(SITE / category["bank"]) if category.get("bank") else []
+    questions = []
+    if category.get("bank"):
+        bank = SITE / category["bank"]
+        if bank.exists() or not category.get("bankSnapshot"):
+            questions = read_markdown(bank)
+        else:
+            questions = json.loads((SITE / "data" / category["bankSnapshot"]).read_text())
     questions.extend(read_original(SITE / "data" / category["questionFile"]))
     require(unique_ids(questions), f"{category['id']}: duplicate question ID")
     counts = dict.fromkeys(groups, 0)
@@ -139,6 +145,13 @@ def load_exams(categories):
             require(exam["practiceCategory"] in category_ids, f"{identifier}: unknown practice category")
         links = [url for _, url in exam["sources"]]
         links.extend(url for _, _, url in exam["study"])
+        for paper in exam.get("pastPapers", []):
+            require(all(paper.get(key) for key in ("date", "type", "url")),
+                    f"{identifier}: incomplete past paper")
+            if "sample" in paper:
+                require(len(paper["sample"]) == 2 and all(paper["sample"]),
+                        f"{identifier}: past-paper sample needs a question and answer")
+            links.append(paper["url"])
         require(all(urlsplit(url).scheme == "https" and urlsplit(url).hostname for url in links),
                 f"{identifier}: source must have an HTTPS URL")
         for stage in exam["stages"]:

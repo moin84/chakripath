@@ -262,11 +262,25 @@ function examDetail(exam) {
       ${exam.options ? `<ol class="read-list" type="a">${exam.options.map(option => `<li>${h(option)}</li>`).join('')}</ol>` : ''}
       <details><summary>উত্তর-সংকেত দেখুন</summary><div class="example answer-text">${h(answer)}</div></details>
     </section>
+    ${exam.pastPapers ? pastPapersSection(exam.pastPapers) : ''}
     <section class="panel">
       <h2>বিজ্ঞপ্তি ও প্রশ্নের উৎস</h2>
       <ul class="resource-list exam-resources">${exam.sources.map(([title, href]) =>
         `<li>${external(title, href)}</li>`).join('')}</ul>
     </section>`;
+}
+
+function pastPapersSection(papers) {
+  return `<section class="panel">
+    <h2>বিগত পরীক্ষার প্রশ্ন</h2>
+    <p class="muted">বাছাই করা প্রশ্ন নিজের ভাষায় দেওয়া হয়েছে। প্রকাশিত প্রশ্নপত্র সংশ্লিষ্ট লিংকে দেখুন।</p>
+    <ul class="resource-list exam-resources">${papers.map(({ date, type, url, sample }) => `
+      <li>
+        ${external(`${date} · ${type} প্রশ্নপত্র`, url)}
+        ${sample ? `<details><summary>বাছাই করা প্রশ্ন ও সমাধান</summary><p>${h(sample[0])}</p><div class="example answer-text">${h(sample[1])}</div></details>` : ''}
+      </li>`).join('')}
+    </ul>
+  </section>`;
 }
 
 function examStage(stage) {
@@ -289,7 +303,9 @@ function examStage(stage) {
 }
 
 function tabs(view, extras = []) {
-  const list = [['', 'সব বিষয়'], ...category.groups.map(group => [group.id, group.name]), ...extras];
+  const type = view === 'practice' ? 'mcq' : view === 'written' ? 'written' : null;
+  const groups = type ? category.groups.filter(group => filtered(type, group.id).length) : category.groups;
+  const list = [['', 'সব বিষয়'], ...groups.map(group => [group.id, group.name]), ...extras];
   const active = list.some(([id]) => id === current.filter) ? current.filter : topics.get(current.filter)?.group;
   return `<nav class="tab-list" aria-label="বিষয় বাছাই">${list.map(([id, label]) =>
     `<a class="tab" href="${url(view, id)}"${active === id ? ' aria-current="page"' : ''}>${h(label)}</a>`
@@ -298,7 +314,9 @@ function tabs(view, extras = []) {
 
 function studyPage() {
   const shown = category.topics.filter(topic => !current.filter || [topic.id, topic.group].includes(current.filter));
+  const exam = examGuides.find(guide => guide.practiceCategory === category.id && guide.pastPapers);
   return pageTitle('পড়ার গাইড', `${category.name} · বিষয় ধরে পাঠ, উদাহরণ ও পড়ার উৎস`) +
+    (exam ? `<div class="actions exam-back">${button('সিলেবাস ও বিগত প্রশ্ন', url('exams', exam.id), 'subtle', 'exam')}</div>` : '') +
     tabs('study') + `<div class="content-stack">${shown.map((topic, index) => `
       <details class="panel"${index === 0 ? ' open' : ''}>
         <summary>${h(topic.title)} ${icon('chevron')}</summary>
@@ -308,7 +326,7 @@ function studyPage() {
           <h3>কোথা থেকে পড়বেন</h3><ul class="resource-list">${topic.sources.map(([label, href, chapters]) =>
             `<li>${external(label, href)}<small>${h(chapters)}</small></li>`
           ).join('')}</ul>
-          <div class="actions">${button('সম্পর্কিত MCQ', url('practice', topic.id), 'primary', 'target')}${button('লিখিত প্রশ্ন', url('written', topic.id), 'subtle', 'pen')}</div>
+          <div class="actions">${filtered('mcq', topic.id).length ? button('সম্পর্কিত MCQ', url('practice', topic.id), 'primary', 'target') : ''}${filtered('written', topic.id).length ? button('লিখিত প্রশ্ন', url('written', topic.id), 'subtle', 'pen') : ''}</div>
         </div>
       </details>`).join('') || empty('এই বিষয়ের পাঠ পাওয়া যায়নি।', 'study')}</div>
     <section class="panel"><h2>পরীক্ষার ধরন</h2>
