@@ -153,11 +153,11 @@ function draw() {
   document.querySelector('#search-icon').innerHTML = icon('search');
   document.querySelector('#breadcrumb').innerHTML = `<a href="#">চাকরিপাঠ</a>` + (sector ?
     `${icon('chevron')}${category ? `<a href="#${sector[0]}">${sector[1]}</a>${icon('chevron')}<span>${h(category.name)}</span>` : `<span>${sector[1]}</span>`}` : '');
-  const typeLinks = jobTypes.map(([id, label, symbol]) =>
-    `<a class="nav-link" href="#${id}"${!category && route.sector === id ? ' aria-current="page"' : ''}>${icon(symbol)}${label}</a>`).join('');
-  const roleLinks = category ? navigation.map(([view, symbol, label]) =>
-    `<a class="nav-link" href="${url(view)}"${view === activeView ? ' aria-current="page"' : ''}>${icon(symbol)}${label}</a>`).join('') : '';
-  nav.innerHTML = typeLinks + roleLinks;
+  nav.innerHTML = category
+    ? navigation.map(([view, symbol, label]) =>
+      `<a class="nav-link" href="${url(view)}"${view === activeView ? ' aria-current="page"' : ''}>${icon(symbol)}${label}</a>`).join('')
+    : jobTypes.map(([id, label, symbol]) =>
+      `<a class="nav-link" href="#${id}"${route.sector === id ? ' aria-current="page"' : ''}>${icon(symbol)}${label}</a>`).join('');
   document.querySelector('#sidebar-footer').innerHTML = category ?
     external(category.patternLabel || 'পরীক্ষার সরকারি নথি', category.patternSource) : '';
   const storageNote = storageOk ? 'অগ্রগতি এই ব্রাউজারে সংরক্ষিত হয়।' : 'ব্রাউজারে অগ্রগতি সংরক্ষণ করা যাচ্ছে না।';
@@ -205,7 +205,7 @@ function homePage() {
   const descriptions = {
     exams: 'নিয়োগভেদে পরীক্ষার ধাপ, বিষয়, সময় ও নম্বর দেখুন।',
     papers: 'সাল ও নিয়োগ ধরে প্রকাশিত প্রশ্নপত্র দেখুন।',
-    practice: 'ব্যাখ্যাসহ MCQ এবং উত্তর-সংকেতসহ লিখিত প্রশ্ন।',
+    practice: 'ব্যাখ্যাসহ বহুনির্বাচনী ও লিখিত প্রশ্ন।',
     mock: `আলাদা প্রশ্নে ${bn(category.mock.minutes)} মিনিটের পরীক্ষা ও ফলাফল।`,
     study: 'বিষয়ভিত্তিক পাঠ, নির্ভরযোগ্য উৎস ও পড়ার ধাপ।',
   };
@@ -263,7 +263,7 @@ function examDetail(exam) {
       <header class="section-head"><div><h2>প্রশ্ন কেমন হয়</h2><p>${h(exampleType)} · নিজে চেষ্টা করার জন্য নমুনা</p></div></header>
       <p>${h(prompt)}</p>
       ${exam.options ? `<ol class="read-list" type="a">${exam.options.map(option => `<li>${h(option)}</li>`).join('')}</ol>` : ''}
-      <details><summary>উত্তর-সংকেত দেখুন</summary><div class="example answer-text">${h(answer)}</div></details>
+      ${exampleType === 'লিখিত' ? '' : `<details><summary>উত্তর-সংকেত দেখুন</summary><div class="example answer-text">${h(answer)}</div></details>`}
     </section>
     <section class="panel">
       <h2>বিজ্ঞপ্তি ও প্রশ্নের উৎস</h2>
@@ -275,10 +275,13 @@ function examDetail(exam) {
 function pastPapersSection(exam) {
   return `<section class="panel">
     <h2>${h(exam.authority)}</h2>
-    <ul class="resource-list exam-resources">${exam.pastPapers.map(({ date, type, url, sample }) => `
+    <ul class="resource-list exam-resources">${exam.pastPapers.map(({ date, type, url, sample, samples, reference }) => `
       <li>
         ${url ? external(`${date} · ${type} প্রশ্নপত্র`, url) : `<strong>${h(date)} · ${h(type)}</strong>`}
-        ${sample ? `<details><summary>বাছাই করা প্রশ্ন ও সমাধান</summary><p>${h(sample[0])}</p><div class="example answer-text">${h(sample[1])}</div></details>` : ''}
+        ${reference ? `<small>${h(reference)}</small>` : ''}
+        ${(samples || (sample ? [sample] : [])).map(([prompt, answer]) => answer
+          ? `<details><summary>${h(prompt)}</summary><div class="example answer-text">${h(answer)}</div></details>`
+          : `<p class="question-text">${h(prompt)}</p>`).join('')}
       </li>`).join('')}
     </ul>
   </section>`;
@@ -345,10 +348,11 @@ function richText(text) {
 }
 
 function questionSources(question) {
-  if (!question.sources.length) return '';
-  return `<div class="source-links">বিগত প্রশ্নের ভিত্তিতে তৈরি · ${question.sources.map((source, index) =>
+  if (!question.sources.length && !question.reference) return '';
+  const links = question.sources.map((source, index) =>
     external(question.sources.length === 1 ? 'উৎস' : `উৎস ${bn(index + 1)}`, source)
-  ).join('')}</div>`;
+  ).join('');
+  return `<div class="source-links">${question.reference ? h(question.reference) : 'বিগত প্রশ্নের ভিত্তিতে তৈরি'} ${links}</div>`;
 }
 
 function options(question, selected, reviewed, disabled = false) {
@@ -402,16 +406,13 @@ function writtenPageContent() {
   const list = filtered('written', current.filter);
   const pageSize = 6;
   const pages = Math.ceil(list.length / pageSize);
-  return pageTitle('লিখিত অনুশীলন', 'আগে নিজের উত্তর লিখুন, তারপর উত্তর-সংকেতের সঙ্গে মিলিয়ে দেখুন।') + practiceMode() + tabs('written') +
-    (list.length ? `<div class="content-stack">${list.slice(writtenPage * pageSize, (writtenPage + 1) * pageSize).map((question, index) =>
-      `<details class="panel"${index === 0 ? ' open' : ''}>
-        <summary><span><span class="eyebrow">${question.id} · ${h(topics.get(question.topic).title)}</span><br>${h(question.prompt.split('\n')[0].slice(0, 115))}${question.prompt.length > 115 ? '…' : ''}</span>${icon('chevron')}</summary>
-        <div class="detail-body"><div class="question-text">${richText(question.prompt)}</div>
-          <label for="draft-${question.id}">নিজের উত্তর</label><textarea id="draft-${question.id}" data-draft="${question.id}" maxlength="12000">${h(record.drafts[question.id])}</textarea>
-          <details><summary>উত্তর-সংকেত দেখুন</summary><div class="example answer-text">${richText(question.explanation)}</div></details>
-          ${questionSources(question)}
-        </div>
-      </details>`).join('')}</div>
+  return pageTitle('লিখিত প্রশ্ন', category.name) + practiceMode() + tabs('written') +
+    (list.length ? `<div class="content-stack">${list.slice(writtenPage * pageSize, (writtenPage + 1) * pageSize).map(question =>
+      `<article class="panel">
+        <span class="eyebrow">${h(topics.get(question.topic).title)}</span>
+        <div class="question-text">${richText(question.prompt)}</div>
+        ${questionSources(question)}
+      </article>`).join('')}</div>
       <div class="row pager"><button class="btn subtle" data-action="written-prev"${writtenPage === 0 ? ' disabled' : ''}>আগের পাতা</button><span>${bn(writtenPage + 1)} / ${bn(pages)}</span><button class="btn subtle" data-action="written-next"${writtenPage + 1 === pages ? ' disabled' : ''}>পরের পাতা</button></div>`
       : empty('এই তালিকায় লিখিত প্রশ্ন নেই।', 'written'));
 }
@@ -439,7 +440,7 @@ function shuffle(list) {
 
 function startMock() {
   const { distribution, minutes, penalty } = category.mock;
-  const pool = category.questions.filter(question => question.mockOnly);
+  const pool = category.questions.filter(question => question.mockOnly && !question.archivedMock);
   const ids = Object.entries(distribution).flatMap(([group, count]) =>
     shuffle(pool.filter(question => groupOf(question) === group)).slice(0, count).map(question => question.id)
   );
@@ -541,10 +542,9 @@ function mockResults(test) {
 function progressPage() {
   const mcq = filtered('mcq').filter(question => Object.hasOwn(record.attempts, question.id));
   const correct = mcq.filter(question => record.attempts[question.id]).length;
-  const drafts = filtered('written').filter(question => record.drafts[question.id]?.trim()).length;
   const recent = record.lastResult;
   return pageTitle('আমার অগ্রগতি', 'প্রশ্নের সর্বশেষ উত্তর দিয়ে ভুলের তালিকা তৈরি হয়।') +
-    `<div class="stats-grid">${stat(mcq.length, 'MCQ চেষ্টা করেছেন')}${stat(correct, 'শেষবার সঠিক')}${stat(drafts, 'লিখিত খসড়া')}</div>
+    `<div class="stats-grid">${stat(mcq.length, 'MCQ চেষ্টা করেছেন')}${stat(correct, 'শেষবার সঠিক')}${stat(filtered('written').length, 'লিখিত প্রশ্ন')}</div>
     <section class="panel"><h2>বিষয়ভিত্তিক অনুশীলন</h2><div class="quick-links">${category.groups.map(group => {
       const done = mcq.filter(question => groupOf(question) === group.id).length;
       return `<a href="${url('practice', group.id)}"><strong>${h(group.name)}</strong><span class="muted">${bn(done)} / ${bn(filtered('mcq', group.id).length)}</span><span class="arrow">${icon('arrow')}</span></a>`;
@@ -596,13 +596,6 @@ function updateTimer() {
 }
 
 main.addEventListener('input', event => {
-  const draft = event.target.dataset.draft;
-  if (draft) {
-    if (event.target.value.trim()) record.drafts[draft] = event.target.value;
-    else delete record.drafts[draft];
-    saveState();
-    return;
-  }
   if (event.target.name !== 'answer') return;
   const choice = Number(event.target.value);
   if (current.view === 'practice') {

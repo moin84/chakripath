@@ -13,13 +13,15 @@ window.GOVT_PREP_DATA = [
     "bank": "../assistant-programmer/Question Bank.md",
     "bankSnapshot": "assistant-programmer-imported.json",
     "questionFile": "assistant-programmer.txt",
+    "sourceQuestionFile": "assistant-programmer-paper-practice.txt",
     "reviewed": "2026-12-22",
     "patternLabel": "BPSC নন-ক্যাডার",
     "patternSource": "https://bpsc.gov.bd/pages/static-pages/691997b9933eb65569dde757",
     "writtenPattern": "লিখিত · ২০০ নম্বর · ৪ ঘণ্টা",
     "mock": {
       "label": "বিপিএসসি সমন্বিত বাছাইয়ের অনুপাতে সংক্ষিপ্ত মক",
-      "questionFile": "assistant-programmer-mock.txt",
+      "questionFile": "assistant-programmer-paper-mock.txt",
+      "previousQuestionFile": "assistant-programmer-mock.txt",
       "minutes": 12,
       "penalty": 0.5,
       "distribution": {
@@ -485,6 +487,126 @@ window.GOVT_PREP_DATA = [
       }
     ],
     "questions": [
+      {
+        "id": "AP26-P001",
+        "topic": "programming",
+        "prompt": "C-তে ভগ্নাংশ ছাড়া সাধারণ পূর্ণসংখ্যা রাখতে কোন টাইপ ব্যবহার করা হয়?",
+        "sources": [],
+        "explanation": "int পূর্ণসংখ্যা রাখে। float ও double দশমিক মান রাখতে পারে।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ২৭",
+        "type": "mcq",
+        "options": [
+          "void",
+          "float",
+          "int",
+          "double"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AP26-P002",
+        "topic": "english",
+        "prompt": "Who wrote the poem “To Autumn”?",
+        "sources": [],
+        "explanation": "“To Autumn” একটি ode বা গীতিকবিতা, যার রচয়িতা John Keats।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ৪৮",
+        "type": "mcq",
+        "options": [
+          "Robert Frost",
+          "John Keats",
+          "William Shakespeare",
+          "William Wordsworth"
+        ],
+        "answer": 1
+      },
+      {
+        "id": "AP26-P003",
+        "topic": "systems",
+        "prompt": "নিচের কোন ইলেকট্রনিক উপাদানটি প্যাসিভ?",
+        "sources": [],
+        "explanation": "রেজিস্টর সংকেতকে প্রবর্ধিত করে না, তাই এটি প্যাসিভ উপাদান।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ৫৮",
+        "type": "mcq",
+        "options": [
+          "SCR",
+          "ট্রানজিস্টর",
+          "অপারেশনাল অ্যাম্প্লিফায়ার",
+          "রেজিস্টর"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "AP26-P004",
+        "topic": "networking",
+        "prompt": "ব্রাউজার ও ওয়েব সার্ভারের মধ্যে ওয়েব পেজ আদান-প্রদানে কোন প্রোটোকল ব্যবহৃত হয়?",
+        "sources": [],
+        "explanation": "HTTP ওয়েব রিসোর্সের অনুরোধ ও জবাবের নিয়ম ঠিক করে। HTTPS এই যোগাযোগ সুরক্ষিত করে।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ৭৬",
+        "type": "mcq",
+        "options": [
+          "POP3",
+          "SMTP",
+          "HTTP",
+          "FTP"
+        ],
+        "answer": 2
+      },
+      {
+        "id": "AP26-P005",
+        "topic": "database",
+        "prompt": "MySQL, Python, Java ও Linux-এর মধ্যে কোনটি রিলেশনাল ডেটাবেজ ব্যবস্থাপনা সিস্টেম?",
+        "sources": [],
+        "explanation": "MySQL টেবিল ও তাদের সম্পর্ক ধরে ডেটা পরিচালনা করে।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ৭৭",
+        "type": "mcq",
+        "options": [
+          "MySQL",
+          "Python",
+          "Java",
+          "Linux"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AP26-P006",
+        "topic": "software",
+        "prompt": "কোন মডেলটি লেবেল ছাড়াই কাছাকাছি ডেটা পয়েন্টগুলোকে কয়েকটি দলে ভাগ করতে পারে?",
+        "sources": [],
+        "explanation": "K-means-এর জন্য আগে থেকে সঠিক শ্রেণির লেবেল প্রয়োজন হয় না।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ৮৪",
+        "type": "mcq",
+        "options": [
+          "K-means clustering",
+          "Linear SVM classifier",
+          "Linear regression",
+          "Logistic regression"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "AP26-W001",
+        "topic": "systems",
+        "prompt": "প্রসেসরের ক্যাশ মেমোরি কী কাজে লাগে? সাধারণ মেমোরির সঙ্গে এর গতি ও আকারের তুলনা করুন।",
+        "sources": [],
+        "reference": "Duranta · AE/AP/AME লিখিত প্রশ্ন সংকলন · পৃ. ১",
+        "type": "written"
+      },
+      {
+        "id": "AP26-W002",
+        "topic": "database",
+        "prompt": "ডেটাবেজে নরমালাইজেশন কেন করা হয়? একই তথ্য একাধিক সারিতে থাকলে কী সমস্যা হতে পারে?",
+        "sources": [],
+        "reference": "Duranta · AE/AP/AME লিখিত প্রশ্ন সংকলন · পৃ. ১",
+        "type": "written"
+      },
+      {
+        "id": "AP26-W003",
+        "topic": "programming",
+        "prompt": "বড় হাতের ইংরেজি অক্ষর A থেকে Z পর্যন্ত ১, ২, ৩, ৪, ৫ করে ঘুরিয়ে স্কোর দেওয়া হয়েছে। এক লাইন ইনপুটে অক্ষরগুলোর মোট স্কোর বের করার C প্রোগ্রাম লিখুন। অন্য চিহ্নের জন্য স্কোর যোগ হবে না।",
+        "sources": [],
+        "reference": "খাদ্য অধিদপ্তর · ১৭ জানুয়ারি ২০২২ · ব্যবহারিক প্রশ্ন ১",
+        "type": "written"
+      },
       {
         "id": "M001",
         "topic": "bangla",
@@ -1982,16 +2104,14 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "শিক্ষায় প্রবেশাধিকার, দক্ষতা ও সহযোগিতা → ভুল তথ্য, গোপনীয়তা ও মনোযোগের সমস্যা → উৎস যাচাই, সীমিত তথ্য প্রকাশ ও দায়িত্বশীল ব্যবহার।"
+        "type": "written"
       },
       {
         "id": "W02",
         "topic": "bangla",
         "prompt": "নিচের অনুচ্ছেদের সারাংশ লিখুন।\n\n> একটি গ্রামের পাঠাগারে বইয়ের পাশাপাশি ইন্টারনেট ব্যবহারের সুযোগ চালু হলো। শিক্ষার্থীরা পড়াশোনার তথ্য পেল, কৃষকেরা বাজারদর ও আবহাওয়ার খবর জানতে পারলেন। তবে সবাই একই দক্ষতা নিয়ে আসেননি। তাই স্বেচ্ছাসেবকেরা তথ্য খোঁজা, উৎস মিলিয়ে দেখা ও ব্যক্তিগত তথ্য গোপন রাখার ছোট প্রশিক্ষণ দিলেন। তাতেই পাঠাগারটি গ্রামের মানুষের শেখার জায়গা হয়ে উঠল।",
         "sources": [],
-        "type": "written",
-        "explanation": "পাঠাগারের ইন্টারনেট গ্রামবাসীর তথ্যপ্রাপ্তি বাড়ায়। তথ্য খোঁজা, যাচাই ও গোপনীয়তার প্রশিক্ষণ সেই সুবিধা ব্যবহার করতে সাহায্য করে।"
+        "type": "written"
       },
       {
         "id": "W03",
@@ -2000,8 +2120,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "সম্বোধন ও ব্যক্তিগত প্রসঙ্গ → একটি শিক্ষাগত লক্ষ্য, একটি দক্ষতা শেখার পরিকল্পনা ও সঞ্চয়ের অভ্যাস → শুভকামনা ও স্বাক্ষর।"
+        "type": "written"
       },
       {
         "id": "W04",
@@ -2010,8 +2129,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "নাগরিকেরা আবেদন করার নিয়ম বুঝতে পারলে, আবেদনের অগ্রগতি জানতে পারলে এবং সমস্যায় সহায়তা চাইতে পারলে সরকারি সেবা আরও উপকারী হয়।"
+        "type": "written"
       },
       {
         "id": "W05",
@@ -2020,8 +2138,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "ক্রিয়ার মূল অংশ ধাতু, যেমন ‘কর্’। উপসর্গ দিয়ে ‘অপ + মান = অপমান’। প্রত্যয় দিয়ে ‘লিখ্ + ইত = লিখিত’। শুদ্ধ বানান ‘স্বায়ত্তশাসন’, ‘উজ্জ্বল’।"
+        "type": "written"
       },
       {
         "id": "W06",
@@ -2030,24 +2147,21 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "গড্ডলিকা প্রবাহ = বিচার না করে অন্যদের অনুসরণ। আকাশকুসুম = অবাস্তব কল্পনা। এক কথায় ‘কৃতজ্ঞ’।"
+        "type": "written"
       },
       {
         "id": "W07",
         "topic": "bangla",
         "prompt": "আপনার এলাকার পাঠাগারে ইন্টারনেট সংযোগ চালুর আবেদন জানিয়ে উপজেলা নির্বাহী কর্মকর্তাকে একটি পত্র লিখুন।",
         "sources": [],
-        "type": "written",
-        "explanation": "প্রাপক, বিষয়, পাঠাগারের অবস্থান, উপকারভোগী, সংযোগের অনুরোধ, প্রেরকের পরিচয় ও তারিখ।"
+        "type": "written"
       },
       {
         "id": "W08",
         "topic": "bangla",
         "prompt": "‘ডিজিটাল সেবা সহজ হলেই তা সবার কাছে পৌঁছায়’ কথাটির ভাবসম্প্রসারণ করুন। দৃষ্টিপ্রতিবন্ধী ব্যবহারকারী এবং দুর্বল ইন্টারনেট সংযোগের উদাহরণ দিন।",
         "sources": [],
-        "type": "written",
-        "explanation": "ব্যবহারযোগ্য সেবার উদাহরণে স্ক্রিন রিডার দিয়ে ফর্ম পড়া, কম ডেটার পেজ ও সহায়তা কেন্দ্র দেখানো যায়।"
+        "type": "written"
       },
       {
         "id": "W09",
@@ -2056,8 +2170,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "Define digital citizenship. Give concrete examples of checking a source, protecting personal information and disagreeing respectfully."
+        "type": "written"
       },
       {
         "id": "W10",
@@ -2066,16 +2179,14 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "Identify the affected service and impact. Propose visible application status and a clear expected delivery date or escalation channel."
+        "type": "written"
       },
       {
         "id": "W11",
         "topic": "english",
         "prompt": "Read the passage and answer the questions below.\n\n> A district office moved its application form online. Many applicants saved a trip, but people without reliable internet still had difficulty. The office kept a help desk open and sent status updates by text message. After three months, it surveyed applicants to find out which steps still took the longest.\n\nWhat problem remained? How did the office respond? Why did it conduct a survey? Suggest a suitable title and justify it in one sentence.",
         "sources": [],
-        "type": "written",
-        "explanation": "Access remained difficult for applicants without reliable internet. The office retained a help desk and sent texts. The survey located bottlenecks. Possible title “Making Online Applications More Accessible”."
+        "type": "written"
       },
       {
         "id": "W12",
@@ -2084,8 +2195,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "(a) published, (b) had left, (c) would have received."
+        "type": "written"
       },
       {
         "id": "W13",
@@ -2094,16 +2204,14 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "(a) Every form was checked by the clerk. (b) In spite of the slow network, we submitted the report. (c) Rina said that she would send the file the following day."
+        "type": "written"
       },
       {
         "id": "W14",
         "topic": "english",
         "prompt": "Translate into English. ‘অনলাইনে আবেদন জমা দেওয়ার পর একটি রসিদ পাওয়া যায়। রসিদে থাকা নম্বর দিয়ে আবেদনকারী তাঁর আবেদনের অবস্থা জানতে পারেন।’",
         "sources": [],
-        "type": "written",
-        "explanation": "A receipt is issued after an application is submitted online. Applicants can use the number on the receipt to check the status of their application."
+        "type": "written"
       },
       {
         "id": "W15",
@@ -2112,16 +2220,14 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "(a) She is responsible for maintaining the records. (b) The information was inaccurate. (c) Each of the applicants has a tracking number."
+        "type": "written"
       },
       {
         "id": "W16",
         "topic": "english",
         "prompt": "Write a short report on a two-hour outage of an online service. Use these facts. Service unavailable from 10 a.m. to noon, applications resumed after recovery, and the cause is still under investigation.",
         "sources": [],
-        "type": "written",
-        "explanation": "State the time and impact, confirm that applications resumed at noon and say that the cause is under investigation. Include a report title and date."
+        "type": "written"
       },
       {
         "id": "W17",
@@ -2130,16 +2236,14 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "জাতীয়তাবাদ, সমাজতন্ত্র, গণতন্ত্র ও ধর্মনিরপেক্ষতা। আইন প্রণয়ন ও সংবিধান ব্যাখ্যায় নির্দেশক। আদালতে সরাসরি বলবৎযোগ্যতার বিষয়টি ৮(২) অনুচ্ছেদে আছে। [সংবিধানের দ্বিতীয় ভাগ](https://bdlaws.minlaw.gov.bd/act-367/act-part-print-199.html)"
+        "type": "written"
       },
       {
         "id": "W18",
         "topic": "gk",
         "prompt": "মুজিবনগর সরকার গঠন ও শপথের তারিখ লিখুন। মুক্তিযুদ্ধ সংগঠনে সরকারের দুটি ভূমিকা ব্যাখ্যা করুন।",
         "sources": [],
-        "type": "written",
-        "explanation": "গঠন ১০ এপ্রিল ১৯৭১, শপথ ১৭ এপ্রিল ১৯৭১। মুক্তিযুদ্ধ সমন্বয় ও আন্তর্জাতিক সমর্থন অর্জনে কূটনৈতিক প্রচেষ্টা।"
+        "type": "written"
       },
       {
         "id": "W19",
@@ -2148,8 +2252,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "টেকসই মৎস্য আহরণ ও বন্দরসেবা। করণীয়ে দূষণ নিয়ন্ত্রণ ও সংরক্ষিত সামুদ্রিক এলাকার ব্যবস্থাপনা।"
+        "type": "written"
       },
       {
         "id": "W20",
@@ -2158,8 +2261,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "৫ স্থায়ী ও ১০ অস্থায়ী সদস্য। সংঘাত নিরসনে পদক্ষেপ এবং শান্তিরক্ষা মিশনের অনুমোদন উদাহরণ হতে পারে। [জাতিসংঘ সনদের পঞ্চম অধ্যায়](https://www.un.org/en/about-us/un-charter/chapter-5)"
+        "type": "written"
       },
       {
         "id": "W21",
@@ -2168,8 +2270,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "পারস্য উপসাগর থেকে ওমান উপসাগরে যাওয়ার পথ। জ্বালানি পরিবহনে বিঘ্নে দাম, পরিবহন ব্যয় ও সরবরাহের অনিশ্চয়তা বাড়তে পারে।"
+        "type": "written"
       },
       {
         "id": "W22",
@@ -2178,8 +2279,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "Free Trade Agreement ও Preferential Trade Agreement। FTA-তে পক্ষগুলোর মধ্যে বাণিজ্যের বড় অংশে শুল্ক বাধা কমানো বা অপসারণ হয়। PTA-তে নির্দিষ্ট পণ্য বা তালিকায় অগ্রাধিকারমূলক ছাড় থাকতে পারে।"
+        "type": "written"
       },
       {
         "id": "W23",
@@ -2188,8 +2288,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "এক বছরে আলো যত দূর যায়। ৩ × ১০⁵ × ৩৬৫.২৫ × ২৪ × ৩৬০০ ≈ ৯.৪৭ × ১০¹² কিমি।"
+        "type": "written"
       },
       {
         "id": "W24",
@@ -2198,8 +2297,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "Chlorofluorocarbon। পুরোনো শীতলীকরণ যন্ত্রে ব্যবহার হতো। অতিবেগুনি রশ্মির প্রভাবে বের হওয়া ক্লোরিন ওজোন ভাঙার বিক্রিয়ায় অংশ নেয়।"
+        "type": "written"
       },
       {
         "id": "W25",
@@ -2208,8 +2306,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-multiple-ministry-assistant-programmer-ict-exam-19-07-2023"
         ],
-        "type": "written",
-        "explanation": "C সব argument-এর মান কপি করে। সাধারণ parameter অদলবদল করলে caller-এ (৪, ৯) থাকে। Pointer parameter-এ ঠিকানার কপি যায়, ফলে সেই ঠিকানায় লিখলে caller-এর মান হয় (৯, ৪)।\n\n~~~c\nvoid swap(int *a, int *b)\n{\n    int temp = *a;\n    *a = *b;\n    *b = temp;\n}\n~~~"
+        "type": "written"
       },
       {
         "id": "W26",
@@ -2219,8 +2316,7 @@ window.GOVT_PREP_DATA = [
           "https://openpathsala.app/question-bank/department-of-agricultural-marketing-ministry-assistant-programmer-15-02-2022",
           "https://itjobs.arbsacademy.com/papers/bpsc-multiple-ministry-assistant-programmer-ict-exam-19-07-2023"
         ],
-        "type": "written",
-        "explanation": "থামার শর্ত n = 0 হলে 1 ফেরত দিন। অন্য ক্ষেত্রে n × factorial(n − 1)। ইনপুটের সীমা আগে যাচাই করুন, ফলের ধরন unsigned long long নেওয়া যায়। 0! = 1, 5! = 120।"
+        "type": "written"
       },
       {
         "id": "W27",
@@ -2229,8 +2325,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "পদগুলো 0, 1, 1, 2, 3, 5, 8। F(0) = 0, F(1) = 1। পরের প্রতিটি পদের জন্য F(n − 1) + F(n − 2)। আগের ফল array-তে রেখে পুনরায় ব্যবহার করলে প্রথম n পদ বের করতে O(n) সময় লাগে।"
+        "type": "written"
       },
       {
         "id": "W28",
@@ -2239,8 +2334,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/exams/bpsc-security-services-division-assistant-programmer-written-exam-13-12-2021"
         ],
-        "type": "written",
-        "explanation": "i = 0 থেকে n − 1 পর্যন্ত matrix[i][i] যোগ করুন। উদাহরণে 1 + 5 + 9 = 15। সময় O(n), বাড়তি জায়গা O(1)।"
+        "type": "written"
       },
       {
         "id": "W29",
@@ -2249,8 +2343,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-multiple-ministry-assistant-programmer-ict-exam-19-07-2023"
         ],
-        "type": "written",
-        "explanation": "একই শ্রেণিতে add(int, int) ও add(double, double) দিয়ে overloading দেখান। Base-এর virtual draw() ও Derived-এর draw() override দিয়ে overriding দেখান। দুই মধ্যবর্তী শ্রেণি একই base-কে virtual হিসেবে নিলে সবচেয়ে নিচের derived object-এ base-এর একটি অংশ থাকে।"
+        "type": "written"
       },
       {
         "id": "W30",
@@ -2259,8 +2352,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-multiple-ministry-assistant-programmer-ict-exam-19-07-2023"
         ],
-        "type": "written",
-        "explanation": "সাধারণ compiler আগে source থেকে অন্য রূপের code তৈরি করে। Interpreter source বা intermediate representation চালায়। মূল ধাপ lexical analysis → syntax analysis → semantic analysis → intermediate code → প্রয়োজনীয় optimization → target code।"
+        "type": "written"
       },
       {
         "id": "W31",
@@ -2269,8 +2361,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "প্রথম pass [5, 10, 2, 7, 13], দ্বিতীয় [5, 2, 7, 10, 13], তৃতীয় [2, 5, 7, 10, 13], চতুর্থ অপরিবর্তিত। Worst case O(n²)।"
+        "type": "written"
       },
       {
         "id": "W32",
@@ -2280,8 +2371,7 @@ window.GOVT_PREP_DATA = [
           "https://www.slideshare.net/slideshow/bpsc-previous-year-question-for-ap-ane-ame-ada-ae/250196993",
           "https://itjobs.arbsacademy.com/exams/bpsc-security-services-division-assistant-programmer-written-exam-13-12-2021"
         ],
-        "type": "written",
-        "explanation": "অর্ধেক করে ভাগ করুন। এক উপাদানে থেমে সাজানো দুই অর্ধ থেকে ছোট মানটি তুলে merge করুন। [8, 3] → [3, 8], [7, 4] → [4, 7], চূড়ান্ত [3, 4, 7, 8]। সমান মানে বাঁ দিক আগে নিলে merge sort stable, অর্থাৎ সমান মানের আগের ক্রম রাখে। সাধারণ array সংস্করণে O(n) বাড়তি জায়গা লাগে। Iterative in-place heap sort-এ O(1) বাড়তি জায়গা লাগে এবং সাধারণত stable নয়।"
+        "type": "written"
       },
       {
         "id": "W33",
@@ -2291,8 +2381,7 @@ window.GOVT_PREP_DATA = [
           "https://www.slideshare.net/slideshow/bpsc-previous-year-question-for-ap-ane-ame-ada-ae/250196993",
           "https://itjobs.arbsacademy.com/papers/bpsc-multiple-ministry-assistant-programmer-ict-exam-19-07-2023"
         ],
-        "type": "written",
-        "explanation": "তালিকা A→B,C; B→A,D; C→A,D; D→B,C। A,B,C,D ক্রমে matrix-এর সারি 0110, 1001, 1001, 0110। BFS ক্রম A→B→C→D। দুই ভাগ {A,D} ও {B,C}, তাই graph-টি bipartite।"
+        "type": "written"
       },
       {
         "id": "W34",
@@ -2301,8 +2390,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "একক ওজনের মূল্য A = ৬, B = ৪, C = ৩। A ও B পুরো নেওয়ার পর ৩ একক জায়গায় C-এর অর্ধেক নিন। মোট মূল্য ২৪ + ২০ + ৯ = ৫৩।"
+        "type": "written"
       },
       {
         "id": "W35",
@@ -2311,16 +2399,14 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/exams/bpsc-assistant-programmer-ict-written-test-2019"
         ],
-        "type": "written",
-        "explanation": "Student(StudentID, StudentName), Course(CourseID, CourseTitle), Enrollment(StudentID, CourseID, Grade)। শেষ টেবিলের যৌথ primary key দুই ID, এবং প্রতিটি ID নিজ টেবিলে foreign key।"
+        "type": "written"
       },
       {
         "id": "W36",
         "topic": "database",
         "prompt": "Department(DeptID, Name) ও Employee(EmpID, DeptID, Salary) আছে। SQL-এ (ক) কর্মীশূন্য বিভাগসহ প্রতিটি বিভাগের কর্মীসংখ্যা এবং (খ) অন্তত দুই কর্মী আছে এমন বিভাগের গড় বেতন দেখান। DeptID ও EmpID নিজ নিজ টেবিলের primary key।",
         "sources": [],
-        "type": "written",
-        "explanation": "LEFT JOIN-এ কর্মীশূন্য বিভাগও থাকে। COUNT(e.EmpID) তাদের জন্য শূন্য দেয়। দ্বিতীয় query-তে কর্মী থাকা বিভাগগুলোর মধ্যে HAVING দিয়ে ন্যূনতম সংখ্যা যাচাই করুন।\n\n~~~sql\nSELECT d.DeptID, d.Name, COUNT(e.EmpID) AS employee_count\nFROM Department AS d\nLEFT JOIN Employee AS e ON e.DeptID = d.DeptID\nGROUP BY d.DeptID, d.Name;\n\nSELECT d.DeptID, d.Name, AVG(e.Salary) AS average_salary\nFROM Department AS d\nJOIN Employee AS e ON e.DeptID = d.DeptID\nGROUP BY d.DeptID, d.Name\nHAVING COUNT(*) >= 2;\n~~~"
+        "type": "written"
       },
       {
         "id": "W37",
@@ -2330,16 +2416,14 @@ window.GOVT_PREP_DATA = [
           "https://openpathsala.app/question-bank/department-of-agricultural-marketing-ministry-assistant-programmer-15-02-2022",
           "https://itjobs.arbsacademy.com/papers/bpsc-multiple-ministry-assistant-programmer-ict-exam-19-07-2023"
         ],
-        "type": "written",
-        "explanation": "Atomicity-তে টাকা কাটা ও যোগ হওয়া একসঙ্গে সফল হয়। Consistency-তে মোট টাকার মতো নিয়ম বজায় থাকে। Isolation-এ সমসাময়িক লেনদেন অন্য লেনদেনের অসম্পূর্ণ অবস্থা থেকে সুরক্ষিত থাকে, ব্যবহৃত isolation level অনুযায়ী। Durability-তে commit হওয়া ফল টিকে থাকে। Rollback অসম্পূর্ণ পরিবর্তন বাতিল করে। Roll-forward backup-এর পরের প্রযোজ্য log record দিয়ে ডেটা সামনে এগিয়ে আনে।"
+        "type": "written"
       },
       {
         "id": "W38",
         "topic": "networking",
         "prompt": "192.168.10.0/24-কে সমান চারটি subnet-এ ভাগ করুন। প্রতিটির network address, ব্যবহারযোগ্য host range ও broadcast address লিখুন।",
         "sources": [],
-        "type": "written",
-        "explanation": "সব subnet-এর prefix /26 এবং mask 255.255.255.192। ঠিকানাগুলোর প্রথম তিন octet 192.168.10।\n\n| Network | প্রথম–শেষ ব্যবহারযোগ্য host | Broadcast |\n|---|---|---|\n| .0 | .1–.62 | .63 |\n| .64 | .65–.126 | .127 |\n| .128 | .129–.190 | .191 |\n| .192 | .193–.254 | .255 |"
+        "type": "written"
       },
       {
         "id": "W39",
@@ -2348,8 +2432,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-multiple-ministry-assistant-programmer-ict-exam-19-07-2023"
         ],
-        "type": "written",
-        "explanation": "Sender cache পরীক্ষা করে। mapping না পেলে ARP request broadcast করে এবং সংশ্লিষ্ট host সাধারণত unicast reply-এ MAC জানায়। Routing পথ সম্পর্কে তথ্য নির্ধারণ করে। Forwarding সেই তথ্য ব্যবহার করে packet পরের সংযোগে পাঠায়।"
+        "type": "written"
       },
       {
         "id": "W40",
@@ -2358,8 +2441,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "Transmission = ১,৫০০ × ৮ ÷ ১০⁷ s = ১.২ ms। Propagation = ২০০,০০০ ÷ (২ × ১০⁸) s = ১ ms।"
+        "type": "written"
       },
       {
         "id": "W41",
@@ -2369,8 +2451,7 @@ window.GOVT_PREP_DATA = [
           "https://www.slideshare.net/slideshow/bpsc-previous-year-question-for-ap-ane-ame-ada-ae/250196993",
           "https://itjobs.arbsacademy.com/exams/bpsc-security-services-division-assistant-programmer-written-exam-13-12-2021"
         ],
-        "type": "written",
-        "explanation": "TCP handshake SYN → SYN-ACK → ACK। HTTP-তে প্রতিটি request-এর নিজস্ব অর্থ থাকে। Browser cookie-তে session ID রেখে পরের request-এ পাঠায়। সার্ভার সেই ID দিয়ে session record খুঁজে পায়।"
+        "type": "written"
       },
       {
         "id": "W42",
@@ -2379,8 +2460,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "স্থির পেজে সবার জন্য আগে তৈরি নির্দেশনা থাকতে পারে। গতিশীল পেজে tracking number অনুযায়ী আবেদনের অবস্থা ডেটাবেজ থেকে আসে। TLS চলাচলের সময় তথ্যের গোপনীয়তা ও অখণ্ডতা রক্ষা করে এবং স্বাভাবিক certificate যাচাইয়ে সার্ভারের পরিচয় নিশ্চিত করে।"
+        "type": "written"
       },
       {
         "id": "W43",
@@ -2389,8 +2469,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "FCFS সময়রেখা 0–P1–7–P2–9–P3–13–P4–15। SJF সময়রেখা 0–P2–2–P4–4–P3–8–P1–15। P1, P2, P3, P4 ক্রমে turnaround FCFS-এ (৭, ৯, ১৩, ১৫), SJF-এ (১৫, ২, ৮, ৪) ms। Waiting = turnaround − burst। গড় waiting যথাক্রমে ৭.২৫ ও ৩.৫ ms।"
+        "type": "written"
       },
       {
         "id": "W44",
@@ -2399,8 +2478,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-multiple-ministry-assistant-programmer-ict-exam-19-07-2023"
         ],
-        "type": "written",
-        "explanation": "পরস্পরের দখলে থাকা resource-এর জন্য process-গুলো অপেক্ষায় থেমে গেলে deadlock হতে পারে। শর্তগুলো mutual exclusion, hold and wait, no preemption এবং circular wait। তিন process একটি করে resource ধরে আরও একটি চাইলে তিনটি resource-এ আটকে যেতে পারে। চারটি থাকলে একটি process শেষ করে resource ছাড়তে পারে।"
+        "type": "written"
       },
       {
         "id": "W45",
@@ -2409,8 +2487,7 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-multiple-ministry-assistant-programmer-ict-exam-19-07-2023"
         ],
-        "type": "written",
-        "explanation": "Paging-এ virtual memory page-কে physical frame-এ মানচিত্রায়িত করা হয়। প্রয়োজনীয় page RAM-এ না থাকলে page fault হতে পারে এবং OS সেটি আনতে পারে। বারবার page আনা-নেওয়ায় কাজের চেয়ে বেশি সময় গেলে thrashing। সক্রিয় process কমানো বা প্রয়োজনীয় process-কে বেশি frame দেওয়া সম্ভাব্য প্রতিকার।"
+        "type": "written"
       },
       {
         "id": "W46",
@@ -2420,8 +2497,7 @@ window.GOVT_PREP_DATA = [
           "https://openpathsala.app/question-bank/department-of-agricultural-marketing-ministry-assistant-programmer-15-02-2022",
           "https://itjobs.arbsacademy.com/papers/bpsc-assistant-programmer-exam-19-07-2026-ministry-of-home-affairs"
         ],
-        "type": "written",
-        "explanation": "SSD স্থায়ী storage, GPU বহু কাজ সমান্তরালে করতে পারে, cache ব্যবহৃত data বা instruction দ্রুত পাওয়ার জন্য CPU-এর কাছে রাখে। 1 ÷ 2.5 GHz = 0.4 ns। সাধারণ কম্পিউটারে microprocessor এবং যন্ত্রের নিয়ন্ত্রণে microcontroller ব্যবহারের উদাহরণ দিন।"
+        "type": "written"
       },
       {
         "id": "W47",
@@ -2430,16 +2506,14 @@ window.GOVT_PREP_DATA = [
         "sources": [
           "https://itjobs.arbsacademy.com/papers/bpsc-multiple-ministry-assistant-programmer-ict-exam-19-07-2023"
         ],
-        "type": "written",
-        "explanation": "(0,2,8,10) দল থেকে B′D′ এবং (5,7,13,15) দল থেকে BD। F = B′D′ + BD। B ও D সমান হলে আউটপুট ১ হয়, অর্থাৎ XNOR।"
+        "type": "written"
       },
       {
         "id": "W48",
         "topic": "software",
         "prompt": "একটি অনলাইন আবেদন ব্যবস্থায় আবেদন জমা, রসিদ ও অবস্থা দেখার সুবিধা থাকবে। দুটি functional requirement, দুটি পরিমাপযোগ্য non-functional requirement ও তিনটি test case লিখুন। অন্তত একটি test case-এ ব্যর্থ অনুরোধের প্রত্যাশিত ফল লিখুন।",
         "sources": [],
-        "type": "written",
-        "explanation": "Functional উদাহরণ আবেদন জমা দিয়ে রসিদ পাওয়া ও নম্বর দিয়ে অবস্থা দেখা। Non-functional উদাহরণ ১০০ সমসাময়িক ব্যবহারকারীর পরীক্ষায় ৯৫% status request ২ সেকেন্ডে শেষ এবং প্রতিদিন backup নেওয়া। Test case-এ বৈধ আবেদন → রসিদ, বাধ্যতামূলক ঘর খালি → validation message ও রসিদ তৈরি বন্ধ, বৈধ receipt number → সংশ্লিষ্ট আবেদনকারীর অনুমোদিত status।"
+        "type": "written"
       },
       {
         "id": "M101",
@@ -4126,7 +4200,6 @@ window.GOVT_PREP_DATA = [
         "topic": "bangla",
         "prompt": "‘ডিজিটাল শিক্ষায় সমান সুযোগ’ বিষয়ে ২০০ শব্দের প্রবন্ধ লিখুন।",
         "sources": [],
-        "explanation": "ডিভাইস ও ইন্টারনেটের ব্যয়, শিক্ষক প্রশিক্ষণ, কম ডেটায় ব্যবহারযোগ্য পাঠ এবং স্থানীয় সহায়তা কেন্দ্র নিয়ে আলোচনা করুন।",
         "type": "written"
       },
       {
@@ -4134,7 +4207,6 @@ window.GOVT_PREP_DATA = [
         "topic": "bangla",
         "prompt": "‘পিতামাতা’, ‘নীলাকাশ’ ও ‘রাজকন্যা’-র ব্যাসবাক্য ও সমাস লিখুন।",
         "sources": [],
-        "explanation": "পিতা ও মাতা → দ্বন্দ্ব। নীল যে আকাশ → কর্মধারয়। রাজার কন্যা → ষষ্ঠী তৎপুরুষ।",
         "type": "written"
       },
       {
@@ -4142,7 +4214,6 @@ window.GOVT_PREP_DATA = [
         "topic": "bangla",
         "prompt": "‘গুরুচণ্ডালী দোষ’ কী? একটি বাক্যে সাধু ও চলিত রীতির মিশ্রণ দেখিয়ে শুদ্ধ করুন।",
         "sources": [],
-        "explanation": "সাধু ও চলিত রীতির অসংগত মিশ্রণ। ‘তাহারা আজ যাবে’ → চলিত ‘তারা আজ যাবে’ বা সাধু ‘তাহারা আজ যাইbbe’।",
         "type": "written"
       },
       {
@@ -4150,7 +4221,6 @@ window.GOVT_PREP_DATA = [
         "topic": "bangla",
         "prompt": "সরকারি অনলাইন ফর্মের ভাষা সরল করার অনুরোধ জানিয়ে সংশ্লিষ্ট দপ্তরে একটি আবেদন লিখুন।",
         "sources": [],
-        "explanation": "বিষয়, দপ্তরের পরিচয়, অস্পষ্ট নির্দেশনার একটি উদাহরণ, সাধারণ ভাষা ও নমুনা ফর্মের অনুরোধ, প্রেরকের পরিচয়।",
         "type": "written"
       },
       {
@@ -4158,7 +4228,6 @@ window.GOVT_PREP_DATA = [
         "topic": "english",
         "prompt": "Write a 120-word report on a help desk that reduced long queues in a government office.",
         "sources": [],
-        "explanation": "State place and time, explain what changed, describe an observed improvement, and include a next step. Avoid inventing figures.",
         "type": "written"
       },
       {
@@ -4166,7 +4235,6 @@ window.GOVT_PREP_DATA = [
         "topic": "english",
         "prompt": "Transform into passive: “The office will email the receipt.” Then report: Nila said, “I have submitted my form.”",
         "sources": [],
-        "explanation": "The receipt will be emailed by the office. Nila said that she had submitted her form.",
         "type": "written"
       },
       {
@@ -4174,7 +4242,6 @@ window.GOVT_PREP_DATA = [
         "topic": "english",
         "prompt": "Translate: ‘কোনো তথ্য ভুল হলে আবেদনকারী নির্ধারিত সময়ের মধ্যে তা সংশোধন করতে পারবেন।’",
         "sources": [],
-        "explanation": "If any information is incorrect, applicants can correct it within the specified period.",
         "type": "written"
       },
       {
@@ -4182,7 +4249,6 @@ window.GOVT_PREP_DATA = [
         "topic": "english",
         "prompt": "Write a short formal email asking for clarification about the documents needed for an exam.",
         "sources": [],
-        "explanation": "Use a meaningful subject line, identify the exam, ask specific questions about originals/copies, and close politely.",
         "type": "written"
       },
       {
@@ -4190,7 +4256,6 @@ window.GOVT_PREP_DATA = [
         "topic": "gk",
         "prompt": "জাতিসংঘ সাধারণ পরিষদ ও নিরাপত্তা পরিষদের গঠন এবং কার্যক্রমের দুটি পার্থক্য লিখুন।",
         "sources": [],
-        "explanation": "সাধারণ পরিষদে সব সদস্যরাষ্ট্র, নিরাপত্তা পরিষদে ১৫ সদস্য। সাধারণ পরিষদ বিস্তৃত বিষয় আলোচনা ও সুপারিশ করতে পারে। নিরাপত্তা পরিষদের প্রধান দায়িত্ব আন্তর্জাতিক শান্তি ও নিরাপত্তা।",
         "type": "written"
       },
       {
@@ -4198,7 +4263,6 @@ window.GOVT_PREP_DATA = [
         "topic": "gk",
         "prompt": "মুজিবনগর সরকারের গঠন, শপথ ও কূটনৈতিক কাজের ওপর একটি সংক্ষিপ্ত সময়রেখা লিখুন।",
         "sources": [],
-        "explanation": "১০ এপ্রিল ১৯৭১ গঠন, ১৭ এপ্রিল শপথ। পরবর্তী সময়ে বিদেশে মিশন ও প্রতিনিধিদলের 통해 আন্তর্জাতিক সমর্থনের চেষ্টা উল্লেখ করুন।",
         "type": "written"
       },
       {
@@ -4206,7 +4270,6 @@ window.GOVT_PREP_DATA = [
         "topic": "gk",
         "prompt": "ওজোন স্তর ক্ষয় ও জলবায়ু পরিবর্তনের মধ্যে প্রধান পার্থক্য ব্যাখ্যা করুন।",
         "sources": [],
-        "explanation": "ওজোন ক্ষয়ে অতিবেগুনি রশ্মি বেশি পৌঁছায়। জলবায়ু পরিবর্তনে গ্রিনহাউস গ্যাসের কারণে পৃথিবীর তাপধারণ ও জলবায়ুর ধরন বদলায়।",
         "type": "written"
       },
       {
@@ -4214,7 +4277,6 @@ window.GOVT_PREP_DATA = [
         "topic": "gk",
         "prompt": "বৈদ্যুতিক ক্ষমতা ও শক্তির পার্থক্য লিখুন। একটি ১০০ ওয়াটের বাতি ৫ ঘণ্টায় কত কিলোওয়াট-ঘণ্টা শক্তি ব্যবহার করবে?",
         "sources": [],
-        "explanation": "ক্ষমতা শক্তি ব্যবহারের হার। শক্তি = ক্ষমতা × সময় = ০.১ kW × ৫ ঘণ্টা = ০.৫ kWh।",
         "type": "written"
       },
       {
@@ -4222,7 +4284,6 @@ window.GOVT_PREP_DATA = [
         "topic": "programming",
         "prompt": "C-তে ৫ উপাদানের array থেকে সবচেয়ে বড় মান খুঁজতে loop লিখুন। [-5, -2, -9, -3, -1] দিয়ে পরীক্ষা করুন।",
         "sources": [],
-        "explanation": "max = a[0] দিয়ে শুরু করুন, index ১ থেকে ৪ পর্যন্ত মান তুলনা করুন। ফল -১। শুরুতে max = 0 করলে সব ঋণাত্মক ইনপুটে ভুল হবে।",
         "type": "written"
       },
       {
@@ -4230,7 +4291,6 @@ window.GOVT_PREP_DATA = [
         "topic": "algorithms",
         "prompt": "Insertion sort দিয়ে [9, 3, 6, 2] সাজান। প্রতিটি insertion-এর পরে array লিখুন।",
         "sources": [],
-        "explanation": "[3, 9, 6, 2] → [3, 6, 9, 2] → [2, 3, 6, 9]। প্রতিবার নতুন মানটি সাজanao বাঁ অংশে বসে।",
         "type": "written"
       },
       {
@@ -4238,7 +4298,6 @@ window.GOVT_PREP_DATA = [
         "topic": "database",
         "prompt": "Ticket(id, status) টেবিলে প্রতিটি status-এর সংখ্যা বের করুন। দুইটির কম টিকিট আছে এমন status বাদ দিন।",
         "sources": [],
-        "explanation": "SELECT status, COUNT(*) FROM Ticket GROUP BY status HAVING COUNT(*) >= 2; এখানে শর্তটি দলের গণনায়, তাই HAVING।",
         "type": "written"
       },
       {
@@ -4246,7 +4305,6 @@ window.GOVT_PREP_DATA = [
         "topic": "networking",
         "prompt": "192.168.1.128/27 subnet-এর network, usable range এবং broadcast বের করুন।",
         "sources": [],
-        "explanation": "ব্লক আকার ৩২। Network 192.168.1.128, usable 192.168.1.129–192.168.1.158, broadcast 192.168.1.159।",
         "type": "written"
       },
       {
@@ -4254,7 +4312,6 @@ window.GOVT_PREP_DATA = [
         "topic": "bangla-sahityo",
         "prompt": "কাজী নজরুল ইসলামের জন্মমৃত্যু বর্ষ ও njihের দুটি গুরুত্বপূর্ণ রচনা লিখুন।",
         "sources": [],
-        "explanation": "জন্ম ১৮৯৯, মৃত্যু ১৯৭৬। গুরুত্বপূর্ণ রচনা: ‘বিদ্রোহী’ কবিতা ও ‘অগ্নিবীণা’ কাব্যসংগ্রহ।",
         "type": "written"
       },
       {
@@ -4262,7 +4319,6 @@ window.GOVT_PREP_DATA = [
         "topic": "bangla-sahityo",
         "prompt": "বেগম রোকেয়ার নারী মুক্তির চিন্তধারা ও ‘সুলতানার স্বপ্ন’ গল্পের মূল বিষয়বস্তু ব্যাখ্যা করুন।",
         "sources": [],
-        "explanation": "বেগম রোকেয়া নারীর শিক্ষা ও স্বাধীনতার পক্ষপতি ছিলেন। ‘সুলতানার স্বপ্ন’ে নারীদের পরিচালিত বিশ্বের চিত্র ফুটে ওٹھে।",
         "type": "written"
       },
       {
@@ -4270,7 +4326,6 @@ window.GOVT_PREP_DATA = [
         "topic": "english-writing",
         "prompt": "Write a 150-word formal letter to a bank manager requesting an education loan. Mention course, amount, and repayment plan.",
         "sources": [],
-        "explanation": "Include sender address, date, bank manager's name, subject line, salutation, body with loan details, and polite closing.",
         "type": "written"
       },
       {
@@ -4278,7 +4333,6 @@ window.GOVT_PREP_DATA = [
         "topic": "english-writing",
         "prompt": "Write a 120-word report on a cybersecurity training program conducted for government employees. State date, venue, topics covered, and outcome.",
         "sources": [],
-        "explanation": "Use report format: title, date, introduction, body with facts, and conclusion with recommendations.",
         "type": "written"
       },
       {
@@ -4286,7 +4340,6 @@ window.GOVT_PREP_DATA = [
         "topic": "gk-science",
         "prompt": "পৃথিবীর বায়ুমণ্ডলের প্রধান গ্যাসের নাম ও তাদের approximate শতাংশ লিখুন।",
         "sources": [],
-        "explanation": "নাইট্রোজেন প্রায় ৭৮%, অক্সিজেন প্রায় ২১%, বাকি ১% আরগন, কার্বন ডাই-অক্সাইড ও অন্যান্য গ্যাস।",
         "type": "written"
       },
       {
@@ -4294,7 +4347,6 @@ window.GOVT_PREP_DATA = [
         "topic": "gk-science",
         "prompt": "Newton-এর গতির তিনটি নীতি সংক্ষেপে লিখুন।",
         "sources": [],
-        "explanation": "১ম: নিরন্তর গতির inertia; ২য়: Force = mass × acceleration; ৩য়: প্রতিটি ক্রিয়ার সমান ও opposite বিক্রিয়া আছে।",
         "type": "written"
       },
       {
@@ -4302,7 +4354,6 @@ window.GOVT_PREP_DATA = [
         "topic": "python-programming",
         "prompt": "Python-এ একটি লিস্ট থেকে জোড় সংখ্যা বের করার ফাংশন লিখুন। [1, 2, 3, 4, 5, 6] দিয়ে পরীক্ষা করুন।",
         "sources": [],
-        "explanation": "[x for x in lst if x % 2 == 0] ব্যবহার করুন। ফল: [2, 4, 6]।",
         "type": "written"
       },
       {
@@ -4310,7 +4361,6 @@ window.GOVT_PREP_DATA = [
         "topic": "python-programming",
         "prompt": "Python-এ একটি ফাইলে লাইন সংখ্যা গুনে প্রিন্ট করার কোড লিখুন।",
         "sources": [],
-        "explanation": "with open(\"file.txt\") as f: lines = f.readlines(); print(len(lines))। ফাইল নিরাপদে খোলা ও বন্ধ হয়।",
         "type": "written"
       },
       {
@@ -4318,7 +4368,6 @@ window.GOVT_PREP_DATA = [
         "topic": "web-technology",
         "prompt": "একটি সাধারণ HTML রেজিস্ট্রেশন ফর্মের কোড লিখুন যার নাম, ইমেইল ও পাসওয়ার্ড ফিল্ড থাকবে।",
         "sources": [],
-        "explanation": "<form> ট্যাগের ভেতরে <input type=\"text\">, <input type=\"email\">, <input type=\"password\"> ও <button type=\"submit\"> ব্যবহার করুন।",
         "type": "written"
       },
       {
@@ -4326,7 +4375,6 @@ window.GOVT_PREP_DATA = [
         "topic": "web-technology",
         "prompt": "CSS দিয়ে একটি ডিভের ব্যাকগ্রাউন্ড নীল করা ও ফন্ট সাইজ ১৬px করার কোড লিখুন।",
         "sources": [],
-        "explanation": "div { background-color: blue; font-size: 16px; } সিলেক্টর দিয়ে ডিভ স্টাইল করা যায়।",
         "type": "written"
       },
       {
@@ -4334,7 +4382,6 @@ window.GOVT_PREP_DATA = [
         "topic": "cloud-basics",
         "prompt": "IaaS, PaaS ও SaaS-এর পার্থক্য এক টেবিলে লিখুন।",
         "sources": [],
-        "explanation": "IaaS: ভার্চুয়াল হার্ডওয়্যার; PaaS: ডেভেলপমেন্ট প্ল্যাটফর্ম; SaaS: পূর্ণ সফটওয়্যার পরিষেবা।",
         "type": "written"
       },
       {
@@ -4342,7 +4389,6 @@ window.GOVT_PREP_DATA = [
         "topic": "cloud-basics",
         "prompt": "ক্লাউড কম্পিউটিংয়ে ডাটা সুরক্ষার দুটি গুরুত্বপূর্ণobi লিখুন।",
         "sources": [],
-        "explanation": "এনক্রিপশন ও অ্যাক্সেস কন্ট্রোল; নিয়মিত ব্যাকআপ।",
         "type": "written"
       },
       {
@@ -4350,7 +4396,6 @@ window.GOVT_PREP_DATA = [
         "topic": "git-version-control",
         "prompt": "একটি নতুন গিট রেপোজিটরি তৈরি করে প্রথম কমিট করার ধাপগুলো লিখুন।",
         "sources": [],
-        "explanation": "git init, git add ., git commit -m \"Initial commit\"। ধাপগুলো ক্রমানুসারে নম্বর দিন।",
         "type": "written"
       },
       {
@@ -4358,7 +4403,6 @@ window.GOVT_PREP_DATA = [
         "topic": "git-version-control",
         "prompt": "গিট ব্রাঞ্চ কী এবং একাধিক brandன்ச ব্যবস্থাপনা কীভাবে করা যায়?",
         "sources": [],
-        "explanation": "ব্রাঞ্চ হলো কোডের একটি পৃথক লাইন। git branch, git checkout, git merge ব্যবহার করে branch ব্যবস্থাপনা করা যায়।",
         "type": "written"
       },
       {
@@ -4366,7 +4410,6 @@ window.GOVT_PREP_DATA = [
         "topic": "ai-ml-basics",
         "prompt": "Supervised ও Unsupervised learning-এর পার্থক্য টেবিলে লিখুন।",
         "sources": [],
-        "explanation": "Supervised: লেবেলড ডেটা, outliers predict; Unsupervised: অলেবেলড ডেটা, প্যাটার্ন খোঁজা।",
         "type": "written"
       },
       {
@@ -4374,8 +4417,347 @@ window.GOVT_PREP_DATA = [
         "topic": "ai-ml-basics",
         "prompt": "একটি মেশিন লার্নিং মডেল train ও test করার ধাপগুলো লিখুন।",
         "sources": [],
-        "explanation": "ডেটা সংগ্রহ, প্রিপ্রসেসিং, মডেল সিলেকশন, ট্রেইনিং, ইভ্যালুয়েশন, ডিপ্লয়মেন্ট।",
         "type": "written"
+      },
+      {
+        "id": "AP26-M001",
+        "topic": "bangla",
+        "prompt": "কাউকে ‘আমড়াকাঠের ঢেঁকি’ বললে কী বোঝানো হয়?",
+        "sources": [],
+        "explanation": "বাগধারাটি অকেজো বা অপদার্থ ব্যক্তিকে বোঝায়।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ৮",
+        "type": "mcq",
+        "options": [
+          "দৃঢ়প্রতিজ্ঞ",
+          "অপদার্থ",
+          "পরিশ্রমী",
+          "ভীরু"
+        ],
+        "answer": 1,
+        "mockOnly": true
+      },
+      {
+        "id": "AP26-M002",
+        "topic": "bangla",
+        "prompt": "‘আম আঁটির ভেঁপু’ কোন উপন্যাসের সঙ্গে সম্পর্কিত?",
+        "sources": [],
+        "explanation": "অপু ও দুর্গার শৈশবের গল্প বিভূতিভূষণের পথের পাঁচালীর অংশ।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ১৩",
+        "type": "mcq",
+        "options": [
+          "পথের পাঁচালী",
+          "পদ্মা নদীর মাঝি",
+          "পুতুলনাচের ইতিকথা",
+          "আরণ্যক"
+        ],
+        "answer": 0,
+        "mockOnly": true
+      },
+      {
+        "id": "AP26-M003",
+        "topic": "bangla",
+        "prompt": "বাংলা ‘বর্ণপরিচয়’ কার লেখা?",
+        "sources": [],
+        "explanation": "বিদ্যাসাগর বাংলা বর্ণ ও প্রাথমিক পাঠ শেখানোর জন্য বর্ণপরিচয় লিখেছিলেন।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ৬০",
+        "type": "mcq",
+        "options": [
+          "উইলিয়াম কেরি",
+          "রাজা রামমোহন রায়",
+          "ঈশ্বরচন্দ্র বিদ্যাসাগর",
+          "বঙ্কিমচন্দ্র চট্টোপাধ্যায়"
+        ],
+        "answer": 2,
+        "mockOnly": true
+      },
+      {
+        "id": "AP26-M004",
+        "topic": "bangla",
+        "prompt": "ভাষাবিজ্ঞানে phonology-এর বাংলা পরিভাষা কোনটি?",
+        "sources": [],
+        "explanation": "ধ্বনিতত্ত্ব ভাষায় ধ্বনির বিন্যাস ও ভূমিকা নিয়ে আলোচনা করে।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ৭২",
+        "type": "mcq",
+        "options": [
+          "ধ্বনিতত্ত্ব",
+          "রূপতত্ত্ব",
+          "বাক্যতত্ত্ব",
+          "অর্থতত্ত্ব"
+        ],
+        "answer": 0,
+        "mockOnly": true
+      },
+      {
+        "id": "AP26-M005",
+        "topic": "english",
+        "prompt": "Identify the part of speech of “hereditary” in “The condition is hereditary.”",
+        "sources": [],
+        "explanation": "Hereditary বংশগত অর্থে condition-এর বৈশিষ্ট্য জানাচ্ছে।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ১৬",
+        "type": "mcq",
+        "options": [
+          "adverb",
+          "adjective",
+          "verb",
+          "noun"
+        ],
+        "answer": 1,
+        "mockOnly": true
+      },
+      {
+        "id": "AP26-M006",
+        "topic": "english",
+        "prompt": "Complete the sentence. She is good ___ solving puzzles.",
+        "sources": [],
+        "explanation": "কোনো কাজে দক্ষতা বোঝাতে good at + noun বা -ing রূপ বসে।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ২১",
+        "type": "mcq",
+        "options": [
+          "with",
+          "on",
+          "to",
+          "at"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "AP26-M007",
+        "topic": "english",
+        "prompt": "Complete the request. Would you mind ___ the figures again?",
+        "sources": [],
+        "explanation": "Would you mind-এর পরে ক্রিয়ার -ing রূপ ব্যবহার করা হয়।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ৩৫",
+        "type": "mcq",
+        "options": [
+          "checked",
+          "checking",
+          "to check",
+          "check"
+        ],
+        "answer": 1,
+        "mockOnly": true
+      },
+      {
+        "id": "AP26-M008",
+        "topic": "english",
+        "prompt": "Complete the sentence. He dreams ___ opening a bookstore.",
+        "sources": [],
+        "explanation": "এখানে স্বপ্ন বা আকাঙ্ক্ষা বোঝাতে dreams of + -ing রূপটি যথাযথ।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ১০০",
+        "type": "mcq",
+        "options": [
+          "in",
+          "about to",
+          "of",
+          "by"
+        ],
+        "answer": 2,
+        "mockOnly": true
+      },
+      {
+        "id": "AP26-M009",
+        "topic": "gk",
+        "prompt": "স্বাধীন বাংলাদেশের প্রথম সংসদ নির্বাচন কোন সালে হয়?",
+        "sources": [],
+        "explanation": "বাংলাদেশের প্রথম জাতীয় সংসদ নির্বাচন অনুষ্ঠিত হয় ৭ মার্চ ১৯৭৩।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ৬",
+        "type": "mcq",
+        "options": [
+          "১৯৭২",
+          "১৯৭৪",
+          "১৯৭৫",
+          "১৯৭৩"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "AP26-M010",
+        "topic": "gk",
+        "prompt": "CEDAW কোন বিষয় নিয়ে করা জাতিসংঘের সনদ?",
+        "sources": [],
+        "explanation": "নামটির পূর্ণরূপ Convention on the Elimination of All Forms of Discrimination Against Women।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ৪১",
+        "type": "mcq",
+        "options": [
+          "শ্রমিকের নিরাপত্তা",
+          "শিশুদের পুষ্টি",
+          "নারীর প্রতি বৈষম্য দূর করা",
+          "শরণার্থীদের আশ্রয়"
+        ],
+        "answer": 2,
+        "mockOnly": true
+      },
+      {
+        "id": "AP26-M011",
+        "topic": "gk",
+        "prompt": "আয়তনে দক্ষিণ আমেরিকার বৃহত্তম দেশ কোনটি?",
+        "sources": [],
+        "explanation": "দক্ষিণ আমেরিকার বৃহত্তম ভূখণ্ড ব্রাজিলের।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ৭৫",
+        "type": "mcq",
+        "options": [
+          "পেরু",
+          "ব্রাজিল",
+          "কলম্বিয়া",
+          "আর্জেন্টিনা"
+        ],
+        "answer": 1,
+        "mockOnly": true
+      },
+      {
+        "id": "AP26-M012",
+        "topic": "gk",
+        "prompt": "কোন গ্রহকে লাল গ্রহ বলা হয়?",
+        "sources": [],
+        "explanation": "মঙ্গলের পৃষ্ঠে লোহার অক্সাইডের জন্য লালচে দেখায়।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ৮৬",
+        "type": "mcq",
+        "options": [
+          "শুক্র",
+          "বৃহস্পতি",
+          "মঙ্গল",
+          "বুধ"
+        ],
+        "answer": 2,
+        "mockOnly": true
+      },
+      {
+        "id": "AP26-M013",
+        "topic": "programming",
+        "prompt": "C-তে x-এর মান ৭ করতে কোন বিবৃতিটি ব্যবহার করবেন?",
+        "sources": [],
+        "explanation": "একক সমান চিহ্ন মান বসায়। দ্বৈত সমান চিহ্ন মানের সমতা পরীক্ষা করে।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ২",
+        "type": "mcq",
+        "options": [
+          "x != 7;",
+          "x = 7;",
+          "x <= 7;",
+          "x == 7;"
+        ],
+        "answer": 1,
+        "mockOnly": true
+      },
+      {
+        "id": "AP26-M014",
+        "topic": "programming",
+        "prompt": "C-তে কোন লুপে শর্ত পরীক্ষা করার আগে লুপের দেহ একবার চলে?",
+        "sources": [],
+        "explanation": "do-while প্রথমে দেহ চালায়, পরে শর্ত পরীক্ষা করে।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ৪",
+        "type": "mcq",
+        "options": [
+          "nested for",
+          "while",
+          "for",
+          "do-while"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "AP26-M015",
+        "topic": "programming",
+        "prompt": "Python-এ একটি সাধারণ ফাংশনের সংজ্ঞা শুরু করতে কোন কীওয়ার্ড বসে?",
+        "sources": [],
+        "explanation": "Python-এ def-এর পরে ফাংশনের নাম ও প্যারামিটার লেখা হয়।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ৫",
+        "type": "mcq",
+        "options": [
+          "def",
+          "function",
+          "func",
+          "define"
+        ],
+        "answer": 0,
+        "mockOnly": true
+      },
+      {
+        "id": "AP26-M016",
+        "topic": "algorithms",
+        "prompt": "সাজানো তালিকায় বাইনারি সার্চের সবচেয়ে খারাপ অবস্থার সময় জটিলতা কত?",
+        "sources": [],
+        "explanation": "প্রতি ধাপে খোঁজার অংশ প্রায় অর্ধেক হয়।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ১৯",
+        "type": "mcq",
+        "options": [
+          "O(n)",
+          "O(2ⁿ)",
+          "O(log n)",
+          "O(n²)"
+        ],
+        "answer": 2,
+        "mockOnly": true
+      },
+      {
+        "id": "AP26-M017",
+        "topic": "networking",
+        "prompt": "স্থানীয় নেটওয়ার্কে কোনো ডিভাইসকে স্বয়ংক্রিয়ভাবে IP ঠিকানা দেওয়ার জন্য কোন প্রোটোকল ব্যবহৃত হয়?",
+        "sources": [],
+        "explanation": "DHCP সার্ভার ডিভাইসকে IP ঠিকানা ও প্রয়োজনীয় নেটওয়ার্ক সেটিং দেয়।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ৪৬",
+        "type": "mcq",
+        "options": [
+          "SMTP",
+          "DHCP",
+          "HTTP",
+          "DNS"
+        ],
+        "answer": 1,
+        "mockOnly": true
+      },
+      {
+        "id": "AP26-M018",
+        "topic": "networking",
+        "prompt": "ওয়েব ঠিকানাকে URL বলা হয়। এর পূর্ণরূপ কী?",
+        "sources": [],
+        "explanation": "Uniform Resource Locator নেটওয়ার্কে কোনো রিসোর্সের ঠিকানা চিহ্নিত করে।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ৬৫",
+        "type": "mcq",
+        "options": [
+          "Unified Reference List",
+          "Universal Record Location",
+          "Uniform Resource Link",
+          "Uniform Resource Locator"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "AP26-M019",
+        "topic": "systems",
+        "prompt": "১০ Ω রোধের দুই প্রান্তে ২০ V দিলে কারেন্ট ও শক্তি ব্যয়ের হার কত?",
+        "sources": [],
+        "explanation": "I = V/R = ২ A। P = VI = ৪০ W।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ৮১",
+        "type": "mcq",
+        "options": [
+          "২ A ও ২০ W",
+          "২ A ও ৪০ W",
+          "৪ A ও ৮০ W",
+          "০.৫ A ও ১০ W"
+        ],
+        "answer": 1,
+        "mockOnly": true
+      },
+      {
+        "id": "AP26-M020",
+        "topic": "algorithms",
+        "prompt": "প্রথম ঢোকানো উপাদানটি আগে বের হয় কোন ডেটা স্ট্রাকচারে?",
+        "sources": [],
+        "explanation": "Queue প্রথমে আসা উপাদান আগে সরায়, যেমন একটি সাধারণ সারি।",
+        "reference": "বিপিএসসি · ২৯ অক্টোবর ২০২৬ · প্রশ্ন ৯৩",
+        "type": "mcq",
+        "options": [
+          "Stack",
+          "Graph",
+          "Queue",
+          "Binary tree"
+        ],
+        "answer": 2,
+        "mockOnly": true
       },
       {
         "id": "APM-001",
@@ -4391,7 +4773,8 @@ window.GOVT_PREP_DATA = [
           "সহোদর"
         ],
         "answer": 0,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "APM-002",
@@ -4407,7 +4790,8 @@ window.GOVT_PREP_DATA = [
           "দ্বন্দ্ব"
         ],
         "answer": 3,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "APM-003",
@@ -4423,7 +4807,8 @@ window.GOVT_PREP_DATA = [
           "উদ্ভব"
         ],
         "answer": 0,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "APM-004",
@@ -4439,7 +4824,8 @@ window.GOVT_PREP_DATA = [
           "আনুসঙ্গিক"
         ],
         "answer": 1,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "APM-005",
@@ -4455,7 +4841,8 @@ window.GOVT_PREP_DATA = [
           "for"
         ],
         "answer": 0,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "APM-006",
@@ -4471,7 +4858,8 @@ window.GOVT_PREP_DATA = [
           "would have missed"
         ],
         "answer": 3,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "APM-007",
@@ -4487,7 +4875,8 @@ window.GOVT_PREP_DATA = [
           "opaque"
         ],
         "answer": 3,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "APM-008",
@@ -4503,7 +4892,8 @@ window.GOVT_PREP_DATA = [
           "an advice and advice"
         ],
         "answer": 1,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "APM-009",
@@ -4519,7 +4909,8 @@ window.GOVT_PREP_DATA = [
           "৪ নভেম্বর ১৯৭২"
         ],
         "answer": 2,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "APM-010",
@@ -4535,7 +4926,8 @@ window.GOVT_PREP_DATA = [
           "হাইগ্রোমিটার"
         ],
         "answer": 0,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "APM-011",
@@ -4551,7 +4943,8 @@ window.GOVT_PREP_DATA = [
           "ভিয়েনা"
         ],
         "answer": 2,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "APM-012",
@@ -4567,7 +4960,8 @@ window.GOVT_PREP_DATA = [
           "থার্মোস্ফিয়ার"
         ],
         "answer": 2,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "APM-013",
@@ -4583,7 +4977,8 @@ window.GOVT_PREP_DATA = [
           "1"
         ],
         "answer": 3,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "APM-014",
@@ -4599,7 +4994,8 @@ window.GOVT_PREP_DATA = [
           "২"
         ],
         "answer": 2,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "APM-015",
@@ -4615,7 +5011,8 @@ window.GOVT_PREP_DATA = [
           "১৮ ও ২৪"
         ],
         "answer": 3,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "APM-016",
@@ -4631,7 +5028,8 @@ window.GOVT_PREP_DATA = [
           "২, তারপর ৯"
         ],
         "answer": 3,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "APM-017",
@@ -4647,7 +5045,8 @@ window.GOVT_PREP_DATA = [
           "১"
         ],
         "answer": 2,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "APM-018",
@@ -4663,7 +5062,8 @@ window.GOVT_PREP_DATA = [
           "DISTINCT"
         ],
         "answer": 1,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "APM-019",
@@ -4679,7 +5079,8 @@ window.GOVT_PREP_DATA = [
           "নির্দিষ্ট পোর্টে ইথারনেট ফ্রেম পাঠায়"
         ],
         "answer": 3,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "APM-020",
@@ -4695,7 +5096,8 @@ window.GOVT_PREP_DATA = [
           "1101"
         ],
         "answer": 3,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       }
     ]
   },
@@ -4711,13 +5113,15 @@ window.GOVT_PREP_DATA = [
       "মক শেষে ভুল উত্তরের ব্যাখ্যা পড়ুন। হিসাবের ভুল, নিয়মের ভুল ও সময়ের অভাব আলাদা করে লিখলে কোনটি আবার পড়তে হবে বোঝা যায়।"
     ],
     "questionFile": "bank-ad-general.txt",
+    "sourceQuestionFile": "bank-ad-general-paper-practice.txt",
     "reviewed": "2026-12-22",
     "patternLabel": "বাংলাদেশ ব্যাংক · সিলেবাস বিজ্ঞপ্তি",
     "patternSource": "https://erecruitment.bb.org.bd/career/20260504_bb_38.pdf",
     "writtenPattern": "লিখিত · ২০০ নম্বর · ২ ঘণ্টা",
     "mock": {
       "label": "Job ID 302-এর প্রিলিমিনারির অনুপাতে সংক্ষিপ্ত মক",
-      "questionFile": "bank-ad-general-mock.txt",
+      "questionFile": "bank-ad-general-paper-mock.txt",
+      "previousQuestionFile": "bank-ad-general-mock.txt",
       "minutes": 12,
       "penalty": 0.25,
       "distribution": {
@@ -4941,6 +5345,134 @@ window.GOVT_PREP_DATA = [
       }
     ],
     "questions": [
+      {
+        "id": "BB26-P001",
+        "topic": "english",
+        "prompt": "A speaker gives laconic answers, often using just two or three words. What does “laconic” mean?",
+        "sources": [],
+        "explanation": "Laconic অর্থ খুব কম কথায় নিজের বক্তব্য প্রকাশ করেন এমন।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ১৫",
+        "type": "mcq",
+        "options": [
+          "speaking very loudly",
+          "speaking informally",
+          "speaking unclearly",
+          "using few words"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "BB26-P002",
+        "topic": "bangla",
+        "prompt": "‘কতক’ শব্দের সন্ধি বিচ্ছেদ কোনটি?",
+        "sources": [],
+        "explanation": "কত ও এক একত্রিত হয়ে কতক হয়েছে।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ৩৬",
+        "type": "mcq",
+        "options": [
+          "ক + তক",
+          "কৎ + অক",
+          "কত + অক্ষ",
+          "কত + এক"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "BB26-P003",
+        "topic": "math",
+        "prompt": "গুণোত্তর ধারার তৃতীয় পদ ১২ ও ষষ্ঠ পদ ৯৬ হলে প্রথম আট পদের যোগফল কত?",
+        "sources": [],
+        "explanation": "অনুপাতের ঘন ৯৬ ÷ ১২ = ৮। অনুপাত ২, প্রথম পদ ৩। যোগফল ৩ × (২⁸ − ১) = ৭৬৫।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ৪৯",
+        "type": "mcq",
+        "options": [
+          "৭৬৫",
+          "৫১০",
+          "৩৮৪",
+          "১,০২০"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "BB26-P004",
+        "topic": "reasoning",
+        "prompt": "তালিকায় একজন ওপর থেকে সপ্তম ও নিচ থেকে ২৬তম। তালিকায় মোট কয়জন আছেন?",
+        "sources": [],
+        "explanation": "দুই দিকের অবস্থান যোগ করলে ওই ব্যক্তিকে দুবার ধরা হয়। ৭ + ২৬ − ১ = ৩২।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ৬৬",
+        "type": "mcq",
+        "options": [
+          "৩২",
+          "৩১",
+          "৩৩",
+          "৩৫"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "BB26-P005",
+        "topic": "banking",
+        "prompt": "মূল্যস্ফীতি কমাতে কেন্দ্রীয় ব্যাংক সংকোচনমূলক মুদ্রানীতি নিলে কোন পদক্ষেপটি নিতে পারে?",
+        "sources": [],
+        "explanation": "নীতি সুদহার বাড়ালে ঋণের ব্যয় বাড়ার চাপ তৈরি হয় এবং চাহিদা কমতে পারে।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ৮৪",
+        "type": "mcq",
+        "options": [
+          "নীতি সুদহার বাড়ানো",
+          "নীতি সুদহার কমানো",
+          "খোলা বাজারে সরকারি সিকিউরিটি কেনা",
+          "ব্যাংকের নগদ জমার প্রয়োজন কমানো"
+        ],
+        "answer": 0
+      },
+      {
+        "id": "BB26-P006",
+        "topic": "ict",
+        "prompt": "কম্পিউটার চালুর সময় অপারেটিং সিস্টেমের আগে হার্ডওয়্যার প্রস্তুত করে কোন ফার্মওয়্যার?",
+        "sources": [],
+        "explanation": "BIOS বা UEFI হার্ডওয়্যার চালু করে এবং অপারেটিং সিস্টেম লোড হওয়ার কাজ শুরু করে।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ৯৬",
+        "type": "mcq",
+        "options": [
+          "ব্রাউজার",
+          "ওয়ার্ড প্রসেসর",
+          "ফাইল ম্যানেজার",
+          "BIOS বা UEFI"
+        ],
+        "answer": 3
+      },
+      {
+        "id": "BB26-W001",
+        "topic": "bangla",
+        "prompt": "ক্ষুদ্র উদ্যোক্তাদের ব্যবসা বড় করতে প্রযুক্তি কীভাবে সাহায্য করে? দুটি উদাহরণ দিয়ে বাংলায় বিশ্লেষণধর্মী লেখা লিখুন।",
+        "sources": [],
+        "reference": "বাংলাদেশ ব্যাংক · ৭ আগস্ট ২০২৬ · লিখিত ১(ক)",
+        "type": "written"
+      },
+      {
+        "id": "BB26-W002",
+        "topic": "english",
+        "prompt": "Can remittances support labour migration while weakening domestic production? Discuss the benefits and the risks in English.",
+        "sources": [],
+        "reference": "বাংলাদেশ ব্যাংক · ৭ আগস্ট ২০২৬ · লিখিত ২(ক)",
+        "type": "written"
+      },
+      {
+        "id": "BB26-W003",
+        "topic": "math",
+        "prompt": "কেজিতে ৪৫ ও ৬০ টাকা দামের দুই ধরনের চাল মিশিয়ে ৬৬ টাকায় বিক্রি করলে ২০% লাভ হয়। প্রথম চালের দাম ৭৫ টাকা হলে আগের অনুপাতে মিশিয়ে ২০% লাভের জন্য মিশ্রণটি কেজিতে কত দামে বিক্রি করতে হবে?",
+        "sources": [],
+        "reference": "বাংলাদেশ ব্যাংক · ৭ আগস্ট ২০২৬ · লিখিত ৩(ক)",
+        "type": "written"
+      },
+      {
+        "id": "BB26-W004",
+        "topic": "reasoning",
+        "prompt": "সরাসরি পাওয়া অর্থনৈতিক তথ্য বিশ্লেষণ করে কৃত্রিম বুদ্ধিমত্তা মুদ্রানীতি কমিটির চেয়ে ভালো সিদ্ধান্ত নিতে পারে কি? পক্ষে ও বিপক্ষে যুক্তি দিন।",
+        "sources": [],
+        "reference": "বাংলাদেশ ব্যাংক · ৭ আগস্ট ২০২৬ · লিখিত ৮(খ)",
+        "type": "written"
+      },
       {
         "id": "AD-M001",
         "topic": "bangla",
@@ -6536,7 +7068,6 @@ window.GOVT_PREP_DATA = [
         "topic": "bangla",
         "prompt": "ডিজিটাল আর্থিক সেবায় গ্রাহক সুরক্ষা নিয়ে ১৫০ শব্দের বিশ্লেষণ লিখুন।",
         "sources": [],
-        "explanation": "প্রথম অনুচ্ছেদে ডিজিটাল সেবায় সময় ও খরচ কমার সুযোগ দেখান। এরপর ভুয়া ফোনকল, ভুল নম্বরে টাকা পাঠানো এবং অভিযোগ নিষ্পত্তির উদাহরণ দিন। উপসংহারে সহজ অভিযোগ পদ্ধতি, সতর্কবার্তা ও আর্থিক শিক্ষার ভূমিকা লিখুন।",
         "type": "written"
       },
       {
@@ -6544,7 +7075,6 @@ window.GOVT_PREP_DATA = [
         "topic": "bangla",
         "prompt": "বাক্য দুটি প্রমিত করুন। (ক) সভায় সকল সদস্যগুলো উপস্থিত ছিলেন। (খ) তিনি আমার থেকে বয়সে বড়তর।",
         "sources": [],
-        "explanation": "(ক) সভায় সব সদস্য উপস্থিত ছিলেন। ‘সব’ দিয়েই বহুত্ব বোঝানো হয়েছে। (খ) তিনি আমার চেয়ে বয়সে বড়। ‘চেয়ে’ তুলনা বোঝাচ্ছে।",
         "type": "written"
       },
       {
@@ -6552,7 +7082,6 @@ window.GOVT_PREP_DATA = [
         "topic": "english",
         "prompt": "Translate into English. সময়মতো ঋণ পরিশোধ করলে গ্রাহকের ঋণ ইতিহাস ভালো থাকে। ব্যাংকের উচিত গ্রাহককে কিস্তির তারিখ আগে জানানো।",
         "sources": [],
-        "explanation": "Repaying loans on time helps customers maintain a good credit history. Banks should inform customers of their installment due dates in advance.",
         "type": "written"
       },
       {
@@ -6560,7 +7089,6 @@ window.GOVT_PREP_DATA = [
         "topic": "english",
         "prompt": "In about 150 words, explain how digital payments can help small businesses. Include one challenge.",
         "sources": [],
-        "explanation": "Start with lower cash-handling costs or faster settlement. Explain how payment records help a shop track sales. Discuss a challenge such as transaction fees or unreliable connectivity, then give one practical response.",
         "type": "written"
       },
       {
@@ -6568,7 +7096,6 @@ window.GOVT_PREP_DATA = [
         "topic": "english",
         "prompt": "Rewrite in the passive. ‘The bank will notify the applicants by Monday.’ Then correct the error in ‘Each of the files have a reference number.’",
         "sources": [],
-        "explanation": "The applicants will be notified by the bank by Monday. Each of the files has a reference number. The subject each is singular.",
         "type": "written"
       },
       {
@@ -6576,7 +7103,6 @@ window.GOVT_PREP_DATA = [
         "topic": "math",
         "prompt": "৫০,০০০ টাকার ৬০% বার্ষিক ৮% এবং বাকি অংশ ৬% সরল সুদে রাখা হলো। ১৮ মাসে মোট সুদ এবং কার্যকর বার্ষিক হার বের করুন।",
         "sources": [],
-        "explanation": "৩০,০০০ × ০.০৮ × ১.৫ = ৩,৬০০। ২০,০০০ × ০.০৬ × ১.৫ = ১,৮০০। মোট সুদ ৫,৪০০ টাকা। এক বছরের সুদ ৩,৬০০ টাকা, যা ৫০,০০০ টাকার ৭.২%।",
         "type": "written"
       },
       {
@@ -6584,7 +7110,6 @@ window.GOVT_PREP_DATA = [
         "topic": "reasoning",
         "prompt": "জানুয়ারিতে শাখা ক-তে ১০০টির মধ্যে ৭০টি এবং শাখা খ-তে ৬০টির মধ্যে ৪৮টি আবেদন অনুমোদিত। কোন শাখার অনুমোদন হার বেশি? দুই শাখার অনুমোদনের হারের সরল গড় করলে কি সম্মিলিত হার পাওয়া যাবে?",
         "sources": [],
-        "explanation": "ক-এর হার ৭০% এবং খ-এর ৮০%। তাই খ-এর হার বেশি। সম্মিলিত হার (৭০ + ৪৮) ÷ (১০০ + ৬০) = ৭৩.৭৫%। প্রতিটি শাখার আবেদনসংখ্যা আলাদা, তাই সমান ওজন দিয়ে গড় করলে সম্মিলিত হার পাওয়া যায় না।",
         "type": "written"
       },
       {
@@ -6592,7 +7117,6 @@ window.GOVT_PREP_DATA = [
         "topic": "reasoning",
         "prompt": "একটি শাখায় কাগজের ফর্ম বন্ধ করে শুধু অনলাইন আবেদন চালুর প্রস্তাব দেওয়া হয়েছে। পক্ষে ও বিপক্ষে যুক্তি দিয়ে সিদ্ধান্ত লিখুন।",
         "sources": [],
-        "explanation": "পক্ষে দ্রুত যাচাই, সহজে আবেদন খুঁজে পাওয়া ও কম কাগজের খরচ দেখান। বিপক্ষে ইন্টারনেট বা ডিজিটাল দক্ষতায় সীমাবদ্ধতা লিখুন। উদাহরণ হিসেবে সহায়তা ডেস্ক বা কিছুদিন দুই পদ্ধতি চালু রেখে আবেদন সম্পন্নের হার মাপার প্রস্তাব দিন।",
         "type": "written"
       },
       {
@@ -6600,7 +7124,6 @@ window.GOVT_PREP_DATA = [
         "topic": "banking",
         "prompt": "কেন্দ্রীয় ব্যাংক ও বাণিজ্যিক ব্যাংকের দুটি করে কাজ লিখুন। মুদ্রানীতির সুদহার কীভাবে ঋণগ্রহীতাকে প্রভাবিত করতে পারে?",
         "sources": [],
-        "explanation": "কেন্দ্রীয় ব্যাংক মুদ্রানীতি বাস্তবায়ন ও ব্যাংক তদারকি করে। বাণিজ্যিক ব্যাংক আমানত গ্রহণ ও ঋণ দেয়। নীতি সুদহার বাড়লে ব্যাংকের অর্থায়নের ব্যয় বাড়তে পারে এবং নতুন ঋণের সুদেও তার প্রভাব পড়তে পারে।",
         "type": "written"
       },
       {
@@ -6608,8 +7131,347 @@ window.GOVT_PREP_DATA = [
         "topic": "gk",
         "prompt": "বাংলাদেশের সংবিধানের প্রস্তাবনায় উল্লিখিত চার রাষ্ট্রীয় আদর্শ লিখুন। জাতিসংঘ প্রতিষ্ঠার সাল এবং একটি প্রধান উদ্দেশ্য লিখুন।",
         "sources": [],
-        "explanation": "জাতীয়তাবাদ, সমাজতন্ত্র, গণতন্ত্র ও ধর্মনিরপেক্ষতা। জাতিসংঘ প্রতিষ্ঠিত হয় ১৯৪৫ সালে। আন্তর্জাতিক শান্তি ও নিরাপত্তা রক্ষা এর একটি প্রধান উদ্দেশ্য।",
         "type": "written"
+      },
+      {
+        "id": "BB26-M001",
+        "topic": "bangla",
+        "prompt": "সমাসবদ্ধ শব্দে কোনো পদের বিভক্তি থেকে গেলে সেই সমাসকে কী বলে?",
+        "sources": [],
+        "explanation": "অলুক অর্থ লোপ না হওয়া। যেমন ‘তেলে ভাজা’ উপাদানে -এ বিভক্তি রয়ে গেছে।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ৩৪",
+        "type": "mcq",
+        "options": [
+          "অলুক",
+          "দ্বিগু",
+          "প্রাদি",
+          "নিত্য"
+        ],
+        "answer": 0,
+        "mockOnly": true
+      },
+      {
+        "id": "BB26-M002",
+        "topic": "bangla",
+        "prompt": "‘একটু পানি দিন’ বাক্যে ‘একটু’ কোন ধরনের বিশেষণ?",
+        "sources": [],
+        "explanation": "একটু শব্দটি পানির পরিমাণ বোঝাচ্ছে।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ৩৭",
+        "type": "mcq",
+        "options": [
+          "গুণবাচক",
+          "পূরণবাচক",
+          "পরিমাণবাচক",
+          "সংখ্যাবাচক"
+        ],
+        "answer": 2,
+        "mockOnly": true
+      },
+      {
+        "id": "BB26-M003",
+        "topic": "bangla",
+        "prompt": "এক এককের তিন সমান ভাগের এক ভাগ বোঝাতে কোন শব্দটি ব্যবহৃত হয়?",
+        "sources": [],
+        "explanation": "তেহাই অর্থ এক-তৃতীয়াংশ। সিকি অর্থ এক-চতুর্থাংশ।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ৩৮",
+        "type": "mcq",
+        "options": [
+          "অর্ধাংশ",
+          "তিনেক",
+          "সিকি",
+          "তেহাই"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "BB26-M004",
+        "topic": "bangla",
+        "prompt": "‘সম্পৃক্ত’ শব্দটির কাছাকাছি অর্থ কোনটি?",
+        "sources": [],
+        "explanation": "সম্পৃক্ত মানে কোনো কিছুর সঙ্গে জড়িত বা সংযুক্ত।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ২৬",
+        "type": "mcq",
+        "options": [
+          "বিচ্ছিন্ন",
+          "সংযুক্ত",
+          "স্থগিত",
+          "গোপন"
+        ],
+        "answer": 1,
+        "mockOnly": true
+      },
+      {
+        "id": "BB26-M005",
+        "topic": "english",
+        "prompt": "In “The chemical had a pernicious effect,” what is closest to “pernicious”?",
+        "sources": [],
+        "explanation": "Pernicious মানে গুরুতর ক্ষতিকর।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ১৩",
+        "type": "mcq",
+        "options": [
+          "temporary",
+          "immediate",
+          "accidental",
+          "harmful"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "BB26-M006",
+        "topic": "english",
+        "prompt": "Which word is closest in meaning to “esoteric” in “The lecture used esoteric terminology”?",
+        "sources": [],
+        "explanation": "Esoteric বোঝায় এমন বিষয় যা অল্পসংখ্যক বিশেষজ্ঞ বোঝেন।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ১৪",
+        "type": "mcq",
+        "options": [
+          "understood by specialists",
+          "understood by everyone",
+          "intentionally misleading",
+          "physically dangerous"
+        ],
+        "answer": 0,
+        "mockOnly": true
+      },
+      {
+        "id": "BB26-M007",
+        "topic": "english",
+        "prompt": "A tenacious researcher keeps working despite setbacks. What does “tenacious” mean here?",
+        "sources": [],
+        "explanation": "Tenacious ব্যক্তি বাধা এলেও চেষ্টা ধরে রাখেন।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ১৬",
+        "type": "mcq",
+        "options": [
+          "hasty",
+          "indifferent",
+          "persistent",
+          "hesitant"
+        ],
+        "answer": 2,
+        "mockOnly": true
+      },
+      {
+        "id": "BB26-M008",
+        "topic": "english",
+        "prompt": "Complete the sentence. The inquiry absolved her ___ responsibility for the mistake.",
+        "sources": [],
+        "explanation": "Absolve someone of something মানে তা থেকে কাউকে দায়মুক্ত করা।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ১৯",
+        "type": "mcq",
+        "options": [
+          "into",
+          "with",
+          "by",
+          "of"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "BB26-M009",
+        "topic": "math",
+        "prompt": "দুটি নল ২০ ও ৩০ মিনিটে ট্যাংক ভরে। তৃতীয় নল ১৫ মিনিটে খালি করে। অর্ধেক ভরা ট্যাংকে তিনটি নল খুললে বাকি অংশ ভরতে কত মিনিট লাগবে?",
+        "sources": [],
+        "explanation": "প্রতি মিনিটে নিট হার ১/২০ + ১/৩০ − ১/১৫ = ১/৬০। অর্ধেক ভরতে লাগে ৩০ মিনিট।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ৪১",
+        "type": "mcq",
+        "options": [
+          "২০",
+          "২৪",
+          "৩৬",
+          "৩০"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "BB26-M010",
+        "topic": "math",
+        "prompt": "প্রথম পদ ৩। প্রতি পরের পদ আগের পদের দ্বিগুণ থেকে ১ বাদ দিয়ে পাওয়া যায়। পঞ্চম পদ কত?",
+        "sources": [],
+        "explanation": "ধারাটি ৩, ৫, ৯, ১৭, ৩৩।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ৪২",
+        "type": "mcq",
+        "options": [
+          "১৭",
+          "৩৩",
+          "৩১",
+          "৬৫"
+        ],
+        "answer": 1,
+        "mockOnly": true
+      },
+      {
+        "id": "BB26-M011",
+        "topic": "math",
+        "prompt": "বৃত্তের ব্যাসের দুই প্রান্ত (২, ৩) ও (৮, ১১)। বৃত্তের ক্ষেত্রফল কত?",
+        "sources": [],
+        "explanation": "স্থানাঙ্কের পার্থক্য ৬ ও ৮। ব্যাস √(৬² + ৮²) = ১০ এবং ব্যাসার্ধ ৫।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ৫৮",
+        "type": "mcq",
+        "options": [
+          "১০০π",
+          "২৫π",
+          "১০π",
+          "৫০π"
+        ],
+        "answer": 1,
+        "mockOnly": true
+      },
+      {
+        "id": "BB26-M012",
+        "topic": "math",
+        "prompt": "উৎপাদনের তিনটি ধাপের প্রতিটিতে আগের ধাপের ৯০% পণ্য টেকে। শেষে ৭২৯টি রাখতে শুরুতে কয়টি দরকার?",
+        "sources": [],
+        "explanation": "তিন ধাপের পর থাকে শুরুর ০.৯³ বা ০.৭২৯ অংশ।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ৬০",
+        "type": "mcq",
+        "options": [
+          "১,৪৫৮",
+          "১,০৯৪",
+          "৮৬৭",
+          "১,০০০"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "BB26-M013",
+        "topic": "reasoning",
+        "prompt": "QAR, RAS, SAT, TAU-এর পর কোন পদ বসবে?",
+        "sources": [],
+        "explanation": "প্রথম ও শেষ অক্ষর এক ঘর করে এগোয়। মাঝের A অপরিবর্তিত।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ৬১",
+        "type": "mcq",
+        "options": [
+          "TAS",
+          "TAV",
+          "UAT",
+          "UAV"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "BB26-M014",
+        "topic": "reasoning",
+        "prompt": "৬, ১৪, ৩০, ৬২ ধারাটির পরের পদ কত?",
+        "sources": [],
+        "explanation": "প্রতিটি পদকে ২ দিয়ে গুণ করে ২ যোগ করলে পরের পদ হয়।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ৬৮",
+        "type": "mcq",
+        "options": [
+          "১৩০",
+          "১২৪",
+          "৮৬",
+          "১২৬"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "BB26-M015",
+        "topic": "reasoning",
+        "prompt": "একটি ঘনকের ছয় পৃষ্ঠ রং করে প্রতি ধার চার সমান ভাগে কেটে ৬৪টি ছোট ঘনক বানানো হলো। কয়টির কোনো পৃষ্ঠে রং থাকবে না?",
+        "sources": [],
+        "explanation": "বাইরের দুই স্তর বাদে প্রতি ধার বরাবর ভেতরে ২টি। মোট ২³ = ৮।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ৭৩",
+        "type": "mcq",
+        "options": [
+          "৪",
+          "১৬",
+          "৮",
+          "২৭"
+        ],
+        "answer": 2,
+        "mockOnly": true
+      },
+      {
+        "id": "BB26-M016",
+        "topic": "reasoning",
+        "prompt": "গরু ও মুরগির মোট পায়ের সংখ্যা মোট মাথার সংখ্যার দ্বিগুণের চেয়ে ১৪ বেশি। গরু কয়টি?",
+        "sources": [],
+        "explanation": "প্রতি মুরগির দুই পা মাথাপিছু দুই পায়ে মিলে যায়। প্রতি গরু অতিরিক্ত দুই পা যোগ করে।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ৭৮",
+        "type": "mcq",
+        "options": [
+          "৯",
+          "৫",
+          "১৪",
+          "৭"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "BB26-M017",
+        "topic": "banking",
+        "prompt": "ব্যাংক তদারকির CAMELS পদ্ধতিতে কোনটি আলাদা সূচক হিসেবে থাকে না?",
+        "sources": [],
+        "explanation": "CAMELS মূলধন, সম্পদের মান, ব্যবস্থাপনা, আয়, তারল্য ও বাজারঝুঁকির সংবেদনশীলতা দেখে।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ৮৭",
+        "type": "mcq",
+        "options": [
+          "আয়",
+          "ব্যবস্থাপনা",
+          "সম্পদের মান",
+          "বিক্রির মোট পরিমাণ"
+        ],
+        "answer": 3,
+        "mockOnly": true
+      },
+      {
+        "id": "BB26-M018",
+        "topic": "banking",
+        "prompt": "প্রগতিশীল আয়করে করযোগ্য আয় বাড়লে করহারে কী পরিবর্তন হয়?",
+        "sources": [],
+        "explanation": "প্রগতিশীল কাঠামোয় পরের আয় স্তরের জন্য তুলনামূলক বেশি হার নির্ধারিত থাকে।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ৮৯",
+        "type": "mcq",
+        "options": [
+          "উচ্চ আয়ের স্তরে করহার বাড়ে",
+          "উচ্চ আয়ের স্তরে করহার কমে",
+          "সব আয় একই হারে করযোগ্য থাকে",
+          "আয়ের বদলে সবাই একই অঙ্ক দেয়"
+        ],
+        "answer": 0,
+        "mockOnly": true
+      },
+      {
+        "id": "BB26-M019",
+        "topic": "ict",
+        "prompt": "ই-মেইল অ্যাপ থেকে মেইল সার্ভারে বার্তা পাঠাতে কোন প্রোটোকল ব্যবহৃত হয়?",
+        "sources": [],
+        "explanation": "SMTP মেইল পাঠায়। IMAP ও POP3 সাধারণত মেইল পড়া বা নামানোর জন্য ব্যবহৃত হয়।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ৯৩",
+        "type": "mcq",
+        "options": [
+          "FTP",
+          "POP3",
+          "SMTP",
+          "IMAP"
+        ],
+        "answer": 2,
+        "mockOnly": true
+      },
+      {
+        "id": "BB26-M020",
+        "topic": "ict",
+        "prompt": "Shift, Ctrl ও Alt-কে একসঙ্গে কী নামে ডাকা হয়?",
+        "sources": [],
+        "explanation": "এসব কি অন্য কির সঙ্গে চাপলে তার কাজ বদলে দিতে পারে।",
+        "reference": "বাংলাদেশ ব্যাংক · ১৭ জুলাই ২০২৬ · প্রশ্ন ৯৯",
+        "type": "mcq",
+        "options": [
+          "Function keys",
+          "Arrow keys",
+          "Modifier keys",
+          "Numeric keys"
+        ],
+        "answer": 2,
+        "mockOnly": true
       },
       {
         "id": "ADM-001",
@@ -6625,7 +7487,8 @@ window.GOVT_PREP_DATA = [
           "অকুতোভয়"
         ],
         "answer": 0,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "ADM-002",
@@ -6641,7 +7504,8 @@ window.GOVT_PREP_DATA = [
           "পাথ"
         ],
         "answer": 0,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "ADM-003",
@@ -6657,7 +7521,8 @@ window.GOVT_PREP_DATA = [
           "কর্ম"
         ],
         "answer": 3,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "ADM-004",
@@ -6673,7 +7538,8 @@ window.GOVT_PREP_DATA = [
           "ঊর্ধ্বত্বন"
         ],
         "answer": 2,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "ADM-005",
@@ -6689,7 +7555,8 @@ window.GOVT_PREP_DATA = [
           "has"
         ],
         "answer": 3,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "ADM-006",
@@ -6705,7 +7572,8 @@ window.GOVT_PREP_DATA = [
           "speculate"
         ],
         "answer": 0,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "ADM-007",
@@ -6721,7 +7589,8 @@ window.GOVT_PREP_DATA = [
           "receive"
         ],
         "answer": 1,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "ADM-008",
@@ -6737,7 +7606,8 @@ window.GOVT_PREP_DATA = [
           "in"
         ],
         "answer": 1,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "ADM-009",
@@ -6753,7 +7623,8 @@ window.GOVT_PREP_DATA = [
           "৪৫০ টাকা"
         ],
         "answer": 0,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "ADM-010",
@@ -6769,7 +7640,8 @@ window.GOVT_PREP_DATA = [
           "১,৮০০ টাকা"
         ],
         "answer": 3,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "ADM-011",
@@ -6785,7 +7657,8 @@ window.GOVT_PREP_DATA = [
           "১৬ হাজার টাকা"
         ],
         "answer": 2,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "ADM-012",
@@ -6801,7 +7674,8 @@ window.GOVT_PREP_DATA = [
           "১৬ ঘনসেমি"
         ],
         "answer": 2,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "ADM-013",
@@ -6817,7 +7691,8 @@ window.GOVT_PREP_DATA = [
           "১০% বাড়ে"
         ],
         "answer": 2,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "ADM-014",
@@ -6833,7 +7708,8 @@ window.GOVT_PREP_DATA = [
           "ঋণসীমা স্বয়ংক্রিয়ভাবে দ্বিগুণ হয়"
         ],
         "answer": 0,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "ADM-015",
@@ -6849,7 +7725,8 @@ window.GOVT_PREP_DATA = [
           "৫২"
         ],
         "answer": 1,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "ADM-016",
@@ -6865,7 +7742,8 @@ window.GOVT_PREP_DATA = [
           "শুধু নতুন হিসাবই যাচাই করা হয়েছে।"
         ],
         "answer": 0,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "ADM-017",
@@ -6881,7 +7759,8 @@ window.GOVT_PREP_DATA = [
           "৬০%"
         ],
         "answer": 0,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "ADM-018",
@@ -6897,7 +7776,8 @@ window.GOVT_PREP_DATA = [
           "খ"
         ],
         "answer": 3,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "ADM-019",
@@ -6913,7 +7793,8 @@ window.GOVT_PREP_DATA = [
           "৮"
         ],
         "answer": 1,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       },
       {
         "id": "ADM-020",
@@ -6929,7 +7810,8 @@ window.GOVT_PREP_DATA = [
           "Wrap Text"
         ],
         "answer": 2,
-        "mockOnly": true
+        "mockOnly": true,
+        "archivedMock": true
       }
     ]
   }
@@ -7011,8 +7893,7 @@ window.GOVT_EXAM_GUIDES = [
     ],
     "example": [
       "লিখিত",
-      "192.168.10.0/24-কে চারটি সমান subnet-এ ভাগ করে দ্বিতীয় subnet-এর network, host range ও broadcast লিখুন।",
-      "দ্বিতীয় subnet 192.168.10.64/26। ব্যবহারযোগ্য .65–.126 এবং broadcast .127।"
+      "192.168.10.0/24-কে চারটি সমান subnet-এ ভাগ করে দ্বিতীয় subnet-এর network, host range ও broadcast লিখুন।"
     ],
     "sources": [
       [
@@ -7037,12 +7918,38 @@ window.GOVT_EXAM_GUIDES = [
       {
         "date": "২৯ অক্টোবর ২০২৬",
         "type": "সমন্বিত বাছাই",
-        "url": "https://youracademy.com.bd/preli-question-bank/f6257fe6-a5df-4f61-a2dc-a8ae524577c5"
+        "url": "https://youracademy.com.bd/preli-question-bank/f6257fe6-a5df-4f61-a2dc-a8ae524577c5",
+        "reference": "ওয়ার্কস্পেসের ২৯ অক্টোবর ২০২৬-এর বিপিএসসি প্রশ্নপত্রের স্ক্যান · সেট ১",
+        "samples": [
+          [
+            "Python-এ নির্দিষ্ট সংখ্যক বার লুপ চালাতে পূর্ণসংখ্যার ধারা পেতে কোন ফাংশনটি ব্যবহার করবেন?",
+            "range()। যেমন for i in range(3) লিখলে i-এর মান ০, ১ এবং ২ হয়।"
+          ],
+          [
+            "বিদ্যুৎ বন্ধ হলে ডেটা ধরে রাখতে পারে না, এমন মেমোরি কী ধরনের? RAM কি এর উদাহরণ?",
+            "এ ধরনের মেমোরিকে volatile বা উদ্বায়ী মেমোরি বলা হয়। সাধারণ RAM এর উদাহরণ।"
+          ]
+        ]
       },
       {
         "date": "২১ সেপ্টেম্বর ২০২২",
         "type": "বিভিন্ন মন্ত্রণালয়ের MCQ",
         "url": "https://www.slideshare.net/slideshow/assistant-programmerdifferent-ministryquestion-solution-pdf/253126379"
+      },
+      {
+        "date": "১৭ এপ্রিল ২০১৭",
+        "type": "বিভিন্ন মন্ত্রণালয়ের MCQ",
+        "reference": "ওয়ার্কস্পেসে সংরক্ষিত Live MCQ প্রশ্নসংকলন · পৃ. ১",
+        "samples": [
+          [
+            "‘অমৃত’ শব্দের বিপরীতার্থক শব্দ কী?",
+            "গরল। অমৃতের বিপরীতে গরল মানে বিষ।"
+          ],
+          [
+            "হাতির ডাকের জন্য কোন বিশেষ বাংলা শব্দটি ব্যবহৃত হয়?",
+            "বৃংহিত।"
+          ]
+        ]
       },
       {
         "date": "২০১৬",
@@ -7094,8 +8001,7 @@ window.GOVT_EXAM_GUIDES = [
     ],
     "example": [
       "লিখিত",
-      "ডিজিটাল নাগরিকত্ব নিয়ে ইংরেজিতে একটি ছোট অনুচ্ছেদ লিখুন। একটি দায়িত্ব ও একটি বাস্তব উদাহরণ দিন।",
-      "ডিজিটাল নাগরিকত্ব বলতে অনলাইনে দায়িত্বশীল আচরণ বোঝান। কোনো তথ্য শেয়ার করার আগে নির্ভরযোগ্য উৎসে যাচাইয়ের উদাহরণ দিতে পারেন।"
+      "ডিজিটাল নাগরিকত্ব নিয়ে ইংরেজিতে একটি ছোট অনুচ্ছেদ লিখুন। একটি দায়িত্ব ও একটি বাস্তব উদাহরণ দিন।"
     ],
     "sources": [
       [
@@ -7176,8 +8082,7 @@ window.GOVT_EXAM_GUIDES = [
     ],
     "example": [
       "লিখিত",
-      "২,৪০০ থেকে ২,৭৬০ হলে শতকরা বৃদ্ধি কত? হিসাবের ভিত্তি উল্লেখ করুন।",
-      "পুরোনো মান ২,৪০০। বৃদ্ধি ৩৬০। তাই (৩৬০ ÷ ২,৪০০) × ১০০ = ১৫%।"
+      "২,৪০০ থেকে ২,৭৬০ হলে শতকরা বৃদ্ধি কত? হিসাবের ভিত্তি উল্লেখ করুন।"
     ],
     "sources": [
       [
@@ -7222,8 +8127,7 @@ window.GOVT_EXAM_GUIDES = [
     ],
     "example": [
       "লিখিত",
-      "বিভাগভেদে শিক্ষার্থীর সংখ্যা বের করতে students টেবিলের department কলাম ধরে একটি SQL লিখুন।",
-      "SELECT department, COUNT(*) FROM students GROUP BY department; এখানে GROUP BY একই বিভাগের সারি এক দলে রাখে।"
+      "বিভাগভেদে শিক্ষার্থীর সংখ্যা বের করতে students টেবিলের department কলাম ধরে একটি SQL লিখুন।"
     ],
     "sources": [
       [
@@ -7408,8 +8312,7 @@ window.GOVT_EXAM_GUIDES = [
     ],
     "example": [
       "লিখিত",
-      "মূল্যস্ফীতি বাড়লে নির্দিষ্ট আয়ের পরিবারের কী পরিবর্তন হয়? একটি উদাহরণসহ ১২০ শব্দে লিখুন।",
-      "প্রথমে ক্রয়ক্ষমতার পরিবর্তন বলুন। একই আয় দিয়ে আগের চেয়ে কম পণ্য কেনার একটি ছোট হিসাব দিন।"
+      "মূল্যস্ফীতি বাড়লে নির্দিষ্ট আয়ের পরিবারের কী পরিবর্তন হয়? একটি উদাহরণসহ ১২০ শব্দে লিখুন।"
     ],
     "sources": [
       [
@@ -7439,15 +8342,34 @@ window.GOVT_EXAM_GUIDES = [
         "date": "১৭ জুলাই ২০২৬",
         "type": "প্রিলিমিনারি",
         "url": "https://www.chakribangla.com/bank-job-question-solution/bangladesh-bank/bangladesh-bank-ad-2026.html",
-        "sample": [
-          "সমকোণী ত্রিভুজের সমকোণ-সংলগ্ন বাহু ৯ ও ১২ একক। তিন বাহুকে স্পর্শ করা ভেতরের বৃত্তটির ব্যাসার্ধ কত?",
-          "৩ একক। অতিভুজ ১৫, ক্ষেত্রফল ৫৪ ও অর্ধপরিসীমা ১৮। ক্ষেত্রফলকে অর্ধপরিসীমা দিয়ে ভাগ করলে ব্যাসার্ধ পাওয়া যায়।"
+        "reference": "ওয়ার্কস্পেসের বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০২৬ প্রশ্নপত্রের PDF · প্রিলিমিনারি",
+        "samples": [
+          [
+            "সমকোণী ত্রিভুজের সমকোণ-সংলগ্ন বাহু ৯ ও ১২ একক। তিন বাহুকে স্পর্শ করা ভেতরের বৃত্তটির ব্যাসার্ধ কত?",
+            "৩ একক। অতিভুজ ১৫, ক্ষেত্রফল ৫৪ ও অর্ধপরিসীমা ১৮। ক্ষেত্রফলকে অর্ধপরিসীমা দিয়ে ভাগ করলে ব্যাসার্ধ পাওয়া যায়।"
+          ],
+          [
+            "বাবা ও ছেলের বর্তমান বয়সের অনুপাত ৭:২। পাঁচ বছর আগে অনুপাত ছিল ৬:১। তাঁদের বর্তমান বয়সের যোগফল কত?",
+            "৪৫ বছর। বর্তমান বয়স ৭x ও ২x ধরলে ৭x − ৫ = ৬(২x − ৫), তাই x = ৫।"
+          ]
         ]
       },
       {
         "date": "৭ আগস্ট ২০২৬",
         "type": "লিখিত",
-        "url": "https://w3exam.com/bn/exam/bb-assistant-director-written-2026-08-07"
+        "url": "https://w3exam.com/bn/exam/bb-assistant-director-written-2026-08-07",
+        "reference": "ওয়ার্কস্পেসের বাংলাদেশ ব্যাংক সহকারী পরিচালক ২০২৬ প্রশ্নপত্রের PDF · লিখিত",
+        "samples": [
+          [
+            "রপ্তানিমুখী অর্থনীতির জন্য আঞ্চলিক বাণিজ্য জোটের সুবিধা ও সীমাবদ্ধতা উদাহরণসহ আলোচনা করুন।"
+          ],
+          [
+            "১৮ জন শ্রমিকের ৩০ দিনের কাজ ১৫ জন দিয়ে শুরু হলো। ১২ দিন পর সময়মতো শেষ করতে নতুন শ্রমিক নেওয়া হলো। পুরোনো শ্রমিকের দৈনিক মজুরি ৮০০ টাকা আর নতুন শ্রমিকের ১,০০০ টাকা হলে মোট মজুরি কত? সবার কাজের গতি সমান ধরুন।"
+          ],
+          [
+            "‘প্রবেশ করার ইচ্ছা’, ‘যা অতিক্রম করা যায় না’ এবং ‘পদ্মের মতো চোখ যার’ এক কথায় প্রকাশ করুন।"
+          ]
+        ]
       },
       {
         "date": "২০ অক্টোবর ২০২৩",
@@ -7459,8 +8381,7 @@ window.GOVT_EXAM_GUIDES = [
         "type": "লিখিত",
         "url": "https://w3exam.com/bn/exam/bb-assistant-director-written-2023-11-17",
         "sample": [
-          "একটি গয়নায় ১২ গ্রাম সোনা ও তামার মিশ্রণে অনুপাত ২:১। আরেকটি ১৮ গ্রামের গয়নায় অনুপাত ৫:১। দুটি গলিয়ে এক করলে নতুন অনুপাত কত?",
-          "প্রথমটিতে সোনা ৮ ও তামা ৪ গ্রাম। দ্বিতীয়টিতে সোনা ১৫ ও তামা ৩ গ্রাম। তাই মিলিত অনুপাত ২৩:৭।"
+          "একটি গয়নায় ১২ গ্রাম সোনা ও তামার মিশ্রণে অনুপাত ২:১। আরেকটি ১৮ গ্রামের গয়নায় অনুপাত ৫:১। দুটি গলিয়ে এক করলে নতুন অনুপাত কত?"
         ]
       },
       {
@@ -7551,8 +8472,7 @@ window.GOVT_EXAM_GUIDES = [
     ],
     "example": [
       "লিখিত",
-      "দুটি ব্যাংক লেনদেন একই হিসাব একসঙ্গে পরিবর্তন করলে কী সমস্যা হতে পারে? Isolation দিয়ে উদাহরণ দিন।",
-      "একটি লেনদেন অন্যটির অসম্পূর্ণ পরিবর্তন পড়তে পারে। নির্ধারিত isolation level সেই ধরনের আচরণ নিয়ন্ত্রণ করে।"
+      "দুটি ব্যাংক লেনদেন একই হিসাব একসঙ্গে পরিবর্তন করলে কী সমস্যা হতে পারে? Isolation দিয়ে উদাহরণ দিন।"
     ],
     "sources": [
       [
@@ -7925,8 +8845,7 @@ window.GOVT_EXAM_GUIDES = [
     ],
     "example": [
       "লিখিত",
-      "মুজিবনগর সরকারের গঠন, শপথ এবং মুক্তিযুদ্ধে তার দুটি ভূমিকা লিখুন।",
-      "গঠন ১০ এপ্রিল ও শপথ ১৭ এপ্রিল ১৯৭১। যুদ্ধের সমন্বয় ও আন্তর্জাতিক সমর্থন আদায়ে ভূমিকা ব্যাখ্যা করুন।"
+      "মুজিবনগর সরকারের গঠন, শপথ এবং মুক্তিযুদ্ধে তার দুটি ভূমিকা লিখুন।"
     ],
     "sources": [
       [

@@ -81,10 +81,13 @@ def read_original(path):
             continue
         parts = [field.strip() for field in raw_line.split("|")]
         kind = parts[0]
-        require(kind in {"M", "W"} and len(parts) == (9 if kind == "M" else 5),
+        field_count = 9 if kind == "M" else 5
+        require(kind in {"M", "W"} and len(parts) in {field_count, field_count + 1},
                 f"{path.name}:{number}: invalid field count")
-        _, identifier, topic, prompt, *values = parts
+        _, identifier, topic, prompt, *values = parts[:field_count]
         entry = dict(id=identifier, topic=topic, prompt=prompt, sources=[], explanation=values[-1])
+        if len(parts) > field_count:
+            entry["reference"] = parts[-1]
         if kind == "M":
             choices = values[:4]
             correct = choices[0]
@@ -106,17 +109,22 @@ def load_category(category):
         for _, url, _ in topic["sources"]:
             require(urlsplit(url).scheme == "https", f"Invalid source: {url}")
     questions = []
+    if category.get("sourceQuestionFile"):
+        questions.extend(read_original(SITE / "data" / category["sourceQuestionFile"]))
     if category.get("bank"):
         bank = SITE / category["bank"]
         if bank.exists() or not category.get("bankSnapshot"):
-            questions = read_markdown(bank)
+            questions.extend(read_markdown(bank))
         else:
-            questions = json.loads((SITE / "data" / category["bankSnapshot"]).read_text())
+            questions.extend(json.loads((SITE / "data" / category["bankSnapshot"]).read_text()))
     questions.extend(read_original(SITE / "data" / category["questionFile"]))
     mock = category["mock"]
     for question in read_original(SITE / "data" / mock["questionFile"]):
         require(question["type"] == "mcq", f"{question['id']}: mock questions must be MCQ")
         questions.append(dict(question, mockOnly=True))
+    if mock.get("previousQuestionFile"):
+        questions.extend(dict(question, mockOnly=True, archivedMock=True)
+                         for question in read_original(SITE / "data" / mock["previousQuestionFile"]))
     require(unique_ids(questions), f"{category['id']}: duplicate question ID")
     counts = dict.fromkeys(groups, 0)
     for question in questions:
@@ -125,10 +133,10 @@ def load_category(category):
         if question["type"] == "mcq":
             choices = question["options"]
             require(len(set(choices)) == 4 and all(choices), f"{identifier}: invalid choices")
-            if question.get("mockOnly"):
+            if question.get("mockOnly") and not question.get("archivedMock"):
                 counts[topics[question["topic"]]] += 1
         else:
-            require(question["explanation"], f"{identifier}: missing answer")
+            question.pop("explanation", None)
     require(all(group in counts and count > 0 and counts[group] >= count
                 for group, count in mock["distribution"].items()),
             f"{category['id']}: insufficient questions for mock")
@@ -153,12 +161,15 @@ def load_exams(categories):
                 require(exam[key] in category_ids, f"{identifier}: unknown role")
         links = [url for _, url in exam["sources"]]
         links.extend(url for _, _, url in exam["study"])
+        if exam["example"][0] == "লিখিত":
+            exam["example"] = exam["example"][:2]
         for paper in exam.get("pastPapers", []):
-            require(paper.get("date") and paper.get("type") and (paper.get("url") or paper.get("sample")),
+            samples = paper.get("samples", [paper["sample"]] if "sample" in paper else [])
+            require(paper.get("date") and paper.get("type") and (paper.get("url") or samples),
                     f"{identifier}: incomplete past paper")
-            if "sample" in paper:
-                require(len(paper["sample"]) == 2 and all(paper["sample"]),
-                        f"{identifier}: past-paper sample needs a question and answer")
+            for sample in samples:
+                require(len(sample) in {1, 2} and all(sample),
+                        f"{identifier}: incomplete past-paper sample")
             if paper.get("url"):
                 links.append(paper["url"])
         require(all(urlsplit(url).scheme == "https" and urlsplit(url).hostname for url in links),
@@ -187,9 +198,11 @@ def main():
     else:
         destination.write_text(bundle)
     for category in data:
-        mock_count = sum(bool(question.get("mockOnly")) for question in category["questions"])
+        mock_count = sum(1 for question in category["questions"]
+                         if question.get("mockOnly") and not question.get("archivedMock"))
         written_count = sum(question["type"] == "written" for question in category["questions"])
-        mcq_count = len(category["questions"]) - mock_count - written_count
+        mcq_count = sum(question["type"] == "mcq" and not question.get("mockOnly")
+                        for question in category["questions"])
         print(f"{category['id']}: {mcq_count} practice MCQ, {written_count} written, {mock_count} mock MCQ")
     print(f"{len(exams)} exam guides")
 
